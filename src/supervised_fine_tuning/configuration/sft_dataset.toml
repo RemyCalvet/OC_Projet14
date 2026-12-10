@@ -1,0 +1,20 @@
+#Ce fichier définit la composition du jeu de données SFT : combien de conversations sélectionner et comment les répartir entre les tâches.
+# Objectif de 5 000 conversations distinctes, avant toute répétition pendant l’entraînement.
+total = 5000
+seed = 42
+
+# Pourcentages de répartition des éléments dans le dataset
+#Ces valeurs répartissent les conversations entre trois tâches :
+[tasks]
+triage = 75
+clinical_analysis = 12.5
+medical_question = 12.5
+
+#Ces poids règlent le nombre d’exemples sélectionnés pour la partie triage, pas directement leur importance dans le calcul de la perte.
+#Ces valeurs sont des poids relatifs, qui répartissent uniquement les conversations de triage.
+#Ex: Avec 3750 effectifs et un réglage 1 / 1 / 1, chaque priorité reçoit un objectif de 1 250 exemples.
+#Par exemple, passer à 2 / 1 / 1 réserverait la moitié du quota de triage aux urgences vitales et un quart à chacune des deux autres priorités.
+[priorities]
+URGENCE_VITALE = 1
+URGENCE_MODEREE = 1
+CONSULTATION_DIFFEREE = 1

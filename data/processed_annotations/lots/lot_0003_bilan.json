@@ -1,0 +1,32 @@
+{
+  "lot": "lot_0003.json",
+  "taille_lot": 5000,
+  "analyses_enregistrees": 5000,
+  "restant_a_analyser": 0,
+  "lot_termine": true,
+  "avec_niveau": 1538,
+  "niveau_null": 3462,
+  "distribution": {
+    "None": 3462,
+    "4": 200,
+    "2": 541,
+    "5": 171,
+    "3B": 559,
+    "1": 37,
+    "3A": 30
+  },
+  "total_referentiel": 6050,
+  "annotations_precedentes_inchangees": true,
+  "statuts": {
+    "ia": 5000
+  },
+  "questions_sans_cas_lues": 3066,
+  "cas_nouveaux_lus_jusqua_groupe": 1190,
+  "cas_identiques_deja_lus_questions_reverifiees": 249,
+  "points_a_revoir_sans_ecrasement": 6,
+  "reprise_groupes_lus": 798,
+  "reprise_groupes_total": 798,
+  "ajouts_derniere_execution": 296,
+  "ajouts_avec_niveau_derniere_execution": 227,
+  "ajouts_null_derniere_execution": 69
+}

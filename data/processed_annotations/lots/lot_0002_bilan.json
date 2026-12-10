@@ -1,0 +1,27 @@
+{
+  "lot": "lot_0002.json",
+  "source": "MediQAl/mcqm/test.json",
+  "nouvelles_annotations": 1000,
+  "avec_niveau": 324,
+  "niveau_null": 676,
+  "statut": "ia",
+  "distribution_niveaux": {
+    "2": 102,
+    "None": 676,
+    "3B": 126,
+    "5": 33,
+    "4": 50,
+    "3A": 4,
+    "1": 9
+  },
+  "total_referentiel": 1050,
+  "premieres_50_inchangees": true,
+  "cas_cliniques_distincts_lus": 362,
+  "questions_sans_cas_lues": 595,
+  "methode": "Lecture des cas et questions par IA, decisions explicites par cas avec exceptions par question ; aucun moteur de classification par mots-cles. Les questions de connaissances restantes ont ete lues avant attribution de null.",
+  "grille": {
+    "chemin": "C:\\Users\\remyc\\OneDrive\\Projets\\Python\\OC_Projet14\\documents\\grille_french_1_2.pdf",
+    "sha256": "2212e100f5c258d0b3b432c7a540b6f428cbae3c4a3c995cb2b5a555d9544959"
+  },
+  "note_version_pdf": "Le fichier est nomme grille_french_1_2.pdf ; les pieds de page du document fourni portent V1.1 Juin 2018. Les references citent les pages et rubriques du document effectivement fourni."
+}

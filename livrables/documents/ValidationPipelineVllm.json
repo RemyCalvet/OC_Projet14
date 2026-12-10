@@ -1,0 +1,33 @@
+{
+  "gitlab_job_executed": false,
+  "other_policy_status": 503,
+  "health": {
+    "vllm": "healthy",
+    "api": "healthy"
+  },
+  "api_url": "http://127.0.0.1:8000",
+  "validation": "Exécution locale du script partagé depuis un conteneur Docker CLI avec socket monté",
+  "date_utc": "2026-12-06T22:03:49.3974372Z",
+  "vllm_image": "vllm/vllm-openai:v0.11.0",
+  "api_image_id": "sha256:80f8798ed3b3a74136e95d47f87b9eae9e0efad7c18bb0ac5d04345a77124f5c",
+  "api_checks": [
+    {
+      "version": "sft_dpo",
+      "task": "triage",
+      "run_id": "20261128T190222133996Z",
+      "status": 200,
+      "generated_tokens": 8
+    },
+    {
+      "version": "sft_dpo",
+      "task": "medical_question",
+      "run_id": "20261128T190222133996Z",
+      "status": 200,
+      "generated_tokens": 8
+    }
+  ],
+  "api_image": "oc-projet14-api:gitlab-vllm-validation",
+  "delivery": "livrables/v1.0.0",
+  "unit_tests_passed": 340,
+  "deployment_script_sha256": "d0a718398d4684de9049ab98a510855cd2a416deb4cc63adb8e9dffd09a21dcc"
+}

@@ -1,0 +1,4975 @@
+[
+  {
+    "g": 16,
+    "ancien": 2,
+    "decision": {
+      "g": 2,
+      "n": null,
+      "j": "Enquête rétrospective sur une toxi-infection collective ; aucun patient individuel à trier ni état actuel précisé.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7639",
+        "question": "Dans le cycle épidémiologique des toxi-infections à Yersinia enterocolitica, les réservoirs d'agent pathogène peuvent être :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7640",
+        "question": "La transmission de l'agent pathogène peut se faire par :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7641",
+        "question": "Les causes favorisantes des toxi-infections alimentaires par Yersinia enterocolitica incluent :"
+      }
+    ]
+  },
+  {
+    "g": 20,
+    "ancien": 3,
+    "decision": {
+      "g": 3,
+      "n": null,
+      "j": "Visite systématique de médecine du travail et conduite administrative face à un eczéma chronique ; pas de situation de triage décrite.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7096",
+        "question": "En cas de \"\"maladie à caractère professionnel\"\" qui doit faire la déclaration à l'inspection du travail ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7099",
+        "question": "Une dermatose professionnelle orthoergique peut être causée par :"
+      }
+    ]
+  },
+  {
+    "g": 23,
+    "ancien": 4,
+    "decision": {
+      "g": 4,
+      "n": null,
+      "j": "Exploration d'une protéinurie ancienne avec examen normal ; la question concerne le dosage, sans motif aigu de recours.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11623",
+        "question": "Sur quel(s) argument(s) faut-il effectuer des examens complémentaires à la recherche d'une uropathie malformative ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "11621",
+        "question": "Vous retenez également en faveur d'une protéinurie orthostatique :"
+      }
+    ]
+  },
+  {
+    "g": 24,
+    "ancien": 5,
+    "decision": {
+      "g": 5,
+      "n": null,
+      "j": "Bilan d'un syndrome néphrotique hospitalisé, sans fièvre ni altération générale ; les œdèmes rénaux ne suffisent pas à appliquer les critères cardiorespiratoires de la grille.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8495",
+        "question": "Quel est ou quels sont les arguments en faveur d'un syndrome néphrotique pur ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8497",
+        "question": "Le traitement initial de ce cas comprendra :"
+      }
+    ]
+  },
+  {
+    "g": 32,
+    "ancien": 7,
+    "decision": {
+      "g": 7,
+      "n": "3B",
+      "j": "Toux quinteuse persistante avec râles pulmonaires associés ; aucune détresse respiratoire décrite.",
+      "r": "p.6, Toux/bronchite : signes respiratoires associés, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "5105",
+        "question": "Il existe dans l'entourage un jeune frère de 3 mois, non vacciné lui aussi. Quelle(s) mesure(s) envisagez-vous à son égard dans l'immédiat ?"
+      }
+    ]
+  },
+  {
+    "g": 35,
+    "ancien": 9,
+    "decision": {
+      "g": 9,
+      "n": "2",
+      "j": "La question précise une reprise alarmante des hémoptysies avec risque asphyxique et anémique ; pas de détresse respiratoire effectivement décrite pour retenir 1.",
+      "r": "p.6, Hémoptysie : répétée ou abondante, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "12943",
+        "question": "Un diagnostic d'aspergillome pourrait être établi sur :"
+      }
+    ]
+  },
+  {
+    "g": 39,
+    "ancien": 10,
+    "decision": {
+      "g": 10,
+      "n": "3B",
+      "j": "Altération de l'état général objectivée par une anémie et fièvre à 38,5 °C avec polypnée discrète ; pas de critère de détresse renseigné.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "21036",
+        "question": "Quelle surveillance proposez-vous pour dépister les complications éventuelles du traitement institué ?"
+      }
+    ]
+  },
+  {
+    "g": 48,
+    "ancien": 11,
+    "decision": {
+      "g": 11,
+      "n": "3B",
+      "j": "PAS à 185 mmHg chez une patiente explicitement asymptomatique, sans retentissement clinique décrit.",
+      "r": "p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "21169",
+        "question": "Vous pensez indispensable pour étayer le diagnostic étiologique de demander :"
+      }
+    ]
+  },
+  {
+    "g": 58,
+    "ancien": 12,
+    "decision": {
+      "g": 12,
+      "n": "4",
+      "j": "Inflammation péri-unguéale localisée avec écoulement purulent ; pas de fièvre ni d'abcès volumineux décrit.",
+      "r": "p.4, Abcès ou infection localisée de la peau : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1905",
+        "question": "Vous devez rechercher d'autre(s) localisation(s) d'une candidose sous la forme de :"
+      }
+    ]
+  },
+  {
+    "g": 59,
+    "ancien": 13,
+    "decision": {
+      "g": 13,
+      "n": "4",
+      "j": "Périonyxis localisé douloureux avec écoulement purulent, sans fièvre ni extension importante décrite.",
+      "r": "p.4, Abcès ou infection localisée de la peau : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "5283",
+        "question": "Dans l'hypothèse où vous utilisez un traitement local, quel(s) est (sont) celui (ceux) qui peu(ven)t être efficace(s) ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "5280",
+        "question": "Vous devez rechercher d'autre(s) localisation(s) d'une candidose sous la forme de :"
+      }
+    ]
+  },
+  {
+    "g": 68,
+    "ancien": 15,
+    "decision": {
+      "g": 15,
+      "n": "4",
+      "j": "Hypoacousie subaiguë persistante après une méningite guérie ; pas de surdité brutale actuelle décrite.",
+      "r": "p.4, Trouble de l'audition/acouphènes : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "10667",
+        "question": "Dans l'hypothèse d'une otite séreuse bilatérale l'audiométrie tonale montrera :"
+      }
+    ]
+  },
+  {
+    "g": 74,
+    "ancien": 17,
+    "decision": {
+      "g": 17,
+      "n": null,
+      "j": "Consultation pour difficultés scolaires et relationnelles anciennes, sans crise psychiatrique ni motif aigu de triage décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13785",
+        "question": "Parmi les éléments suivants, quel(s) est (sont) celui (ceux) qui fait (font) penser à une dépression ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13786",
+        "question": "Parmi les symptômes suivants, quel est celui qui se retrouve dans cette observation ?"
+      }
+    ]
+  },
+  {
+    "g": 80,
+    "ancien": 18,
+    "decision": {
+      "g": 18,
+      "n": "2",
+      "j": "Dyspnée avec saturation artérielle à 87 % à l'air au repos, sans détresse ni saturation de repos inférieure à 86 % décrite.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : saturation 86–90 %, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12831",
+        "question": "Chez ce malade, l'hypoxie peut s'expliquer par :"
+      }
+    ]
+  },
+  {
+    "g": 81,
+    "ancien": 19,
+    "decision": {
+      "g": 19,
+      "n": "1",
+      "j": "Nouveau-né transféré pour une détresse respiratoire explicitement décrite dès la première heure de vie.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : détresse respiratoire, tri 1"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "11443",
+        "question": "Parmi les arguments anamnestiques suivants, le (s) quel (s) plaide(nt) en faveur de l'infection néonatale ?"
+      }
+    ]
+  },
+  {
+    "g": 100,
+    "ancien": 20,
+    "decision": {
+      "g": 20,
+      "n": null,
+      "j": "Polyfractures et anomalies de coagulation, sans localisation traumatique, cinétique ni tolérance décrites ; le bilan seul ne permet pas de choisir le critère traumatique.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20910",
+        "question": "Parmi les gestes thérapeutiques suivants, indiquez celui (ceux) qui vous semble(nt) le mieux adapté à cette situation :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20908",
+        "question": "Indiquez parmi les axamens biologiques suivants, celui(ceux) dont la perturbation pourrait orienter vers le diagnostic étiologique :"
+      }
+    ]
+  },
+  {
+    "g": 117,
+    "ancien": 24,
+    "decision": {
+      "g": 24,
+      "n": null,
+      "j": "Suivi de début de grossesse sans plainte obstétricale aiguë ; tachycardies paroxystiques non quantifiées et temporalité non précisée.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "18230",
+        "question": "Parmi les examens suivants, le(s)quel(s) vous apparai(ssen)t indispensable(s) ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18232",
+        "question": "A quel(s) risque(s) serait exposée cette grossesse ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18234",
+        "question": "Revue à 36 SA, apparaissent des contractions utérines et une TA à 15/10, le foetus est en siège décomplété. Que proposez vous ?"
+      }
+    ]
+  },
+  {
+    "g": 118,
+    "ancien": 26,
+    "decision": {
+      "g": 26,
+      "n": "5",
+      "j": "Fissure commissurale labiale localisée et douloureuse, sans aphagie ni mauvaise tolérance décrites.",
+      "r": "p.4, Douleur de gorge/angine/stomatite : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7578",
+        "question": "Une consultation chez le dentiste :"
+      }
+    ]
+  },
+  {
+    "g": 120,
+    "ancien": 27,
+    "decision": {
+      "g": 27,
+      "n": null,
+      "j": "Dépistage sérologique maternel puis bilan d'un nouveau-né cliniquement normal ; pas de recours aigu décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7595",
+        "question": "Dans ces conditions il est logique de :"
+      }
+    ]
+  },
+  {
+    "g": 121,
+    "ancien": 29,
+    "decision": {
+      "g": 29,
+      "n": "2",
+      "j": "Déficit moteur et sensitif objectivé du membre supérieur ; aucun avis référent permettant le déclassement du déficit ancien n'est renseigné.",
+      "r": "p.3, Déficit moteur/sensitif : tri moyen 2 ; déclassement ancien soumis à avis référent"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9235",
+        "question": "L'examen clinique met donc en évidence un déficit, du ou des :"
+      }
+    ]
+  },
+  {
+    "g": 125,
+    "ancien": 30,
+    "decision": {
+      "g": 30,
+      "n": "4",
+      "j": "Polyarthralgies des coudes et genoux, sans fièvre ni signes articulaires locaux importants décrits ; le lupus reste une hypothèse.",
+      "r": "p.6, Douleur articulaire : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3812",
+        "question": "Le diagnostic étant confirmé, indiquez celui(ceux) qui vous paraisse(nt) utile(s) pour suivre l'évolution :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3813",
+        "question": "Citez la (les) localisation(s) clinique(s) pouvant mettre en jeu la vie du malade. :"
+      }
+    ]
+  },
+  {
+    "g": 128,
+    "ancien": 31,
+    "decision": {
+      "g": 31,
+      "n": "3B",
+      "j": "Bradycardie mesurée à 47/min sans mauvaise tolérance hémodynamique actuelle décrite ; douleurs thoraciques spontanément résolutives.",
+      "r": "p.1, Bradycardie : FC 40–50/min sans mauvaise tolérance, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17444",
+        "question": "Le traitement peut se compliquer de :"
+      }
+    ]
+  },
+  {
+    "g": 133,
+    "ancien": 32,
+    "decision": {
+      "g": 32,
+      "n": "4",
+      "j": "Anxiété chronique avec évitement phobique ; ni attaque de panique en cours ni idée suicidaire décrite.",
+      "r": "p.5, Anxiété/dépression/consultation psychiatrique : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13680",
+        "question": "Il est également utile de proposer :"
+      }
+    ]
+  },
+  {
+    "g": 135,
+    "ancien": 33,
+    "decision": {
+      "g": 33,
+      "n": null,
+      "j": "Syndrome néphrotique et pression dite basse sans valeur ; impossible de classer l'hypotension ou d'assimiler les œdèmes rénaux à une décompensation cardiaque.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8350",
+        "question": "Parmi les complications possibles, on retient :"
+      }
+    ]
+  },
+  {
+    "g": 136,
+    "ancien": 34,
+    "decision": {
+      "g": 34,
+      "n": null,
+      "j": "Bilan étiologique d'un syndrome néphrotique ; les complications vasculaires ne sont pas établies et aucun critère aigu de triage n'est suffisamment renseigné.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8286",
+        "question": "Parmi les propositions suivantes concernant ce cas, cochez la(les) proposition(s) exacte(s) :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8287",
+        "question": "La pression artérielle étant basse, vous pensez trouver dans ce contexte :"
+      }
+    ]
+  },
+  {
+    "g": 137,
+    "ancien": 36,
+    "decision": {
+      "g": 36,
+      "n": "2",
+      "j": "Membre inférieur douloureux, froid et cyanique avec aggravation brutale et pouls distaux absents.",
+      "r": "p.1, Membre douloureux/froid ou pâle/ischémie : cyanose ou début ≤24 h, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "18713",
+        "question": "Dans l'immédiat, quel(s) traitement(s) vous apparai(ssen)t justifié(s) ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18716",
+        "question": "Pour que les résultats de ces dosages soient interprétables, quelle(s) précaution(s) doit (doivent) être observée(s) absolument pour le prélèvement ?"
+      }
+    ]
+  },
+  {
+    "g": 145,
+    "ancien": 38,
+    "decision": {
+      "g": 38,
+      "n": "5",
+      "j": "Taches cutanées localisées au thorax, non prurigineuses, sans signe général ; la grossesse ne s'accompagne d'aucun problème obstétrical décrit.",
+      "r": "p.4, Éruptions cutanées : localisé, tri 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "1860",
+        "question": "Comment affirmer le diagnostic suspecte ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1862",
+        "question": "Le traitement à envisager en première intention :"
+      }
+    ]
+  },
+  {
+    "g": 147,
+    "ancien": 39,
+    "decision": {
+      "g": 39,
+      "n": "2",
+      "j": "Impotence douloureuse brutale avec pied pâle et froid, déficit sensitif et moteur et abolition des pouls distaux.",
+      "r": "p.1, Membre douloureux/froid ou pâle/ischémie : durée ≤24 h ou déficit moteur, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16536",
+        "question": "Quelle(s) est (sont) parmi les données rapportées dans cette observation celle(s) qui vous apparai(ssen)t plus évocatrice(s) d'une embolie artérielle que d'une thrombose aiguë sur artérite ?"
+      }
+    ]
+  },
+  {
+    "g": 149,
+    "ancien": 40,
+    "decision": {
+      "g": 40,
+      "n": "2",
+      "j": "Douleur hypogastrique décrite comme intense et hyperalgique avec défense et fièvre, en post-partum.",
+      "r": "p.2, Douleur abdominale : douleur sévère, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18101",
+        "question": "Le diagnostic est établi : que prescrit-on généralement ?"
+      }
+    ]
+  },
+  {
+    "g": 154,
+    "ancien": 41,
+    "decision": {
+      "g": 41,
+      "n": "4",
+      "j": "Masse pelvienne et pesanteur depuis deux mois sans douleur sévère ni symptômes d'occlusion décrits.",
+      "r": "p.2, Hernie/masse/distension abdominale : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18135",
+        "question": "L'examen histologique montre des cellules indifférenciées de grade III. Devant une exérèse tumorale incomplète, on décide de débuter une chimiothérapie qui comporte du Cisplatinum. Parmi les effets secondaires suivants, vous attribuez au Cisplatinum :"
+      }
+    ]
+  },
+  {
+    "g": 169,
+    "ancien": 45,
+    "decision": {
+      "g": 45,
+      "n": "3B",
+      "j": "Excitation et activités désordonnées avec insomnie, explicitement sans trouble majeur du comportement ni agitation dangereuse actuelle.",
+      "r": "p.5, Troubles du comportement/psychiatrie : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13517",
+        "question": "Parmi les psychotropes suivants quelle(s) catégorie(s) de médicaments vous paraissent les plus indiquées pour le traitement ou la prévention ?"
+      }
+    ]
+  },
+  {
+    "g": 171,
+    "ancien": 46,
+    "decision": {
+      "g": 46,
+      "n": "3B",
+      "j": "Excitation modérée et insomnie sans trouble majeur du comportement actuel ; les épisodes d'agitation sont des antécédents.",
+      "r": "p.5, Troubles du comportement/psychiatrie : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13829",
+        "question": "Quelle(s) mesure(s) médicolégale(s) est(sont) susceptible(s) d'être prise(s)dans ce cas ?"
+      }
+    ]
+  },
+  {
+    "g": 173,
+    "ancien": 47,
+    "decision": {
+      "g": 47,
+      "n": "2",
+      "j": "Fièvre à 39 °C, PAS à 90 mmHg et pouls à 120/min, chez une patiente sous chimiothérapie.",
+      "r": "p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3242",
+        "question": "La neutropénie peut-être attribué à :"
+      }
+    ]
+  },
+  {
+    "g": 184,
+    "ancien": 49,
+    "decision": {
+      "g": 49,
+      "n": "4",
+      "j": "Palpitations par accès avec extrasystoles documentées, sans malaise ni tachycardie soutenue quantifiée.",
+      "r": "p.1, Palpitations : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16425",
+        "question": "Quelles sont parmi ces 5 propositions thérapeutiques, les deux que l'on peut envisager chez cette patiente ?"
+      }
+    ]
+  },
+  {
+    "g": 188,
+    "ancien": 50,
+    "decision": {
+      "g": 50,
+      "n": "5",
+      "j": "Angine à fausses membranes et température à 38 °C, sans aphagie, mauvaise tolérance ou obstruction décrite ; la suspicion étiologique ne suffit pas à inventer une défaillance.",
+      "r": "p.4, Douleur de gorge/angine/stomatite : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "5096",
+        "question": "Retenez le ou les examen(s) d'orientation diagnostique obtenu(s) en urgence qui vous permettront d'adopter une conduite à tenir :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "5097",
+        "question": "Retenez le ou les éléments cliniques à retenir en faveur d'une angine diphtérique commune :"
+      }
+    ]
+  },
+  {
+    "g": 192,
+    "ancien": 52,
+    "decision": {
+      "g": 52,
+      "n": "2",
+      "j": "Douleur abdominale et apparition de selles hémorragiques ; le volume du saignement n'est pas décrit comme faible.",
+      "r": "p.2, Méléna/rectorragies : tri moyen 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11426",
+        "question": "Un bilan biologique est utile dans le purpura rhumatoïde, bien qu'aucun signe ne soit pathognomonique de l'affection. Sont habituellement retrouvés un ou plusieurs des signes biologiques suivants :"
+      }
+    ]
+  },
+  {
+    "g": 194,
+    "ancien": 53,
+    "decision": {
+      "g": 53,
+      "n": "2",
+      "j": "Délire corporel et hallucinations actives avec refus alimentaire.",
+      "r": "p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13625",
+        "question": "Le traitement de première intention comporte :"
+      }
+    ]
+  },
+  {
+    "g": 197,
+    "ancien": 54,
+    "decision": {
+      "g": 54,
+      "n": null,
+      "j": "Découverte radiographique systématique avec examen actuel normal et symptômes anciens régressés ; pas de plainte actuelle à trier.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12933",
+        "question": "Vous pouvez obtenir la preuve diagnostique de cette maladie par un ou plusieurs des examens suivants. Le(s)quel(s) ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12931",
+        "question": "Vous pensez à une sarcoïdose avec syndrome de Lofgren ; parmi les autres affections pouvant débuter par un érythème noueux, vous retenez :"
+      }
+    ]
+  },
+  {
+    "g": 198,
+    "ancien": 55,
+    "decision": {
+      "g": 55,
+      "n": "4",
+      "j": "Consultation psychiatrique pour anorexie évoluant depuis un an, sans décompensation somatique mesurée ni idée suicidaire décrite.",
+      "r": "p.5, Consultation psychiatrique : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "22295",
+        "question": "Cette patiente est hospitalisée en psychiatrie Quel traitement préconisez vous initialement ?"
+      }
+    ]
+  },
+  {
+    "g": 200,
+    "ancien": 56,
+    "decision": {
+      "g": 56,
+      "n": null,
+      "j": "Demande de contraception et conseils nutritionnels à partir d'un bilan chronique, sans symptôme aigu.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9681",
+        "question": "Dans cette hyperlipoprotéinémie on peut envisager la responsabilité d'un ou de plusieurs des facteurs suivants :"
+      }
+    ]
+  },
+  {
+    "g": 203,
+    "ancien": 57,
+    "decision": {
+      "g": 57,
+      "n": null,
+      "j": "Information sur la composition d'une contraception, sans maladie ni plainte aiguë.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20699",
+        "question": "Madame B. n'a finalement reçu aucun anticonvulsivant. Elle a continué le Minidril®. Elle vient vous voir car elle est enceinte. Quelle(s) hypothèse(s) l'expliquerai(en)t ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20698",
+        "question": "Après un accident de la voie publique, elle devient épileptique. Sa contraception par oestroprogestatifs n'est pas remise en cause, Quel(s) médicament(s) anticonvulsivant(s) peut(vent) interférer avec celle-ci en l'inactivant ?"
+      }
+    ]
+  },
+  {
+    "g": 209,
+    "ancien": 58,
+    "decision": {
+      "g": 58,
+      "n": "2",
+      "j": "Délire de persécution actif avec hallucinations et restriction alimentaire responsable d'une dénutrition.",
+      "r": "p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13473",
+        "question": "Quelle(s) évolution(s) est(sont) possible(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 215,
+    "ancien": 60,
+    "decision": {
+      "g": 60,
+      "n": null,
+      "j": "Interprétation et conduite face à une séroconversion toxoplasmique pendant le suivi de grossesse, sans symptôme aigu décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20467",
+        "question": "Si vous laissez se poursuivre la grossesse, quels examens demandez-vous à l'accouchement pour l'enfant ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20466",
+        "question": "A l'échographie foetale on recherchera plus particulièrement les anomalies suivantes :"
+      }
+    ]
+  },
+  {
+    "g": 217,
+    "ancien": 61,
+    "decision": {
+      "g": 61,
+      "n": "3B",
+      "j": "Amaigrissement objectivé de huit kilogrammes avec signes physiques d'hyperthyroïdie ; FC 110 sans critère de tachycardie sévère.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17426",
+        "question": "Parmi les symptômes notés chez cette patiente, quel(s) est (sont) celui (ceux) qui plaide(nt) en faveur d'une maladie de Basedow à l'origine de la thyréotoxicose ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17428",
+        "question": "Quel(s) examen(s) complémentaire(s) prescrire à la fin du premier mois de traitement ?"
+      }
+    ]
+  },
+  {
+    "g": 219,
+    "ancien": 62,
+    "decision": {
+      "g": 62,
+      "n": null,
+      "j": "Exploration d'une polyneuropathie toxique professionnelle suivie depuis plusieurs mois ; pas d'aggravation aiguë ni de données de tolérance pour classer une intoxication actuelle.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7205",
+        "question": "L'employeur doit légalement ou (réglementairement) :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7206",
+        "question": "Une consultation médicale de médecine du travail a pour but(s) :"
+      }
+    ]
+  },
+  {
+    "g": 224,
+    "ancien": 63,
+    "decision": {
+      "g": 63,
+      "n": null,
+      "j": "Douleurs d'effort récidivantes mais ECG demandé sous forme de QCM, sans résultat fourni ; les branches du triage coronarien dépendent de cet ECG.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16273",
+        "question": "Le bilan complémentaire que vous avez demandé rapporte une valeur anormale pour :"
+      }
+    ]
+  },
+  {
+    "g": 230,
+    "ancien": 64,
+    "decision": {
+      "g": 64,
+      "n": "4",
+      "j": "Glycémie actuelle à 15 mmol/l, sans cétonurie ni trouble de conscience décrit.",
+      "r": "p.8, Hyperglycémie : ≤20 mmol/l et cétose négative, tri 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17559",
+        "question": "Le régime (peut-être mal suivi) n'ayant pas permis d'obtenir un équilibre satisfaisant du diabète, vous proposez un traitement médicamenteux. Vous récusez les biguanides parce que :"
+      }
+    ]
+  },
+  {
+    "g": 231,
+    "ancien": 65,
+    "decision": {
+      "g": 65,
+      "n": null,
+      "j": "Bilan de troubles mnésiques progressifs anciens ; la confusion figure comme hypothèse de QCM et n'est pas établie dans le cas.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13556",
+        "question": "Peut ou peuvent plaider en faveur du diagnostic de maladie d Alzheimer :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13554",
+        "question": "Les propositions suivantes concernent le diagnostic étiologique d'un syndrome démentiel. Cochez celle ou celles qui est (sont) exacte(s) :"
+      }
+    ]
+  },
+  {
+    "g": 232,
+    "ancien": 66,
+    "decision": {
+      "g": 66,
+      "n": "5",
+      "j": "Ulcération génitale superficielle et indolore sans fièvre, avec examen général normal.",
+      "r": "p.2, Écoulement ou lésion cutanéomuqueuse génitale : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "1910",
+        "question": "Afin d'éliminer absolument un chancre mou, vous recherchez également des bacilles de ducreyi. Quelle(s) méthode(s) adoptez-vous pour ce faire ?"
+      }
+    ]
+  },
+  {
+    "g": 234,
+    "ancien": 67,
+    "decision": {
+      "g": 67,
+      "n": "4",
+      "j": "Lésion infectieuse localisée du cuir chevelu avec orifices purulents ; pas de fièvre ni de grande collection décrite.",
+      "r": "p.4, Abcès ou infection localisée de la peau : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1797",
+        "question": "Quelle(s) conduite(s) thérapeutique(s) adoptez-vous ?"
+      }
+    ]
+  },
+  {
+    "g": 240,
+    "ancien": 68,
+    "decision": {
+      "g": 68,
+      "n": "3B",
+      "j": "Arthrite avec hydarthrose importante et température de 38 à 39 °C.",
+      "r": "p.6, Douleur articulaire : fièvre ou signes locaux importants, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20935",
+        "question": "Parmi ces données, vous retenez en faveur du concept de spondylarthropathie séro-négative :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20934",
+        "question": "Vous demandez des radiographies, lesquelles ?"
+      }
+    ]
+  },
+  {
+    "g": 245,
+    "ancien": 70,
+    "decision": {
+      "g": 70,
+      "n": "2",
+      "j": "Agitation actuelle, propos délirants de transformation corporelle et attitudes d'écoute.",
+      "r": "p.5, Troubles du comportement/psychiatrie : agitation/délire/hallucinations, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13649",
+        "question": "Quelle(s) évolution(s), à long terme, est(sont) possible(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 250,
+    "ancien": 71,
+    "decision": {
+      "g": 71,
+      "n": "2",
+      "j": "Agitation d'installation brutale avec agressivité et idées délirantes de grandeur.",
+      "r": "p.5, Troubles du comportement/psychiatrie : agitation ou délire, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13742",
+        "question": "Parmi les traitements chimiothérapiques suivants, le ou lesquels peu(ven)t être prescrit(s) d'emblée avec utilité ?"
+      }
+    ]
+  },
+  {
+    "g": 251,
+    "ancien": 72,
+    "decision": {
+      "g": 72,
+      "n": "3A",
+      "j": "Douleurs thoraciques de type coronaire avec ECG de repos normal et facteurs de risque coronariens documentés.",
+      "r": "p.1, Douleur thoracique/SCA : ECG normal et comorbidité coronaire/facteurs de risque, tri 3A"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16235",
+        "question": "Laquelle(esquelles) parmi ces 5 propositions permet(tent) d'évoquer un mécanisme spasmodique à l'origine de cet angor ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16238",
+        "question": "Parmi ces données de l'observation, quelle(s) est (sont) celle(s) dont l'apparition a pu être favorisée par l'éthylisme ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16241",
+        "question": "Si l'hypothèse d'un angor spastique se confirme, quel(s) médicament(s) doit (doivent) à priori être exclu(s) chez ce patient ?"
+      }
+    ]
+  },
+  {
+    "g": 257,
+    "ancien": 74,
+    "decision": {
+      "g": 74,
+      "n": null,
+      "j": "Consultation nutritionnelle et bilan lipidique, sans plainte aiguë.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9662",
+        "question": "Parmi les propositions suivantes, laquelle ou lesquelles pourraient favoriser le surpoids de M.D. ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "9663",
+        "question": "L'interrogatoire et l'examen clinique de M. D. vous montrent les signes suivants. Le(s)quel(s) pourrai(en)t être lié(s) au surpoids ?"
+      }
+    ]
+  },
+  {
+    "g": 259,
+    "ancien": 75,
+    "decision": {
+      "g": 75,
+      "n": "3B",
+      "j": "Consultation pour une anomalie biologique rénale objectivée ; la douleur et la poussée hypertensive sont anciennes de quinze jours, sans symptôme actuel précisé.",
+      "r": "p.8, Anomalie de résultat biologique : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8127",
+        "question": "Une échographie est pratiquée. Le rein droit a un diamètre bipolaire de 63 mm, le rein gauche 108 mm, il n'y a pas de dilatation des cavités excrétrices. Avant les examens complémentaires, quelles sont les deux hypothèses recevables parmi les suivantes pour le diagnostic étiologique ?"
+      }
+    ]
+  },
+  {
+    "g": 271,
+    "ancien": 76,
+    "decision": {
+      "g": 76,
+      "n": "3B",
+      "j": "Toux productive avec fièvre à 39,5 °C et signes pulmonaires ; la compression cave mentionnée ensuite n'a pas de retentissement respiratoire décrit.",
+      "r": "p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12707",
+        "question": "Vous proposez initialement :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12709",
+        "question": "Sachant que le diagnostic retenu sera celui de cancer à petites cellules, le bilan d'extension doit comporter :"
+      }
+    ]
+  },
+  {
+    "g": 273,
+    "ancien": 79,
+    "decision": {
+      "g": 79,
+      "n": "1",
+      "j": "PAS à 60 mmHg lors de l'admission ; le coma décrit en stades n'est pas converti arbitrairement en Glasgow.",
+      "r": "p.1, Hypotension artérielle : PAS ≤70 mmHg, tri 1"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17292",
+        "question": "Parmi les solutés suivants, quels sont les deux qui vous paraissent le plus adaptés à la situation de ce patient, comme perfusion initiale ?"
+      }
+    ]
+  },
+  {
+    "g": 276,
+    "ancien": 80,
+    "decision": {
+      "g": 80,
+      "n": null,
+      "j": "Consultation systématique d'un sujet sans plainte avec hyperéosinophilie de dépistage ; pas de motif aigu de recours décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7617",
+        "question": "Cette éosinophilie peut traduire :"
+      }
+    ]
+  },
+  {
+    "g": 277,
+    "ancien": 81,
+    "decision": {
+      "g": 81,
+      "n": null,
+      "j": "Compression cave supérieure décrite sans dyspnée ni paramètres de tolérance ; pas de critère spécifique suffisamment discriminant dans la grille fournie.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12852",
+        "question": "La fibroscopie révèle une infiltration avec sténose partielle d'un orifice bronchique en rapport avec un cancer anaplasique à petites cellules (diagnostiqué à la biopsie). Quelle(s) mesure(s) thérapeutique(s) adopteriez-vous ?"
+      }
+    ]
+  },
+  {
+    "g": 283,
+    "ancien": 82,
+    "decision": {
+      "g": 82,
+      "n": "2",
+      "j": "Aggravation de dyspnée avec saturation à 87 % et orthopnée ; aucune détresse formellement décrite ni saturation <86 %.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : saturation 86–90 % ou orthopnée, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16718",
+        "question": "Les anomalies électrocardiographiques attendues devraient comporter :"
+      }
+    ]
+  },
+  {
+    "g": 284,
+    "ancien": 83,
+    "decision": {
+      "g": 83,
+      "n": null,
+      "j": "Surveillance biologique après douze jours en réanimation ; le choc initial ne définit pas un triage actuel et aucun symptôme contemporain du bilan n'est précisé.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "3249",
+        "question": "Peu de temps après la réception des résultats par le service on décide de replacer un cathéter sous-clavier. Dans ces conditions indiquez parmi les propositions suivantes celle(s) que vous retiendrez pour corriger rapidement l'anomalie de l'hémostase :"
+      }
+    ]
+  },
+  {
+    "g": 285,
+    "ancien": 84,
+    "decision": {
+      "g": 84,
+      "n": "3B",
+      "j": "Hémoptysies motivant l'hospitalisation avec dyspnée d'effort ; ni abondance, répétition quantifiée ni détresse décrite.",
+      "r": "p.6, Hémoptysie : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "12721",
+        "question": "Chez ce patient fumeur et silicotique, quel(s) diagnostic(s) les hémoptysies doivent elles faire évoquer ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "12720",
+        "question": "Quelle(s) affection(s) I'hippocratisme digital doit-il faire rechercher ?"
+      }
+    ]
+  },
+  {
+    "g": 289,
+    "ancien": 85,
+    "decision": {
+      "g": 85,
+      "n": null,
+      "j": "Adaptation du traitement phosphocalcique d'une insuffisance rénale chronique suivie, sans nouveau motif aigu décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14966",
+        "question": "Quel(s) produit(s) peut-on utiliser pour traiter son hypertension artérielle?"
+      }
+    ]
+  },
+  {
+    "g": 292,
+    "ancien": 86,
+    "decision": {
+      "g": 86,
+      "n": null,
+      "j": "Question de facteurs favorisant une lithiase après conseils et élimination de calculs ; l'intensité et la persistance d'une douleur actuelle ne sont pas établies.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6062",
+        "question": "Parmi les mesures thérapeutiques envisagées chez ce sujet en particulier, laquelle(lesquelles) vous parai(ssen)t adéquate(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 293,
+    "ancien": 88,
+    "decision": {
+      "g": 88,
+      "n": null,
+      "j": "Bilan métabolique de diabète découvert en médecine du travail ; cétose non renseignée, sans motif aigu distinct permettant une qualification fiable.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17407",
+        "question": "De manière hypothétique, quelle(s) est(sont) la(les) condition(s) qui rendrait (rendraient) d'emblée obligatoire l'insulinothérapie chez ce patient ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17409",
+        "question": "Vous décidez de ne pas choisir les biguanides comme premier traitement médicamenteux de ce patient, pourquoi ?"
+      }
+    ]
+  },
+  {
+    "g": 302,
+    "ancien": 89,
+    "decision": {
+      "g": 89,
+      "n": "3B",
+      "j": "Grande asthénie avec amaigrissement objectivé de cinq kilogrammes et anémie ; la faiblesse ressentie n'est pas un déficit moteur objectivé.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21042",
+        "question": "Quel(s) diagnostic(s) évoquez-vous en priorité ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21047",
+        "question": "En ce qui concerne l'insuffisance rénale quelle(s) hypothèse(s) évoquez-vous chez ce malade ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21046",
+        "question": "La calcémie est trouvée à 3,2 mmol/l, parmi les traitements suivants lequel ou lesquels est (sont) envisageable(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 308,
+    "ancien": 90,
+    "decision": {
+      "g": 90,
+      "n": "5",
+      "j": "Lombalgies depuis un mois, explicitement sans fièvre ni altération générale ; aucun déficit neurologique rapporté.",
+      "r": "p.6, Douleur rachidienne : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "5933",
+        "question": "Parmi les propositions d'examens radiographiques suivantes, quelles sont les deux qui vous paraissent les plus utiles pour confirmer le diagnostic de spondylarthrite ankylosante ?"
+      }
+    ]
+  },
+  {
+    "g": 309,
+    "ancien": 92,
+    "decision": {
+      "g": 92,
+      "n": "5",
+      "j": "Douleurs lombaires depuis un mois, sans fièvre ni déficit sensitif ou moteur objectivé ; l'empêchement douloureux à se lever n'est pas assimilé à une paralysie.",
+      "r": "p.6, Douleur rachidienne : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6325",
+        "question": "Certains événements précipitent la survenue d'une insuffisance rénale. Lesquels ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6324",
+        "question": "Sous l'effet de ce traitement l'amélioration se jugera sur la surveillance de certains examens appréciant la :"
+      }
+    ]
+  },
+  {
+    "g": 311,
+    "ancien": 94,
+    "decision": {
+      "g": 94,
+      "n": "4",
+      "j": "Parasitose prurigineuse avec lésions sur plusieurs territoires (poignets, doigts et creux axillaires), sans fièvre ni signes locaux importants.",
+      "r": "p.4, Morsure/piqûre/prurit/parasitose : étendu, tri 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7635",
+        "question": "Dans la gale :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7636",
+        "question": "Dans la gale :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7637",
+        "question": "Dans la gale du nourrisson :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7632",
+        "question": "A propos de la gale dont souffre ce patient, il est exact que :"
+      }
+    ]
+  },
+  {
+    "g": 317,
+    "ancien": 95,
+    "decision": {
+      "g": 95,
+      "n": "3B",
+      "j": "PAS actuelle 180–190 mmHg et examen clinique normal ; la valeur 220 appartient à un épisode antérieur.",
+      "r": "p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels associés, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "16349",
+        "question": "La consommation de réglisse peut donner une hypertension artérielle, en faveur de cette étiologie vous retenez :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16352",
+        "question": "Un traitement par Aldactone® 100 mg/jour est mis en route. Quel(s) résultat(s) attendez-vous ?"
+      }
+    ]
+  },
+  {
+    "g": 324,
+    "ancien": 96,
+    "decision": {
+      "g": 96,
+      "n": "2",
+      "j": "Violence récente envers l'épouse et conviction délirante de jalousie motivant l'admission en urgence.",
+      "r": "p.5, Troubles du comportement/psychiatrie : violence ou délire, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13694",
+        "question": "Parmi les éléments cliniques évocateurs de dangerosité (actuelle et future) vous retenez :"
+      }
+    ]
+  },
+  {
+    "g": 326,
+    "ancien": 97,
+    "decision": {
+      "g": 97,
+      "n": "3B",
+      "j": "Recours pour insuffisance rénale biologique ; les symptômes douloureux et hypertensifs datent de quinze jours et ne sont pas décrits comme actuels.",
+      "r": "p.8, Anomalie de résultat biologique : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "21112",
+        "question": "Une échographie est pratiquée. Le rein droit a une hauteur de 63 mm, le rein gauche 110 mm, il n'y a pas de dilatation des cavités excrétrices. Avant les examens complémentaires, quelles sont les deux hypothèses recevables parmi les suivantes pour le diagnostic étiologique :"
+      }
+    ]
+  },
+  {
+    "g": 327,
+    "ancien": 98,
+    "decision": {
+      "g": 98,
+      "n": "3B",
+      "j": "Angine avec dysphagie importante, altérant la tolérance locale ; aucune obstruction ni aphagie complète décrite.",
+      "r": "p.4, Douleur de gorge/angine/stomatite : mauvaise tolérance, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18736",
+        "question": "Indiquez les deux examens qui vous paraissent les plus importants pour compléter votre bilan diagnostique :"
+      }
+    ]
+  },
+  {
+    "g": 348,
+    "ancien": 101,
+    "decision": {
+      "g": 101,
+      "n": "3B",
+      "j": "Ictère progressif actuel avec amaigrissement et douleurs épigastriques vagues, sans fièvre ni douleur sévère.",
+      "r": "p.2, Ictère : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20964",
+        "question": "Pour affirmer une cholestase extra-hépatique I'échographie :"
+      }
+    ]
+  },
+  {
+    "g": 349,
+    "ancien": 102,
+    "decision": {
+      "g": 102,
+      "n": "2",
+      "j": "Hallucinations et idées délirantes persistantes après prise de LSD, sans trouble de conscience décrit.",
+      "r": "p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13602",
+        "question": "Quelle est ou quelles sont la ou les modalité(s) évolutive(s) possible(s) au cours des deux années suivantes ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13599",
+        "question": "Quel ou quels sont les éléments sémiologiques du diagnostic ?"
+      }
+    ]
+  },
+  {
+    "g": 352,
+    "ancien": 103,
+    "decision": {
+      "g": 103,
+      "n": "2",
+      "j": "PAS actuelle à 90 mmHg, associée à douleur thoracique et dyspnée.",
+      "r": "p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16507",
+        "question": "En dehors de la surélévation de la coupole diaphragmatique, on peut retrouver chez ce malade à la radiographie pulmonaire :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16508",
+        "question": "Pour avoir une confirmation diagnostique de la maladie thrombo embolique. vous pouvez éventuellement demander :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16509",
+        "question": "Dans l'embolie pulmonaire. on retrouve habituellement le ou les signes cliniques suivants :"
+      }
+    ]
+  },
+  {
+    "g": 357,
+    "ancien": 104,
+    "decision": {
+      "g": 104,
+      "n": null,
+      "j": "Récit de purpura récidivant : fièvre et arthralgies concernent l'épisode précédent, sans température actuelle ni critères spécifiques suffisants pour classer le recours présent.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "11510",
+        "question": "Parmi les solutions thérapeutiques suivantes, vous devez envisager :"
+      }
+    ]
+  },
+  {
+    "g": 358,
+    "ancien": 105,
+    "decision": {
+      "g": 105,
+      "n": "2",
+      "j": "Fièvre actuelle à 38,2 °C associée à un purpura, indépendamment du diagnostic étiologique suggéré.",
+      "r": "p.1, Fièvre : purpura associé, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11709",
+        "question": "Parmi les complications suivantes, vous redoutez au cours du purpura rhumatoïde :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "11708",
+        "question": "En fait l'examen clinique et les données hématologiques permettent d'affirmer qu'il s'agit d'un purpura rhumatoïde qui est compatible avec :"
+      }
+    ]
+  },
+  {
+    "g": 363,
+    "ancien": 107,
+    "decision": {
+      "g": 107,
+      "n": null,
+      "j": "Calcul de sensibilité, spécificité et effectifs attendus ; aucun recours clinique individuel.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14232",
+        "question": "Votre deuxième campagne de dépistage s'applique à une population où la prévalence de la maladie est plus élevée :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14229",
+        "question": "On hésite entre deux seuils de normalité : A = 30 unités internationales, B = 20 unités internationales. On peut prévoir avec certitude que :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14230",
+        "question": "Si l'on choisit une valeur seuil telle que le test a une spécificité de 100%. Cela implique que :"
+      }
+    ]
+  },
+  {
+    "g": 367,
+    "ancien": 108,
+    "decision": {
+      "g": 108,
+      "n": "3B",
+      "j": "Première crise dyspnéique d'asthme ; ni détresse caractérisée, DEP, dyspnée à la parole ni tirage renseignés. Les signes de gravité sont à rechercher et non déjà observés.",
+      "r": "p.6, Asthme ou aggravation BPCO : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12740",
+        "question": "Grâce à votre traitement, cette première crise cède rapidement. Vous revoyez votre jeune malade le lendemain et vous diagnostiquez une atopie. Parmi ces éléments, le(s) quel(s) vous parai(ssen)t orienter dans ce sens ?"
+      }
+    ]
+  },
+  {
+    "g": 374,
+    "ancien": 109,
+    "decision": {
+      "g": 109,
+      "n": null,
+      "j": "Traitement à poursuivre après la crise et bilan à quatre jours ; le déficit s'atténue et l'état actuel n'est pas précisé, empêchant de dater un triage unique.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "11608",
+        "question": "Quel(s) est(sont) le(s) risque(s) encouru(s) à l'occasion d'une telle crise ?"
+      }
+    ]
+  },
+  {
+    "g": 384,
+    "ancien": 110,
+    "decision": {
+      "g": 110,
+      "n": "5",
+      "j": "Écoulement urétral et brûlures mictionnelles depuis la veille sans fièvre décrite ; les complications sont seulement recherchées.",
+      "r": "p.2, Écoulement/lésion génitale et dysurie : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1839",
+        "question": "Chez la partenaire de notre patient vous devez retenir en faveur d'une atteinte uro-génitale basse gonococcique :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1835",
+        "question": "Devant une uréthrite antérieure aiguë, le germe le plus souvent rencontré est neisseria gonorrhoease, mais il est possible d'incriminer également :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1840",
+        "question": "Dans le cas d'une uréthrite gonococcique, parmi les protocoles thérapeutiques suivants, le(s)quel(s) est (sont) habituellement efficace(s) :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1838",
+        "question": "Neisseria gonorrhoeae est un germe :"
+      }
+    ]
+  },
+  {
+    "g": 386,
+    "ancien": 111,
+    "decision": {
+      "g": 111,
+      "n": "4",
+      "j": "Douleur et raideur du genou avec limitation chronique, sans fièvre ni signes locaux importants décrits.",
+      "r": "p.6, Douleur articulaire : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17381",
+        "question": "Au cours de cette maladie, il est habituel que la radiologie montre également :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17384",
+        "question": "Quel(s) traitement(s) de fond peu(ven)t être envisagé(s) chez ce patient ?"
+      }
+    ]
+  },
+  {
+    "g": 401,
+    "ancien": 114,
+    "decision": {
+      "g": 114,
+      "n": null,
+      "j": "Pharmacologie d'une chimiothérapie programmée ; aucune complication clinique actuelle.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "15024",
+        "question": "La vincristine est :"
+      }
+    ]
+  },
+  {
+    "g": 408,
+    "ancien": 117,
+    "decision": {
+      "g": 117,
+      "n": null,
+      "j": "Œdème et urines colorées avec suspicion de glomérulonéphrite, sans hématurie formellement décrite ni critère discriminant de gravité ; question histologique.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "18752",
+        "question": "Le traitement que vous allez proposer devant ce tableau clinique comporte:"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18751",
+        "question": "Quelle(s) pertubation(s) sont habituelle(s) au début de la GNA ?"
+      }
+    ]
+  },
+  {
+    "g": 410,
+    "ancien": 121,
+    "decision": {
+      "g": 121,
+      "n": "4",
+      "j": "Lésions cutanées infectieuses croûteuses sur fond d'eczéma, sans fièvre ni abcès volumineux décrits.",
+      "r": "p.4, Abcès ou infection localisée de la peau : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "2076",
+        "question": "Quels sont les deux diagnostics que vous évoquez chez ce patient ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "2079",
+        "question": "Concernant l'affection récente, la ou les thérapeutique(s) suivante(s) peut ou peuvent être indiquée(s) :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "2080",
+        "question": "En faveur du diagnostic de l'affection présente depuis un an, vous retenez :"
+      }
+    ]
+  },
+  {
+    "g": 412,
+    "ancien": 123,
+    "decision": {
+      "g": 123,
+      "n": "2",
+      "j": "Céphalées récentes de plus en plus intenses avec vomissements matinaux et signes d'hypertension intracrânienne.",
+      "r": "p.3, Céphalée : inhabituelle/intense, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11692",
+        "question": "Ce tableau évoque une hypertension intracrânienne (HTIC). Quel(s) examen(s) permette(nt) de la confirmer ?"
+      }
+    ]
+  },
+  {
+    "g": 415,
+    "ancien": 124,
+    "decision": {
+      "g": 124,
+      "n": "4",
+      "j": "Lésions infectieuses cutanées croûteuses sur plusieurs sites, sans fièvre ni abcès volumineux décrits.",
+      "r": "p.4, Abcès ou infection localisée de la peau : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "2098",
+        "question": "Le ou les germe(s) en cause dans les lésions croûteuses du visage peut(vent) être :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "2097",
+        "question": "Quel(s) diagnostic(s) évoque-vous ?"
+      }
+    ]
+  },
+  {
+    "g": 427,
+    "ancien": 128,
+    "decision": {
+      "g": 128,
+      "n": "3B",
+      "j": "Diarrhée persistante avec dénutrition avancée objectivée et fièvre à 38,5 °C.",
+      "r": "p.2, Diarrhée : mauvaise tolérance, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "5430",
+        "question": "Quelles sont les deux propriétés essentielles que doit présenter un antibiotique pour être efficace dans le traitement de la fièvre thyphoïde ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "5427",
+        "question": "Parmi les 5 examens complémentaires suivants, quels sont les 3 examens les plus urgents à pratiquer ?"
+      }
+    ]
+  },
+  {
+    "g": 443,
+    "ancien": 132,
+    "decision": {
+      "g": 132,
+      "n": null,
+      "j": "Bilan de céphalées professionnelles évoluant depuis des mois et disparaissant hors travail ; exposition actuelle et instant symptomatique non établis pour un triage d'intoxication.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7119",
+        "question": "Le bilan vous révèle une oxycarbonémie à 2 ml pour 100 ml, outre l'exposition professionnelle, quelle(s) en est(sont) la(les) cause(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 449,
+    "ancien": 134,
+    "decision": {
+      "g": 134,
+      "n": "2",
+      "j": "Céphalées récentes et mal calmées avec flou papillaire ; les crises espacées depuis 25 mois ne sont pas assimilées à un état convulsif en cours.",
+      "r": "p.3, Céphalée : inhabituelle/premier épisode, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "15580",
+        "question": "Cette sémiologie peut faire évoquer une lésion intracrânienne siégeant :"
+      }
+    ]
+  },
+  {
+    "g": 455,
+    "ancien": 135,
+    "decision": {
+      "g": 135,
+      "n": "4",
+      "j": "Prurit et lésions de grattage disséminées sur membres et tronc, sans signe général.",
+      "r": "p.4, Prurit/parasitose : étendu, tri 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2029",
+        "question": "Le traitement prescrit doit être complété par :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2027",
+        "question": "Les données de l'examen clinique sont incomplètes chez ce patient atteint de gale, on aurait pu voir :"
+      }
+    ]
+  },
+  {
+    "g": 456,
+    "ancien": 136,
+    "decision": {
+      "g": 136,
+      "n": "3B",
+      "j": "Traumatisme crânien avec perte de connaissance, examen neurologique actuellement normal ; rhinorrhée claire non assimilée arbitrairement à une otorragie.",
+      "r": "p.7, Traumatisme crânien : perte de connaissance avant ou après, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9256",
+        "question": "Quels examens sont utiles pour localiser la brèche ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9255",
+        "question": "Dans ce cas-là :"
+      }
+    ]
+  },
+  {
+    "g": 470,
+    "ancien": 139,
+    "decision": {
+      "g": 139,
+      "n": "5",
+      "j": "Petit écoulement urétral et brûlures mictionnelles actuels, sans fièvre ; l'épisode antérieur plus abondant n'est pas considéré comme actuel.",
+      "r": "p.2, Écoulement/lésion génitale ou dysurie : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14962",
+        "question": "Le second épisode pour lequel vient consulter le patient évoque une infection à :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "14963",
+        "question": "Après les examens de laboratoire, vous prescrivez immédiatement :"
+      }
+    ]
+  },
+  {
+    "g": 471,
+    "ancien": 140,
+    "decision": {
+      "g": 140,
+      "n": "4",
+      "j": "Au dernier examen, éruption prurigineuse disséminée sur presque tout le tégument ; la fièvre de l'épisode initial n'est pas dite persistante.",
+      "r": "p.4, Éruption : étendu, tri 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "1872",
+        "question": "Dans l'hypothèse d'une mononucléose infectieuse, et à propos de l'éruption cutanée, il est vrai que :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "1870",
+        "question": "Au cas où vous évoqueriez une toxidermie, quels sont parmi les médicaments suivants. les 3 que vous suspecteriez le plus ?"
+      }
+    ]
+  },
+  {
+    "g": 473,
+    "ancien": 142,
+    "decision": {
+      "g": 142,
+      "n": "3B",
+      "j": "Douleur actuelle du flanc droit sans intensité sévère explicitée ni fièvre ; les indications chirurgicales ne sont pas des complications observées.",
+      "r": "p.2, Douleur de la fosse lombaire/du flanc : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8505",
+        "question": "Le diagnostic d'obstacle par un calcul de 5 mm de diamètre au niveau de l'uretère lombaire droit a été posé ; vous décidez de :"
+      }
+    ]
+  },
+  {
+    "g": 475,
+    "ancien": 143,
+    "decision": {
+      "g": 143,
+      "n": "2",
+      "j": "Agitation actuelle avec idées délirantes de grandeur, amené par les pompiers.",
+      "r": "p.5, Troubles du comportement/psychiatrie : agitation/délire, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21311",
+        "question": "Parmi les éléments sémiologiques suivants, lesquels sont présents dans la description clinique ?"
+      }
+    ]
+  },
+  {
+    "g": 486,
+    "ancien": 144,
+    "decision": {
+      "g": 144,
+      "n": "3B",
+      "j": "Diplopie progressivement aggravée avec examen sans déficit moteur ; pas de début brutal ni de défaillance bulbaire actuelle objectivée.",
+      "r": "p.4, Trouble visuel : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9260",
+        "question": "Contribura(ont) également au diagnostic :"
+      }
+    ]
+  },
+  {
+    "g": 488,
+    "ancien": 145,
+    "decision": {
+      "g": 145,
+      "n": "3B",
+      "j": "Subictère actuel et amaigrissement objectivé de six kilogrammes, sans douleur sévère ni trouble de conscience décrit.",
+      "r": "p.2, Ictère : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "4539",
+        "question": "Le vin est la boisson alcoolisée la plus consommée par ce patient et il est exact que :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "4540",
+        "question": "L'hémogramme initial est le suivant :- hématies:4 850.000/mm3 - hémoglobine:130 g/l - VGM:107 microns cubes - leucocytes:11 000/mm3 dont 85 % de PN- plaquettes:50 000/mm3.Vous en concluez que :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "4541",
+        "question": "Le dosage des transaminases donne le résultat suivant : <SGOT (ASAT) : 110 Ul/l -<SGPT (ALAT) : 90 Ul/l.Une biopsie hépatique est pratiquée. Vous retenez en faveur d'une hépatite alcoolique aiguë ?"
+      }
+    ]
+  },
+  {
+    "g": 502,
+    "ancien": 149,
+    "decision": {
+      "g": 149,
+      "n": "5",
+      "j": "Sciatique douloureuse avec examen neurologique normal, sans fièvre ni impotence rapportée.",
+      "r": "p.6, Douleur de membre/sciatique : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6037",
+        "question": "En faveur d'un conflit discoradiculaire, vous retenez dans ce cas :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6040",
+        "question": "L'état de ce patient justifie particulièrement :"
+      }
+    ]
+  },
+  {
+    "g": 504,
+    "ancien": 150,
+    "decision": {
+      "g": 150,
+      "n": null,
+      "j": "La question se place après une splénectomie sans décrire l'état postopératoire ; la présentation initiale ne permet pas un triage de cette nouvelle étape.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "3054",
+        "question": "Quel(s) examen(s) vous parai(ssen)t utile(s) pour étayer cette (ces) hypothèse(s) ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "3050",
+        "question": "Le tableau clinique est compatible avec un ou plusieurs des états suivants :"
+      }
+    ]
+  },
+  {
+    "g": 509,
+    "ancien": 151,
+    "decision": {
+      "g": 151,
+      "n": null,
+      "j": "Conseils nutritionnels pour diabète équilibré, examen clinique normal et absence de plainte aiguë.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9651",
+        "question": "Quel(s) changement(s) de l'alimentation doit-on proposer ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "9654",
+        "question": "Il existe de fréquents pics hyperglycémiques après le petit déjeuner. Celui-ci est constitué de thé, 75 g de pain et 10 g de confiture. Une diminution du pic hyperglycémique pourrait vraisemblablement être obtenue par :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "9655",
+        "question": "Pendant une partie de tennis, des hypoglycémies apparaissent assez fréquemment avec parfois quelques traces d'acétonurie. Les aliments de choix à prendre pendant la partie sont :"
+      }
+    ]
+  },
+  {
+    "g": 511,
+    "ancien": 152,
+    "decision": {
+      "g": 152,
+      "n": "3B",
+      "j": "Toux et expectoration avec fièvre à 38 °C et baisse de l'état général ; pas de détresse respiratoire décrite.",
+      "r": "p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "12915",
+        "question": "Quel(s) examen(s) devra-t-on demander d'emblée pour orienter la thérapeutique ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12916",
+        "question": "En l'absence de contre-indication précise, vers quel(s) antibiotique(s) se portera votre choix ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12920",
+        "question": "Que ferez-vous vis à vis des enfants ?"
+      }
+    ]
+  },
+  {
+    "g": 512,
+    "ancien": 153,
+    "decision": {
+      "g": 153,
+      "n": "5",
+      "j": "Ulcération génitale récente avec adénopathie locale, sans fièvre ni mauvaise tolérance rapportée.",
+      "r": "p.2, Écoulement ou lésion cutanéomuqueuse génitale : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14829",
+        "question": "Quels sont les examens qui sont positifs à ce stade de l'infection?"
+      }
+    ]
+  },
+  {
+    "g": 524,
+    "ancien": 156,
+    "decision": {
+      "g": 156,
+      "n": null,
+      "j": "Perte de connaissance brutale sans indication de récupération, conscience actuelle, constantes ou signes de crise observés ; impossible de distinguer malaise résolu et coma persistant.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8940",
+        "question": "Parmi les éléments ci-dessous vous retenez en faveur d'une épilepsie lésionnelle :"
+      }
+    ]
+  },
+  {
+    "g": 525,
+    "ancien": 157,
+    "decision": {
+      "g": 157,
+      "n": "2",
+      "j": "Agitation actuelle avec désinhibition et agressions récentes des voisins.",
+      "r": "p.5, Troubles du comportement/psychiatrie : agitation/violence, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13659",
+        "question": "Quelle(s) mesure(s) doit-on prendre pour ce patient dans l'immédiat ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13661",
+        "question": "Quel(s) traitement(s) au long cours peut-on proposer chez ce malade ?"
+      }
+    ]
+  },
+  {
+    "g": 528,
+    "ancien": 158,
+    "decision": {
+      "g": 158,
+      "n": "3B",
+      "j": "Hématurie objectivée avec insuffisance rénale ; pas de saignement abondant actif, anurie ni défaillance respiratoire décrits.",
+      "r": "p.2, Hématurie : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8345",
+        "question": "Dans l'hypothèse où existerait une prolifération extra capillaire diffuse dans la chambre de Bowman des glomérules de ce patient, quel(s) traitement(s) est(sont) envisageable(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 538,
+    "ancien": 161,
+    "decision": {
+      "g": 161,
+      "n": "2",
+      "j": "État d'agitation anxieuse et confusion actuelles ; tachycardie à 120/min sans hypotension.",
+      "r": "p.5, Troubles du comportement/psychiatrie : agitation, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "9196",
+        "question": "Les données biologiques suggèrent :"
+      }
+    ]
+  },
+  {
+    "g": 544,
+    "ancien": 163,
+    "decision": {
+      "g": 163,
+      "n": "3B",
+      "j": "Asthénie et amaigrissement avec pâleur, organomégalie et anémie objectivées, sans défaillance actuelle décrite.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "3172",
+        "question": "Parmi les examens suivants, lequel ou lesquels vous parait ou vous paraissent utile(s) pour expliquer l'état hématologique ?"
+      }
+    ]
+  },
+  {
+    "g": 564,
+    "ancien": 165,
+    "decision": {
+      "g": 165,
+      "n": null,
+      "j": "La question porte sur la prise en charge après sortie de cure de sevrage ; l'état clinique de sortie n'est pas décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6780",
+        "question": "Parmi les troubles suivants, dont se plaint le patient, l'alcoolisme chronique peut être responsable de :"
+      }
+    ]
+  },
+  {
+    "g": 568,
+    "ancien": 166,
+    "decision": {
+      "g": 166,
+      "n": "2",
+      "j": "Hallucinations visuelles, auditives et tactiles avec désorientation ; l'origine toxique reste une hypothèse non nécessaire au classement.",
+      "r": "p.5, Troubles du comportement/psychiatrie : hallucinations, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13549",
+        "question": "Si malgré les dires du frère on suspecte un alcoolisme, ce diagnostic pourra être confirmé par :"
+      }
+    ]
+  },
+  {
+    "g": 576,
+    "ancien": 168,
+    "decision": {
+      "g": 168,
+      "n": "3B",
+      "j": "Ictère conjonctival avec asthénie et signes objectifs de maladie hépatique, sans trouble de conscience ou hémorragie active décrit.",
+      "r": "p.2, Ictère : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "3129",
+        "question": "Indiquez, parmi les médicaments suivants, celui (ceux) qui risque(nt) d'aggraver l'anémie de ce malade, voire d'entraîner une grande pancytopénie :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3128",
+        "question": "Parmi les mécanismes pouvant intervenir dans la genèse de l'anémie chez ce malade, vous retenez :"
+      }
+    ]
+  },
+  {
+    "g": 579,
+    "ancien": 169,
+    "decision": {
+      "g": 169,
+      "n": "4",
+      "j": "Tuméfaction cervicale récente sans fièvre ni signes inflammatoires locaux importants décrits.",
+      "r": "p.4, Tuméfaction ORL ou cervicale : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "10646",
+        "question": "Si un traitement chirurgical est retenu, que faut-il conseiller au malade ?"
+      }
+    ]
+  },
+  {
+    "g": 581,
+    "ancien": 170,
+    "decision": {
+      "g": 170,
+      "n": "5",
+      "j": "Otalgie isolée depuis trois semaines chez un sujet apyrétique en bon état général.",
+      "r": "p.4, Pathologie de l'oreille/otite : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "15002",
+        "question": "Parmi les éléments de cette observation, le(s)quels vous ont permis de retenir, à ce stade, ce(s) diagnostic(s)?"
+      }
+    ]
+  },
+  {
+    "g": 583,
+    "ancien": 171,
+    "decision": {
+      "g": 171,
+      "n": null,
+      "j": "Évaluation de facteurs de risque d'une petite tumeur cutanée indolore ; pas de rubrique tumorale spécifique ni de plainte aiguë décrite.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21013",
+        "question": "Quels sont les signes histologiques de cette lésion ?"
+      }
+    ]
+  },
+  {
+    "g": 592,
+    "ancien": 172,
+    "decision": {
+      "g": 172,
+      "n": "3B",
+      "j": "Ictère conjonctival avec fatigue et nausées, sans trouble de conscience ni autre signe de défaillance décrit.",
+      "r": "p.2, Ictère : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "4400",
+        "question": "Au cours des hépatites alcooliques, on peut observer biologiquement :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "4399",
+        "question": "Au cours des hépatites alcooliques, on peut observer cliniquement :"
+      }
+    ]
+  },
+  {
+    "g": 597,
+    "ancien": 174,
+    "decision": {
+      "g": 174,
+      "n": "2",
+      "j": "Vertiges récents avec hypoesthésie cornéenne et signes neurologiques associés, distincts de la surdité ancienne.",
+      "r": "p.3, Vertiges/trouble de l'équilibre : signes neurologiques associés, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "9122",
+        "question": "Quelle(s) autre(s) tumeur(s) est(sont) susceptible(s) de survenir chez ce malade, avec une fréquence significative ?"
+      }
+    ]
+  },
+  {
+    "g": 603,
+    "ancien": 176,
+    "decision": {
+      "g": 176,
+      "n": "2",
+      "j": "PAS à 80 mmHg avec tachycardie et douleur abdominale actuelle.",
+      "r": "p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "4533",
+        "question": "A quel(s) examen(s) complémentaire(s) pouvez-vous faire appel pour étayer votre diagnostic ?"
+      }
+    ]
+  },
+  {
+    "g": 606,
+    "ancien": 177,
+    "decision": {
+      "g": 177,
+      "n": "3B",
+      "j": "Dyspnée et lipothymies à l'effort, sans détresse au repos ni paramètres de gravité décrits.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "16266",
+        "question": "Parmi les éléments d'auscultation suivants, il est logique de retrouver dans le cadre de cette cardiopathie :"
+      }
+    ]
+  },
+  {
+    "g": 610,
+    "ancien": 178,
+    "decision": {
+      "g": 178,
+      "n": null,
+      "j": "Bilan radiologique et réparation médico-légale d'un cancer sur pneumoconiose suivie, sans plainte aiguë actuelle.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "12960",
+        "question": "Parmi les manifestations pathologiques suivantes, quelle(s) est(sont) celle(s) qui ouvre(nt) droit à réparation chez le mineur de charbon pneumoconiotique ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12956",
+        "question": "Des pseudotumeurs pneumoconiotiques auraient pu se discuter chez ce malade. Généralement ces pseudotumeurs :"
+      }
+    ]
+  },
+  {
+    "g": 615,
+    "ancien": 179,
+    "decision": {
+      "g": 179,
+      "n": "3B",
+      "j": "Œil rouge douloureux depuis 48 heures avec iridocyclite ; pas de début brutal ni douleur intense explicitée.",
+      "r": "p.4, Trouble visuel/œil douloureux : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10276",
+        "question": "Parmi les signes fonctionnels suivants, le(s)quel(s) accompagne(nt) une iridocyclite ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10277",
+        "question": "L'augmentation de la pression intra-oculaire constatée sur l'oeil droit peut être rattachée à :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10274",
+        "question": "Parmi les signes cliniques suivants, le(s)quel(s) vous permet(tent) de poser le diagnostic d'iridocyclite ?"
+      }
+    ]
+  },
+  {
+    "g": 617,
+    "ancien": 181,
+    "decision": {
+      "g": 181,
+      "n": "4",
+      "j": "Arthrite aiguë goutteuse du genou sans fièvre ni signes locaux importants décrits ; les effets indésirables cités sont anciens.",
+      "r": "p.6, Douleur articulaire : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20835",
+        "question": "Quels sont les arguments qui justifient le traitement de l'hyper-uricémie chez ce malade ?"
+      }
+    ]
+  },
+  {
+    "g": 618,
+    "ancien": 182,
+    "decision": {
+      "g": 182,
+      "n": "4",
+      "j": "Ascite avec distension abdominale sans douleur, fièvre, dyspnée ou encéphalopathie décrite.",
+      "r": "p.2, Masse/distension abdominale : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "4469",
+        "question": "Avant même de débuter un éventuel traitement diurétique, vous proposez pour traiter cette ascite :"
+      }
+    ]
+  },
+  {
+    "g": 620,
+    "ancien": 183,
+    "decision": {
+      "g": 183,
+      "n": "3B",
+      "j": "Aggravation respiratoire sur bronchite chronique avec polypnée non chiffrée ; ni détresse, orthopnée, tirage ni saturation discriminante décrits.",
+      "r": "p.6, Asthme ou aggravation BPCO : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "12961",
+        "question": "Quelle(s) conduite(s) pratique(s) tenir devant un tel malade ?"
+      }
+    ]
+  },
+  {
+    "g": 627,
+    "ancien": 185,
+    "decision": {
+      "g": 185,
+      "n": "3B",
+      "j": "Dyspnée d'effort avec pâleur et anémie, sans détresse respiratoire ni critère de majoration décrit ; complications thérapeutiques seulement possibles.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3045",
+        "question": "Le(s) argument(s) contre le diagnostic d'anémie inflammatoire est (sont) ?"
+      }
+    ]
+  },
+  {
+    "g": 633,
+    "ancien": 188,
+    "decision": {
+      "g": 188,
+      "n": null,
+      "j": "Bilan d'adénopathies découvertes fortuitement, sans douleur, fièvre ni motif aigu discriminant.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14869",
+        "question": "Le bilan pratiqué montre les résultats suivants :- hématies 4,25 x 10e12/l - hémoglobine 125 g/l - hématocrite 0,39 l/l- leucocytes 15 x 10e9/lFormule leucocytaire :- neutrophiles 40 % - éosinophiles 0 % - basophiles 0 % - lymphocytes 55 % - monocytes 5 % - plaquettes 250 x 10e9/l - VS 80 mm à la 1re heureIl est alors possible d'envisager :"
+      }
+    ]
+  },
+  {
+    "g": 638,
+    "ancien": 189,
+    "decision": {
+      "g": 189,
+      "n": "2",
+      "j": "PAS à 180 mmHg avec malaise motivant l'hospitalisation ; signes fonctionnels associés à l'HTA.",
+      "r": "p.1, Hypertension artérielle : PAS ≥180 et signes fonctionnels associés, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "3086",
+        "question": "Quelle(s) est(sont) la(les) manifestation(s) clinique(s) expliquée(s) par les anomalies de l'hémogramme ?"
+      }
+    ]
+  },
+  {
+    "g": 644,
+    "ancien": 190,
+    "decision": {
+      "g": 190,
+      "n": null,
+      "j": "Dysphagie tumorale œsophagienne sans aphagie, hypersialorrhée ni tolérance nutritionnelle précisée ; pas de critère direct adapté dans la grille.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "749",
+        "question": "Parmi les méthodes thérapeutiques suivantes non chirurgicales, la dysphagie de ce malade est susceptible d'être améliorée par :"
+      }
+    ]
+  },
+  {
+    "g": 646,
+    "ancien": 193,
+    "decision": {
+      "g": 193,
+      "n": "3B",
+      "j": "Dyspnée d'effort et asthénie avec anémie, sans détresse ni paramètres respiratoires de majoration décrits.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3806",
+        "question": "On recherche chez ce malade un déficit de l'immunité humorale. Quelle(s) exploration(s) est (sont) utile(s) pour apprécier ce déficit ?"
+      }
+    ]
+  },
+  {
+    "g": 649,
+    "ancien": 195,
+    "decision": {
+      "g": 195,
+      "n": null,
+      "j": "Discussion des contre-indications de traitements d'une cardiopathie ischémique chronique ; pas de douleur thoracique actuelle ni d'aggravation récente définie pour un triage aigu.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16563",
+        "question": "Parmi les règles hygiéno-diététiques suivantes, laquelle(lesquelles) vous paraît(paraissent) s'imposer ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16568",
+        "question": "Quel(s) effet(s) favorable(s) peut-on espérer de la prescription d'un inhibiteur de l'enzyme de conversion chez ce patient ?"
+      }
+    ]
+  },
+  {
+    "g": 654,
+    "ancien": 196,
+    "decision": {
+      "g": 196,
+      "n": "2",
+      "j": "Hyponatrémie à 115 mEq/l associée à des troubles confusionnels actuels.",
+      "r": "p.8, Anomalie de résultat biologique : symptomatique, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17635",
+        "question": "L'osmolalité urinaire chez ce patient vous paraît ?"
+      }
+    ]
+  },
+  {
+    "g": 673,
+    "ancien": 198,
+    "decision": {
+      "g": 198,
+      "n": null,
+      "j": "Dysphagie œsophagienne aux solides avec bon état général, sans aphagie ni trouble respiratoire ; rubrique spécifique absente de la grille.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16072",
+        "question": "Quels sont les examens utiles au diagnostic de sténose oesophagienne?"
+      }
+    ]
+  },
+  {
+    "g": 675,
+    "ancien": 199,
+    "decision": {
+      "g": 199,
+      "n": "3B",
+      "j": "Asthénie avec splénomégalie, adénopathies et hyperleucocytose objectivées, sans fièvre ni compression.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2971",
+        "question": "Parmi les examens complémentaires suivants, quel(s) est(sont) celui(ceux) qui doi(ven)t être effectué(s) de façon systématique ?"
+      }
+    ]
+  },
+  {
+    "g": 683,
+    "ancien": 200,
+    "decision": {
+      "g": 200,
+      "n": "2",
+      "j": "Confusion avec signes focaux moteurs objectivés et trouble de marche ; pas d'avis référent permettant un déclassement du déficit ancien.",
+      "r": "p.3, Déficit moteur : tri moyen 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8968",
+        "question": "Parmi les propositions suivantes, laquelle (lesquelles) rencontre-t-on dans un tableau d'hématome sous dural chronique :"
+      }
+    ]
+  },
+  {
+    "g": 685,
+    "ancien": 201,
+    "decision": {
+      "g": 201,
+      "n": "3B",
+      "j": "Altération de l'état général avec épanchement pleural et masse thoracique objectivés ; aucune détresse décrite.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7136",
+        "question": "Dans le cas où on retient pour ce patient une étiologie professionnelle, et pour que le malade soit indemnisé il est nécessaire que :"
+      }
+    ]
+  },
+  {
+    "g": 688,
+    "ancien": 203,
+    "decision": {
+      "g": 203,
+      "n": "2",
+      "j": "Fièvre mesurée à 40 °C avec obnubilation actuelle, sans hypotension.",
+      "r": "p.1, Fièvre : température ≥40 °C ou confusion, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8272",
+        "question": "Une urographie intraveineuse a été proposée. Indiquez la(les) proposition(s) juste(s) :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8270",
+        "question": "En faveur de la nature fonctionnelle de l'insuffisance rénale. Vous retenez :"
+      }
+    ]
+  },
+  {
+    "g": 692,
+    "ancien": 204,
+    "decision": {
+      "g": 204,
+      "n": "2",
+      "j": "Température à 40 °C et obnubilation au moment de l'examen.",
+      "r": "p.1, Fièvre : température ≥40 °C ou confusion, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "21360",
+        "question": "Une urographie intra-veineuse (UIV) a été proposée. Indiquez la(les) proposition(s) juste(s) :"
+      }
+    ]
+  },
+  {
+    "g": 696,
+    "ancien": 206,
+    "decision": {
+      "g": 206,
+      "n": "2",
+      "j": "Projection d'eau de Javel dans l'œil, constituant une brûlure chimique oculaire.",
+      "r": "p.4, Corps étranger/brûlure oculaire : brûlure chimique, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10174",
+        "question": "Le médecin généraliste, devant un tel cas, doit :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10175",
+        "question": "Dans ce cas et immédiatement les atteintes physiques résiduelles peuvent être :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10176",
+        "question": "Quel(s) est(sont) le(s) geste(s) thérapeutique(s) spécialisé(s) indiqué(s) en urgence ?"
+      }
+    ]
+  },
+  {
+    "g": 704,
+    "ancien": 208,
+    "decision": {
+      "g": 208,
+      "n": "2",
+      "j": "Épisode convulsif associé à hyperthermie et signes neurologiques ; récupération complète non décrite.",
+      "r": "p.3, Convulsions : fièvre associée, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "5449",
+        "question": "Dans l'hypothèse d'une méningoencéphalite herpétique quel est ou quels sont le ou les examens complémentaires qui vous apporteront dans la journée des arguments positifs ?"
+      }
+    ]
+  },
+  {
+    "g": 706,
+    "ancien": 211,
+    "decision": {
+      "g": 211,
+      "n": null,
+      "j": "Récit rétrospectif complet jusqu'à guérison après convalescence ; question générale sur l'atteinte neurologique, sans recours actuel à classer.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "15051",
+        "question": "Parmi les caractères épidémiologiques suivants, quel est celui ou quels sont ceux qui s'applique(nt) au virus concerné?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "15055",
+        "question": "Le traitement est préventif par la vaccination. Quel est ou quels sont le(s) caractère(s) de cette dernière?"
+      }
+    ]
+  },
+  {
+    "g": 712,
+    "ancien": 212,
+    "decision": {
+      "g": 212,
+      "n": "2",
+      "j": "Propos délirants actuels lors d'une errance, avec dialogues hallucinatoires rapportés.",
+      "r": "p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13533",
+        "question": "Le pronostic comporte :"
+      }
+    ]
+  },
+  {
+    "g": 732,
+    "ancien": 216,
+    "decision": {
+      "g": 216,
+      "n": "3B",
+      "j": "Altération de l'état général avec fonte musculaire objectivée et ascite tendue, sans défaillance décrite.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "4497",
+        "question": "Parmi ces éléments, quel est ou quels sont ceux qui doivent faire évoquer un cancer du foie sur cirrhose ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "4500",
+        "question": "En cours d'hospitalisation le malade fait une hématémèse. Celle-ci est suivie de coma avec astérixis, rigidité extra-pyramidale, foetor hepaticus, respiration calme sans pause. En dehors de l'hémorragie digestive quelle est ou quelles sont les autres causes déclenchantes d'une telle encéphalopathie chez un cirrhotique ?"
+      }
+    ]
+  },
+  {
+    "g": 733,
+    "ancien": 218,
+    "decision": {
+      "g": 218,
+      "n": null,
+      "j": "La question se situe au dixième jour sur une thrombopénie de surveillance, sans état clinique contemporain ; ne pas réutiliser le triage de l'épisode thoracique initial.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "16580",
+        "question": "Quel(s) examen(s) vous paraissent utiles pour renforcer cette présomption diagnostique ?"
+      }
+    ]
+  },
+  {
+    "g": 735,
+    "ancien": 221,
+    "decision": {
+      "g": 221,
+      "n": "3B",
+      "j": "Douleur rachidienne après chute avec anomalie radiologique nouvelle, sans cinétique élevée ni mauvaise tolérance décrites.",
+      "r": "p.7, Traumatisme bassin/hanche/fémur/rachis : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6151",
+        "question": "Chez ce malade, l'atteinte sacro-iliaque bilatérale classée stade II, se traduit radiologiquement par :"
+      }
+    ]
+  },
+  {
+    "g": 741,
+    "ancien": 224,
+    "decision": {
+      "g": 224,
+      "n": "2",
+      "j": "Crachats hémoptoïdes explicitement répétés.",
+      "r": "p.6, Hémoptysie : répétée, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7177",
+        "question": "En faveur de votre diagnostic, vous retenez :"
+      }
+    ]
+  },
+  {
+    "g": 742,
+    "ancien": 225,
+    "decision": {
+      "g": 225,
+      "n": "2",
+      "j": "Crachats hémoptoïques explicitement répétés, indépendamment de l'hypothèse étiologique.",
+      "r": "p.6, Hémoptysie : répétée, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7146",
+        "question": "Les médecins qui peuvent effectuer la déclaration de maladie professionnelle sont :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7145",
+        "question": "Parmi les pneumoconioses dont le cancer bronchique représente une complication légale vous retenez:"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7144",
+        "question": "Son bilan fonctionnel est le suivant : CV à 2,41, VEMS à 1,21 Tiffeneau à 50 %, CPT à 4,91 (théorique à 5,61), paC02 à 32 mmHg (4,3 kPa), paO2 à 63 mmHg (8,4 kPa). Vous pouvez conclure à :"
+      }
+    ]
+  },
+  {
+    "g": 747,
+    "ancien": 226,
+    "decision": {
+      "g": 226,
+      "n": "2",
+      "j": "Hypocalcémie à 1,7 mmol/l associée à un épisode convulsif et une hypotonie persistante ; conscience actuelle normale.",
+      "r": "p.8, Anomalie de résultat biologique : symptomatique, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "15039",
+        "question": "L'hypocalcémie s'explique par :"
+      }
+    ]
+  },
+  {
+    "g": 748,
+    "ancien": 228,
+    "decision": {
+      "g": 228,
+      "n": null,
+      "j": "Consultation deux mois après guérison ; aucun symptôme actuel décrit. Ne pas reporter le niveau de l'épisode méningé initial.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20626",
+        "question": "Parmi les germes suivants, lequel (lesquels) est (sont) habituellement trouvé(s) dans cette circonstance ?"
+      }
+    ]
+  },
+  {
+    "g": 753,
+    "ancien": 229,
+    "decision": {
+      "g": 229,
+      "n": "3A",
+      "j": "Diarrhée aiguë chez un nourrisson de huit mois, avec examen clinique normal.",
+      "r": "p.2, Diarrhée : enfant ≤2 ans, tri 3A"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11433",
+        "question": "Dans le bilan pratiqué à l'admission à l'hôpital parmi les altérations sanguines suivantes, indiquez celle(s) qui tradui(sen)t une hémoconcentration par déshydratation :"
+      }
+    ]
+  },
+  {
+    "g": 754,
+    "ancien": 230,
+    "decision": {
+      "g": 230,
+      "n": null,
+      "j": "La question porte sur la sœur jumelle explicitement en bonne santé, sans signe respiratoire ; la crise apnéique du premier enfant ne doit pas lui être attribuée.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11555",
+        "question": "Parmi les examens complémentaires suivants, le ou lesquels sont une aide au diagnostic ?"
+      }
+    ]
+  },
+  {
+    "g": 764,
+    "ancien": 233,
+    "decision": {
+      "g": 233,
+      "n": "3B",
+      "j": "Insuffisance cardiaque décompensée avec congestion pulmonaire et œdèmes, mais sans PAS, fréquence respiratoire ou saturation permettant de préciser une majoration.",
+      "r": "p.1, Dyspnée/insuffisance cardiaque : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "19097",
+        "question": "Il est décidé d'utiliser la Dobutamine. Parmi les propositions suivantes, cocher celles qui sont exactes concernant les modalités d'utilisation de ce médicament."
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "19096",
+        "question": "Parmi les sympathomimétiques suivants, lequel (lesquels) vous semble(nt)-t-il(s) particulièrement appropriés au cas du patient qui nous concerne ?"
+      }
+    ]
+  },
+  {
+    "g": 765,
+    "ancien": 234,
+    "decision": {
+      "g": 234,
+      "n": "4",
+      "j": "Éruption nodulaire sur plusieurs territoires, température actuelle 37,8 °C et examen général normal ; l'épisode diarrhéique fébrile est antérieur.",
+      "r": "p.4, Éruption : étendu, tri 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20561",
+        "question": "Le diagnostic de Yersiniose est confirmé, quel traitement peut-on proposer chez ce patient ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20558",
+        "question": "Quels examens complémentaires doivent être faits chez ce patient pour confirmer l'étiologie ?"
+      }
+    ]
+  },
+  {
+    "g": 768,
+    "ancien": 235,
+    "decision": {
+      "g": 235,
+      "n": "2",
+      "j": "Déficit moteur progressif objectivé aux quatre membres avec aréflexie et alitement permanent, sans avis référent de déclassement.",
+      "r": "p.3, Déficit moteur : tri moyen 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8990",
+        "question": "Le traitement doit comporter obligatoirement d'emblée :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8988",
+        "question": "Il est vraisemblable de trouver dans les antécédents :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8987",
+        "question": "L'électromyogramme met en évidence :"
+      }
+    ]
+  },
+  {
+    "g": 770,
+    "ancien": 236,
+    "decision": {
+      "g": 236,
+      "n": "3B",
+      "j": "Lombalgies associées à une fièvre actuelle à 38–38,5 °C, sans déficit neurologique décrit.",
+      "r": "p.6, Douleur rachidienne : fièvre, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "16813",
+        "question": "Quels sont les moyens d'assurer \"\"le bon choix\"\" du traitement antibiotique ?"
+      }
+    ]
+  },
+  {
+    "g": 774,
+    "ancien": 238,
+    "decision": {
+      "g": 238,
+      "n": null,
+      "j": "Exploration d'une VS de découverte systématique, avec hypotension orthostatique non chiffrée ; aucun malaise actuel ou autre paramètre discriminant fourni.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "5950",
+        "question": "Parmi les examens suivants, indiquez celui (ceux) qui est (sont) utile(s) pour établir un pronostic ?"
+      }
+    ]
+  },
+  {
+    "g": 788,
+    "ancien": 240,
+    "decision": {
+      "g": 240,
+      "n": "4",
+      "j": "Hypoacousie et acouphènes avec otalgie intermittente depuis plusieurs mois, sans surdité brutale.",
+      "r": "p.4, Trouble de l'audition/acouphènes : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10659",
+        "question": "Le diagnostic d'extension impose :"
+      }
+    ]
+  },
+  {
+    "g": 789,
+    "ancien": 241,
+    "decision": {
+      "g": 241,
+      "n": "3B",
+      "j": "Baisse visuelle bilatérale progressive chez un diabétique, sans début brutal ni douleur intense décrite.",
+      "r": "p.4, Trouble visuel : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10203",
+        "question": "Selon l'observation ce diagnostic est étayé par :"
+      }
+    ]
+  },
+  {
+    "g": 793,
+    "ancien": 242,
+    "decision": {
+      "g": 242,
+      "n": "3B",
+      "j": "Baisse visuelle unilatérale indolore avec amputation du champ, sans brutalité explicitée.",
+      "r": "p.4, Trouble visuel : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "21141",
+        "question": "L'apparition secondaire de néo-vaisseaux :"
+      }
+    ]
+  },
+  {
+    "g": 798,
+    "ancien": 243,
+    "decision": {
+      "g": 243,
+      "n": "3A",
+      "j": "Enfant de trois ans retrouvé avec des comprimés au milieu de la pharmacie familiale ; suspicion d'ingestion sans mauvaise tolérance décrite.",
+      "r": "p.3, Intoxication médicamenteuse : enfant, tri 3A"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6803",
+        "question": "Votre rapide enquête montre que l'enfant est susceptible d'avoir ingéré une dose dangereuse de ce produit. Comme vous exercez à distance d'un centre hospitalier, vous décidez d'effectuer une évacuation gastrique sur place. Quelle(s) donnée(s) contre-indiquerai(en)t a priori ce geste ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6801",
+        "question": "Dans l'immédiat, quel(s) geste(s) est(sont) indiqué(s) pour faire correctement face à la situation ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6804",
+        "question": "Pour provoquer des vomissements à domicile, vous pouvez recourir à :"
+      }
+    ]
+  },
+  {
+    "g": 803,
+    "ancien": 244,
+    "decision": {
+      "g": 244,
+      "n": "3B",
+      "j": "Céphalées persistantes avec vertiges et nausées dans un contexte d'exposition professionnelle suspectée, sans trouble de conscience ni défaillance décrit.",
+      "r": "p.3, Céphalée : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7191",
+        "question": "Quel(s) examen(s) est (sont) obligatoire(s) pour établir le diagnostic d'oxycarbonisme chronique professionnel ?"
+      }
+    ]
+  },
+  {
+    "g": 817,
+    "ancien": 246,
+    "decision": {
+      "g": 246,
+      "n": null,
+      "j": "Choix d'un traitement hypotenseur dans un suivi chronique ; crises de goutte et hématurie uniquement anciennes, sans épisode actuel.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8246",
+        "question": "Quelles sont parmi les suivantes les deux causes les plus probables d'insuffisance rénale ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8252",
+        "question": "Les anti-inflammatoires non stéroïdiens peuvent entraîner :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8250",
+        "question": "Pour prévenir la survenue d'une lithiase urique, vous conseillez :"
+      }
+    ]
+  },
+  {
+    "g": 819,
+    "ancien": 247,
+    "decision": {
+      "g": 247,
+      "n": null,
+      "j": "Question de surveillance postopératoire après colectomie, sans symptôme actuel ni complication établie.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "927",
+        "question": "Les investigations pré-opératoires à la recherche d'une extension comportent :"
+      }
+    ]
+  },
+  {
+    "g": 823,
+    "ancien": 248,
+    "decision": {
+      "g": 248,
+      "n": "3B",
+      "j": "Subictère et signes objectifs de maladie hépatique avec asthénie/anorexie, sans encéphalopathie ni défaillance décrite.",
+      "r": "p.2, Ictère : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "4385",
+        "question": "Le traitement de l'ascite comporte chez ce patient :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "4383",
+        "question": "Chez ce patient, la cholestase peut être due à :"
+      }
+    ]
+  },
+  {
+    "g": 827,
+    "ancien": 249,
+    "decision": {
+      "g": 249,
+      "n": "3B",
+      "j": "Œil rouge et douloureux depuis 48 heures avec iridocyclite, sans début brutal ou douleur intense précisée.",
+      "r": "p.4, Trouble visuel/œil douloureux : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10222",
+        "question": "Etant donné le métier du malade, il convient d'éliminer une éventuelle sidérose. Parmi les signes suivants, le(s)quel(s) se rencontre(nt) au cours de la sidérose ?"
+      }
+    ]
+  },
+  {
+    "g": 830,
+    "ancien": 250,
+    "decision": {
+      "g": 250,
+      "n": null,
+      "j": "Traitement hormonal hypothétique de métastases après diagnostic histologique, sans symptôme de triage actuel.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "771",
+        "question": "Dans une telle éventualité, un bilan d'extension est indispensable. Parmi celles citées ci-après, quelles sont les deux localisations métastatiques les plus fréquentes  ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "774",
+        "question": "En cours de traitement, une paraparésie apparait. A la ponction lombaire, il existe des signes de compression médullaire. Dès lors vous envisagez :"
+      }
+    ]
+  },
+  {
+    "g": 832,
+    "ancien": 251,
+    "decision": {
+      "g": 251,
+      "n": null,
+      "j": "Bilan de petite taille et retard pubertaire, sans symptôme aigu.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "2491",
+        "question": "Votre diagnostic sur le type de l'impubérisme est confirmé par l'état général suivant :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2487",
+        "question": "Pour conforter le diagnostic que vous envisagez, vous allez demander :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2489",
+        "question": "Votre diagnostic établi, quelle(s) complication(s) allez-vous rechercher ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2488",
+        "question": "Vous pouvez retrouver à l'origine de ce syndrome la(les) anomalie(s) chromosomique(s) suivante(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 833,
+    "ancien": 252,
+    "decision": {
+      "g": 252,
+      "n": null,
+      "j": "Interprétation d'une enquête épidémiologique de population ; aucun patient individuel à trier.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "14334",
+        "question": "En ce qui concerne les accidents vasculaires cérébraux (AVC), les résultats vont dans le sens inverse de ceux de l'infarctus du myocarde : 8 AVC, 6 AVC et 4 AVC respectivement dans les 3 groupes prédéfinis (Alcool : 0,15 g = ou > 15 g) Quelle(s) conclusion(s) peut-on en tirer ?"
+      }
+    ]
+  },
+  {
+    "g": 834,
+    "ancien": 253,
+    "decision": {
+      "g": 253,
+      "n": "2",
+      "j": "PAS à 85 mmHg et FC 130/min, avec confusion et anomalies ioniques ; patiente consciente lors de l'examen.",
+      "r": "p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17389",
+        "question": "Parmi les médications suivantes, quelle(s) est(sont) celle(s) qui est(sont) conseillée(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 838,
+    "ancien": 254,
+    "decision": {
+      "g": 254,
+      "n": null,
+      "j": "Question de surveillance trois mois après traitement, sans description de l'état à cette date ; ne pas réutiliser automatiquement l'amaigrissement initial.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17606",
+        "question": "Quel(s) est (sont) l'(les) examen(s) dont il faut obtenir d'urgence le résultats ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17608",
+        "question": "Pour mieux préciser l'étiologie de cet hypocorticisme primitif, quel(s) examen(s) faut-il demander ?"
+      }
+    ]
+  },
+  {
+    "g": 844,
+    "ancien": 255,
+    "decision": {
+      "g": 255,
+      "n": "3B",
+      "j": "Dyspnée d'effort dans un contexte de sténose mitrale, sans détresse, orthopnée ni paramètres respiratoires de majoration fournis.",
+      "r": "p.1, Dyspnée/insuffisance cardiaque : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "16472",
+        "question": "Les signes électrocardiographiques comportent vraisemblablement :"
+      }
+    ]
+  },
+  {
+    "g": 847,
+    "ancien": 257,
+    "decision": {
+      "g": 257,
+      "n": null,
+      "j": "Réévaluation d'un diabète chroniquement déséquilibré, explicitement sans signe fonctionnel et examen normal ; cétose non renseignée pour appliquer la branche précise de la grille.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21048",
+        "question": "Parmi les examens complémentaires suivants, indiquer celui (ceux) que vous demandez pour chercher une explication à cet échec secondaire des antidiabétiques oraux :"
+      }
+    ]
+  },
+  {
+    "g": 849,
+    "ancien": 258,
+    "decision": {
+      "g": 258,
+      "n": null,
+      "j": "Conseil génétique sur la descendance d'une famille d'hémophiles, sans événement clinique actuel.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "2518",
+        "question": "Le risque comporte pour la fille bien portante ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2519",
+        "question": "Si le garçon hémophile a une fille, le risque pour sa descendance de celle-ci comporterait :"
+      }
+    ]
+  },
+  {
+    "g": 854,
+    "ancien": 259,
+    "decision": {
+      "g": 259,
+      "n": "4",
+      "j": "Exanthème généralisé avec adénopathies et arthralgies, sans fièvre ni mauvaise tolérance décrites ; la grossesse seule n'établit pas une urgence obstétricale.",
+      "r": "p.4, Éruption : étendu, tri 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7628",
+        "question": "Si elle vous consulte le jour de l'apparition de l'exanthème quelle(s) prescription(s) faites-vous ?"
+      }
+    ]
+  },
+  {
+    "g": 858,
+    "ancien": 260,
+    "decision": {
+      "g": 260,
+      "n": "5",
+      "j": "Six lésions cutanées limitées aux membres inférieurs, sans fièvre ni mauvaise tolérance générale rapportée.",
+      "r": "p.4, Éruption : localisé, tri 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "5452",
+        "question": "Parmi les examens suivants, quel(s) est (sont) celui (ceux) intéressant(s) à pratiquer pour le diagnostic étiologique ?"
+      }
+    ]
+  },
+  {
+    "g": 869,
+    "ancien": 262,
+    "decision": {
+      "g": 262,
+      "n": "2",
+      "j": "Grossesse à 31 SA avec contractions utérines de plus en plus douloureuses et lombalgies, sans accouchement imminent décrit.",
+      "r": "p.3, Problèmes de grossesse du troisième trimestre : douleur, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "18316",
+        "question": "En cas d'accouchement prématuré le nouveau-né est particulièrement menacé par :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18314",
+        "question": "Parmi les examens suivants le(s)quel(s) demanderez-vous ?"
+      }
+    ]
+  },
+  {
+    "g": 870,
+    "ancien": 263,
+    "decision": {
+      "g": 263,
+      "n": "2",
+      "j": "PAS à 90 mmHg et fréquence cardiaque à 130/min avec œdème pulmonaire ; pas de critère explicite de tri 1 décrit.",
+      "r": "p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16629",
+        "question": "Après retour spontané en rythme sinusal, le caractère serré du rétrécissement mitral étant affirmé, une intervention chirurgicale sera pratiquée dans 3 semaines. Quel traitement proposez vous en attendant cette intervention ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "16626",
+        "question": "Parmi ces 5 signes radiologiques, lequel ou lesquels retenez vous en faveur d'une hypertension artérielle pulmonaire ?"
+      }
+    ]
+  },
+  {
+    "g": 875,
+    "ancien": 266,
+    "decision": {
+      "g": 266,
+      "n": "3B",
+      "j": "Éruption inflammatoire douloureuse associée à fièvre à 38 °C et arthralgies.",
+      "r": "p.4, Éruption : fièvre, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "1833",
+        "question": "Quel(s) examen(s) permet(tent) d'affirmer chez cette patiente le diagnostic de yersiniose ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "1834",
+        "question": "Quel(s) traitement(s) proposez-vous à cette patiente ?"
+      }
+    ]
+  },
+  {
+    "g": 882,
+    "ancien": 267,
+    "decision": {
+      "g": 267,
+      "n": "3B",
+      "j": "Hématurie macroscopique actuelle avec symptômes urinaires, sans fièvre ni saignement abondant actif décrit.",
+      "r": "p.2, Hématurie : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8452",
+        "question": "Vous notez en faveur d'une infection urinaire strictement limitée à l'appareil urinaire inférieur (infection urinaire basse), le ou les éléments suivants :"
+      }
+    ]
+  },
+  {
+    "g": 883,
+    "ancien": 268,
+    "decision": {
+      "g": 268,
+      "n": "2",
+      "j": "Température à 40,2 °C et fréquence cardiaque à 140/min à l'arrivée.",
+      "r": "p.1, Fièvre ≥40 °C ; tachycardie ≥130/min : tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "5385",
+        "question": "La brucellose est possible mais parmi les éléments suivants, lequel ou lesquels rend(ent) ce diagnostic très peu probable ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "5387",
+        "question": "Parmi les antibiotiques suivants, lequel ou lesquels pourriez-vous utiliser d' emblée sans précision de dose ou de mode d'administration en première intention avant l'antibiogramme :"
+      }
+    ]
+  },
+  {
+    "g": 886,
+    "ancien": 269,
+    "decision": {
+      "g": 269,
+      "n": "2",
+      "j": "Fièvre à 40 °C avec frissons et douleur lombaire dans une infection documentée.",
+      "r": "p.1, Fièvre : température ≥40 °C, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18053",
+        "question": "En l'absence de traitement adapté, deux évolutions spontanées sont éventuellement à craindre, lesquelles ?"
+      }
+    ]
+  },
+  {
+    "g": 893,
+    "ancien": 270,
+    "decision": {
+      "g": 270,
+      "n": null,
+      "j": "Hypercholestérolémie de découverte fortuite chez une patiente sans symptôme, discussion préventive du traitement.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20581",
+        "question": "Quel(s) dépôt(s) lipidique(s) est (sont) fréquent(s) dans cette hyperlipidémie?"
+      }
+    ]
+  },
+  {
+    "g": 897,
+    "ancien": 272,
+    "decision": {
+      "g": 272,
+      "n": "4",
+      "j": "Douleurs et raideur articulaires avec léger épanchement, sans fièvre ni signes locaux importants décrits.",
+      "r": "p.6, Douleur articulaire : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6016",
+        "question": "Vous rechercherez une(des) complication(s) éventuelle(s) :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6017",
+        "question": "La malade désire une grossesse et vous demande conseil :"
+      }
+    ]
+  },
+  {
+    "g": 900,
+    "ancien": 274,
+    "decision": {
+      "g": 274,
+      "n": "4",
+      "j": "Éruption purpurique répartie aux membres et à l'abdomen, sans fièvre ni mauvaise tolérance décrites ; ne pas inférer une étiologie infectieuse grave.",
+      "r": "p.4, Éruption : étendu, tri 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "2967",
+        "question": "Quel(s) diagnostic(s) peut-on évoquer devant le tableau présenté par cette patiente :"
+      }
+    ]
+  },
+  {
+    "g": 907,
+    "ancien": 276,
+    "decision": {
+      "g": 276,
+      "n": null,
+      "j": "Question à trois mois de traitement sur les signes possibles d'un surdosage, sans préciser ceux réellement présents ni les constantes actuelles.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "21219",
+        "question": "Parmi les signes cliniques suivants, le(s)quel(s) est(sont) observé(s) dans une forme typique d'hypothyroïdie ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21220",
+        "question": "Parmi les manifestations cardio-vasculaires de l'hypothyroïdie, laquelle(lesquelles) est(sont) habituelle(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 911,
+    "ancien": 277,
+    "decision": {
+      "g": 277,
+      "n": "4",
+      "j": "Hypoacousie bilatérale et acouphènes sans installation brutale décrite.",
+      "r": "p.4, Trouble de l'audition/acouphènes : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10811",
+        "question": "Devant ces données cliniques, on peut retenir comme diagnostic différentiel plausible :"
+      }
+    ]
+  },
+  {
+    "g": 912,
+    "ancien": 278,
+    "decision": {
+      "g": 278,
+      "n": "2",
+      "j": "Tachyarythmie documentée avec fréquence ventriculaire voisine de 150/min.",
+      "r": "p.1, Tachycardie/tachyarythmie : FC ≥130/min, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20830",
+        "question": "Cette patiente présente une fibrillation auriculaire qui peut être soupçonnée sur un ou plusieurs éléments positifs de la clinique :"
+      }
+    ]
+  },
+  {
+    "g": 914,
+    "ancien": 279,
+    "decision": {
+      "g": 279,
+      "n": null,
+      "j": "Frottis de dépistage régulier et facteurs viraux du cancer du col, sans symptôme actuel.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18219",
+        "question": "Quel est, éventuellement, le facteur de risque de cancer du col utérin chez cette femme ?"
+      }
+    ]
+  },
+  {
+    "g": 920,
+    "ancien": 280,
+    "decision": {
+      "g": 280,
+      "n": "3B",
+      "j": "Amaigrissement objectivé de six kilogrammes avec tristesse, insomnie et baisse d'activité ; aucune idée suicidaire décrite.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13675",
+        "question": "Parmi les conduites thérapeutiques suivantes, vous retenez :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13673",
+        "question": "Parmi les examens complémentaires suivants quels sont les deux prioritaires avant tout traitement médical ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13674",
+        "question": "Chez cette malade on peut considérer que le risque de suicide est :"
+      }
+    ]
+  },
+  {
+    "g": 921,
+    "ancien": 281,
+    "decision": {
+      "g": 281,
+      "n": null,
+      "j": "Douleur pariétale à vingt jours d'une chirurgie, sans intensité ni examen contemporain permettant de distinguer suite de soins et complication thoracique.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "15606",
+        "question": "En cas de choix d'un morphinique, lors de la mise en route du traitement, on peut s'attendre à observer :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "15604",
+        "question": "Dans les heures qui suivent, elle présente des douleurs postopératoires importantes. Quelles substances peuvent être proposées à titre antalgique parmi les produits suivants, en excluant toute association entre eux :"
+      }
+    ]
+  },
+  {
+    "g": 929,
+    "ancien": 282,
+    "decision": {
+      "g": 282,
+      "n": "5",
+      "j": "Masse du sein motivant la consultation, sans mastite, abcès, fièvre ou altération générale ; le cancer ne constitue pas à lui seul un critère de majoration FRENCH.",
+      "r": "p.3, Anomalie du sein : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "941",
+        "question": "Une polychimiothérapie première associant Adriamycine, Cyclophosphamide, et Fluoro-Uracile est instituée. Quel est ou quels sont le(s) effet(s) secondaire(s) prévisible(s) à court terme  ?"
+      }
+    ]
+  },
+  {
+    "g": 930,
+    "ancien": 283,
+    "decision": {
+      "g": 283,
+      "n": "4",
+      "j": "Polyarthrite évoluant depuis plusieurs mois, sans fièvre ni signes locaux qualifiés d'importants ; épanchements présents mais non décrits comme volumineux.",
+      "r": "p.6, Douleur articulaire : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6106",
+        "question": "La chrysothérapie ne pouvant être instaurée, quelle(s) autre(s) mesure(s) thérapeutique(s) vous semble(nt) correcte(s) dans le traitement de cette polyarthrite ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6105",
+        "question": "Vous décidez de la prescription d'une chrysothérapie. Quel(s) est (sont) le(s) éléments qui représentent une contre-indication à son instauration ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6104",
+        "question": "Chez cette patiente, vous pourrez redouter un certain nombre de manifestations extra articulaires compliquant la polyarthrite rhumatoïde. Laquelle(lesquelles) ?"
+      }
+    ]
+  },
+  {
+    "g": 934,
+    "ancien": 285,
+    "decision": {
+      "g": 285,
+      "n": "3B",
+      "j": "Dyspnée d'effort grade III et expectoration purulente avec râles, sans détresse ni paramètres respiratoires de majoration.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "12910",
+        "question": "Les aspects radiologiques compatibles avec le diagnostic de bronchectasies comportent :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12909",
+        "question": "Pour confirmer le diagnostic, il est utile de demander :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12908",
+        "question": "En faveur du diagnostic, vous retenez :"
+      }
+    ]
+  },
+  {
+    "g": 939,
+    "ancien": 286,
+    "decision": {
+      "g": 286,
+      "n": "5",
+      "j": "Douleur chronique du membre inférieur avec force et sensibilité conservées ; pas de fièvre ni impotence décrite.",
+      "r": "p.6, Douleur de membre/sciatique : tri moyen 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20745",
+        "question": "Quels sont les éléments cliniques inhabituels pour une origine discale ?"
+      }
+    ]
+  },
+  {
+    "g": 940,
+    "ancien": 287,
+    "decision": {
+      "g": 287,
+      "n": null,
+      "j": "Découverte rénale systématique et correction biologique dans un suivi, sans manifestation rénale actuelle décrite.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8424",
+        "question": "Dans un tel tableau clinique et à ce stade, il est plausible d'envisager le ou les diagnostics étiologiques suivants :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8428",
+        "question": "Le taux de rénine périphérique est trouvé à 5 fois la valeur normale sans médicament. Quel(s) médicament(s), parmi les suivants, peu(ven)t l'abaisser ?"
+      }
+    ]
+  },
+  {
+    "g": 943,
+    "ancien": 289,
+    "decision": {
+      "g": 289,
+      "n": "2",
+      "j": "Baisse visuelle et douleur oculaire d'apparition explicitement brutale.",
+      "r": "p.4, Trouble visuel/œil douloureux : début brutal, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "10246",
+        "question": "Parmi les médicaments suivants prescrits à la patiente, le(s)quel(s) est(sont) susceptible(s) de déclencher une crise de glaucome par fermeture de l'angle ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "10155",
+        "question": "En sachant que cette patiente présente une légère insuffisance rénale, parmi les produits suivants le(s)quel(s) proposez-vous pour réduire la crise de glaucome aigu ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10247",
+        "question": "Parmi les produits suivants le(s)quel(s) proposez-vous pour réduire la crise ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10245",
+        "question": "Parmi les signes suivants, le(s)quel(s) est sont présent(s) au cours d'une crise de glaucome aigu ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10153",
+        "question": "Parmi les signes suivants, le(s)quel(s) est(sont) présent(s) au cours d'une crise de glaucome aigu ?"
+      }
+    ]
+  },
+  {
+    "g": 946,
+    "ancien": 290,
+    "decision": {
+      "g": 290,
+      "n": "4",
+      "j": "Consultation pour compulsions reconnues comme excessives, sans agitation, délire ou idée suicidaire.",
+      "r": "p.5, Anxiété/consultation psychiatrique : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20963",
+        "question": "Parmi les propositions suivantes quelle(s) est(sont) celle(s) qui corresponde(nt) au(x) moyen(s) thérapeutique(s) à mettre en oeuvre selon les conceptions les plus couramment admises actuellement ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20961",
+        "question": "Parmi les propositions suivantes, quelle(s) est(sont) celle(s) qui désigne(nt) l'un ou plusieurs des traits de personnalité de cette patiente ?"
+      }
+    ]
+  },
+  {
+    "g": 947,
+    "ancien": 291,
+    "decision": {
+      "g": 291,
+      "n": "4",
+      "j": "Syndrome dépressif avec insomnie et repli, sans idée suicidaire ni délire explicitement établi ; échec thérapeutique futur posé conditionnellement.",
+      "r": "p.5, Anxiété/dépression/consultation psychiatrique : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13457",
+        "question": "Ce traitement peut se compliquer par :"
+      }
+    ]
+  },
+  {
+    "g": 948,
+    "ancien": 292,
+    "decision": {
+      "g": 292,
+      "n": "2",
+      "j": "Agitation et agressivité actuelles au cours de l'hospitalisation ; la question prophylactique ne décrit pas un état intercritique présent.",
+      "r": "p.5, Troubles du comportement/psychiatrie : agitation/violence, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13495",
+        "question": "Cette malade hospitalisée demande sa sortie contre avis médical. Vous envisagez son placement volontaire sous le régime de la loi de 1838. Pour cela il faut :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13498",
+        "question": "Une telle affection peut évoluer vers :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13497",
+        "question": "Dans un but thérapeutique il est indispensable de demander :"
+      }
+    ]
+  },
+  {
+    "g": 951,
+    "ancien": 293,
+    "decision": {
+      "g": 293,
+      "n": null,
+      "j": "Traitement d'un syndrome canalaire sensitif pur évoluant depuis huit mois, sans douleur aiguë ni déficit objectivé ; pas de rubrique spécifique de ce suivi dans la grille.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "18778",
+        "question": "Quels sont les 2 muscles qui risquent d'être paralysés ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18781",
+        "question": "Quels sont les facteurs étiologiques possibles des syndromes du canal carpien ?"
+      }
+    ]
+  },
+  {
+    "g": 954,
+    "ancien": 295,
+    "decision": {
+      "g": 295,
+      "n": "3B",
+      "j": "PAS à 180 mmHg sans signe aigu de mauvaise tolérance ; les céphalées sont anciennes de trois ans.",
+      "r": "p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels aigus associés, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17490",
+        "question": "Quel(s) signe(s) vous permettra(tront) d'étayer le diagnostic d'acromégalie ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17489",
+        "question": "Quel(s) signe(s) clinique(s) viendra(viendront) renforcer la suspicion d'acromégalie ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17494",
+        "question": "Vous revoyez la patiente 6 mois après l'intervention neurochirurgicale. Quel(s) élément(s) du bilan biologique de contrôle est (sont) en faveur d'une acromégalie toujours évolutive ?"
+      }
+    ]
+  },
+  {
+    "g": 955,
+    "ancien": 296,
+    "decision": {
+      "g": 296,
+      "n": "3B",
+      "j": "PAS à 180 mmHg sans manifestation hypertensive aiguë décrite ; céphalées anciennes et bilan endocrinien.",
+      "r": "p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels aigus associés, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17270",
+        "question": "Quel(s) élément(s) de l'anamnèse est(sont) en faveur d'une acromégalie ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17272",
+        "question": "Quel(s) signe(s) radiologique(s) vous permettra(permettront) d'étayer le diagnostic d'acromégalie ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17276",
+        "question": "Vous revoyez la patiente 6 mois après l'intervention neurochirurgicale : quel(s) élément(s) du bilan biologique de contrôle est(sont) en faveur d'une acromégalie toujours évolutive ?"
+      }
+    ]
+  },
+  {
+    "g": 963,
+    "ancien": 297,
+    "decision": {
+      "g": 297,
+      "n": "3B",
+      "j": "Ictère progressif avec désorientation intermittente sans fièvre ni Glasgow abaissé renseigné.",
+      "r": "p.2, Ictère : tri moyen 3B ; p.3, Confusion sans fièvre : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "4412",
+        "question": "Le diagnostic de cirrhose est retenu. L'insuffisance hépato-cellulaire se traduit par :"
+      }
+    ]
+  },
+  {
+    "g": 970,
+    "ancien": 299,
+    "decision": {
+      "g": 299,
+      "n": null,
+      "j": "Correction d'hypokaliémie dans un bilan rénal de découverte systématique, sans plainte actuelle.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8301",
+        "question": "Le taux de rénine périphérique est trouvé à 5 fois la valeur normale sans médicament. Quel(s) médicament(s), parmi les suivants, peu(ven)t l'abaisser ?"
+      }
+    ]
+  },
+  {
+    "g": 973,
+    "ancien": 300,
+    "decision": {
+      "g": 300,
+      "n": null,
+      "j": "Bilan systématique de néphropathie et HTA chronique, sans symptôme actuel ; les épisodes douloureux sont anciens.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8217",
+        "question": "Si d'autres examens sont faits. vous vous attendez à trouver :"
+      }
+    ]
+  },
+  {
+    "g": 976,
+    "ancien": 301,
+    "decision": {
+      "g": 301,
+      "n": "2",
+      "j": "Douleur oculaire aiguë intense et émétisante après mydriase, tableau explicitement attribué à un glaucome aigu.",
+      "r": "p.4, Trouble visuel/œil douloureux : début aigu, critère début brutal, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "10279",
+        "question": "Quels sont les 3 signes physiques que l'examen oculaire attentif et comparatif peut mettre en évidence du côté droit ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "10282",
+        "question": "Citez les mesures thérapeutiques à mettre en oeuvre d'urgence :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10280",
+        "question": "Quels sont les deux mécanismes physio-pathologiques par lesquels il est possible d'expliquer la brutale ascension de la pression intra-oculaire ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10283",
+        "question": "L'examen ophtalmologique ayant révélé que l'oeil gauche présente une prédisposition anatomique au glaucome aigu, quelles sont les options thérapeutiques qui doivent être proposées à cette patiente ?"
+      }
+    ]
+  },
+  {
+    "g": 982,
+    "ancien": 303,
+    "decision": {
+      "g": 303,
+      "n": null,
+      "j": "Bilan d'une névralgie faciale depuis six mois avec hypoesthésie cornéenne et hypoacousie anciennes ; aucune évolution aiguë ni rubrique spécifique suffisamment adaptée.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8975",
+        "question": "La douleur faciale peut être soulagée par :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8976",
+        "question": "Pour contribuer au diagnostic.il est utile de demander :"
+      }
+    ]
+  },
+  {
+    "g": 999,
+    "ancien": 304,
+    "decision": {
+      "g": 304,
+      "n": "2",
+      "j": "Rectorragies motivant la consultation, sans indication permettant d'affirmer qu'il s'agit seulement de selles souillées de sang.",
+      "r": "p.2, Méléna/rectorragies : tri moyen 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "920",
+        "question": "Indiquez la ou les proposition(s) exacte(s) concernant le cancer du rectum :"
+      }
+    ]
+  },
+  {
+    "g": 1002,
+    "ancien": 305,
+    "decision": {
+      "g": 305,
+      "n": "3B",
+      "j": "Asthénie récente avec anémie et splénomégalie objectivées, sans défaillance décrite.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "22044",
+        "question": "Parmi les évolutions suivantes laquelle (lesquelles) est (sont) susceptible(s) d'être observée(s) chez cette patiente?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "22043",
+        "question": "Parmi les complications suivantes, on pourra observer, chez cette malade:"
+      }
+    ]
+  },
+  {
+    "g": 1005,
+    "ancien": 307,
+    "decision": {
+      "g": 307,
+      "n": "3B",
+      "j": "Genou gonflé, chaud et douloureux avec limitation de flexion, constituant des signes locaux articulaires importants.",
+      "r": "p.6, Douleur articulaire : signes locaux importants, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6338",
+        "question": "Quelles sont les causes ou facteurs prédisposants possibles de la chondrocalcinose de cette malade ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6337",
+        "question": "Quels sont les arguments pour la chondrocalcinose ?"
+      }
+    ]
+  },
+  {
+    "g": 1013,
+    "ancien": 308,
+    "decision": {
+      "g": 308,
+      "n": "4",
+      "j": "Douleurs articulaires anciennes et épanchement d'un genou sans fièvre ni signes locaux importants décrits.",
+      "r": "p.6, Douleur articulaire : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6312",
+        "question": "Quels sont les diagnostics que suggère en premier lieu cette symptomatologie ?"
+      }
+    ]
+  },
+  {
+    "g": 1017,
+    "ancien": 309,
+    "decision": {
+      "g": 309,
+      "n": "3B",
+      "j": "Chute d'escabeau avec impotence totale et déformation du membre inférieur évoquant une lésion de hanche ; patiente consciente, sans cinétique élevée décrite.",
+      "r": "p.7, Traumatisme bassin/hanche/fémur : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6154",
+        "question": "Le bilan radiologique que vous demandez en urgence comporte :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6158",
+        "question": "Si un acte chirurgical est effectué, il devient alors justifié d'instituer :"
+      }
+    ]
+  },
+  {
+    "g": 1020,
+    "ancien": 310,
+    "decision": {
+      "g": 310,
+      "n": "2",
+      "j": "Membre inférieur froid et douloureux depuis six heures avec paralysie du pied et abolition du pouls poplité.",
+      "r": "p.1, Membre douloureux/froid/ischémie : durée ≤24 h ou déficit moteur, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "16432",
+        "question": "Si la restauration artérielle n'est pratiquée qu'à la 12ème heure. Quelle(s) complication(s) faut-il craindre ?"
+      }
+    ]
+  },
+  {
+    "g": 1023,
+    "ancien": 311,
+    "decision": {
+      "g": 311,
+      "n": "3B",
+      "j": "FC à 50/min et PAS à 100 mmHg, patiente consciente sans mauvaise tolérance hémodynamique explicitée ; vomissements et diarrhée associés.",
+      "r": "p.1, Bradycardie : FC 40–50/min sans mauvaise tolérance, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8373",
+        "question": "Quelle(s) est(sont) le(s) mesure(s) thérapeutique(s) à prendre ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8374",
+        "question": "Parmi les propositions suivantes, quelle(s) est (sont) celle(s) qui permettrait(ent) d'évoquer une insuffisance rénale aiguë fonctionnelle ?"
+      }
+    ]
+  },
+  {
+    "g": 1025,
+    "ancien": 312,
+    "decision": {
+      "g": 312,
+      "n": null,
+      "j": "L'épisode hypoglycémique a été traité avec récupération immédiate ; les questions rétrospectives ne décrivent ni glycémie ni état clinique après correction permettant un triage actuel.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17391",
+        "question": "Pour faire le point du diabète de ce malade, il est utile de demander :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17392",
+        "question": "La biologie devrait vraisemblablement montrer chez ce malade :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17345",
+        "question": "Quel(s) facteur(s) peut-on incriminer dans le déclenchement de l'accident hypoglycémique ?"
+      }
+    ]
+  },
+  {
+    "g": 1028,
+    "ancien": 313,
+    "decision": {
+      "g": 313,
+      "n": "2",
+      "j": "Baisse brutale de l'acuité visuelle avec céphalées et atteinte ischémique papillaire.",
+      "r": "p.4, Trouble visuel : début brutal, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6269",
+        "question": "Sans attendre ce résultat, le traitement d'urgence repose sur :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "6266",
+        "question": "Quel(s) examen(s) complémentaire(s) ophtalmologique(s) demandez vous pour préciser votre diagnostic ?"
+      }
+    ]
+  },
+  {
+    "g": 1030,
+    "ancien": 314,
+    "decision": {
+      "g": 314,
+      "n": "5",
+      "j": "Éruption prurigineuse limitée aux doigts et espaces interdigitaux, sans fièvre ni signe local important.",
+      "r": "p.4, Prurit/éruption : localisé, tri 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7167",
+        "question": "Quelle(s) étiologie(s) peut on suspecter ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "7168",
+        "question": "Après confirmation du diagnostic et de l'étiologie, une déclaration de maladie professionnelle est possible si :"
+      }
+    ]
+  },
+  {
+    "g": 1031,
+    "ancien": 315,
+    "decision": {
+      "g": 315,
+      "n": "3B",
+      "j": "Amaigrissement récent avec exophtalmie, tremblement et tachycardie non chiffrée ; pas d'atteinte visuelle ou de crise sévère décrite.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17457",
+        "question": "La prise en charge thérapeutique de cette exophtalmie basedowienne nécessite"
+      }
+    ]
+  },
+  {
+    "g": 1034,
+    "ancien": 316,
+    "decision": {
+      "g": 316,
+      "n": null,
+      "j": "Interprétation de sérologies dans un suivi de grossesse, sans symptôme aigu décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "18340",
+        "question": "Parmi les résultats des examens biologiques suivants pratiqués sur le sang foetal lequel ou lesquels est (sont) en faveur d'une contamination foetale ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18338",
+        "question": "En fonction de votre interprétation, vous proposez d'emblée la conduite suivante :"
+      }
+    ]
+  },
+  {
+    "g": 1035,
+    "ancien": 317,
+    "decision": {
+      "g": 317,
+      "n": "2",
+      "j": "Fréquence cardiaque maternelle à 138/min avec fièvre et contractions à 28 semaines ; le critère de tachycardie suffit au classement.",
+      "r": "p.1, Tachycardie : FC ≥130/min, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "21006",
+        "question": "Quel(s) examen(s) vous paraît-il important de réaliser rapidement ?"
+      }
+    ]
+  },
+  {
+    "g": 1044,
+    "ancien": 319,
+    "decision": {
+      "g": 319,
+      "n": null,
+      "j": "Bilan d'HTA et polyglobulie sans chiffre tensionnel actuel ni plainte aiguë, sujet en bon état général.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "3833",
+        "question": "Quel(s) examen(s) complémentaire(s) a ou ont été utile(s) pour appuyer le diagnostic étiologique ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3832",
+        "question": "Quel(s) argument(s) vous font évoquer ce diagnostic ?"
+      }
+    ]
+  },
+  {
+    "g": 1054,
+    "ancien": 322,
+    "decision": {
+      "g": 322,
+      "n": "2",
+      "j": "Excitation psychomotrice, violence envers un agent et vécu d'influence actuel.",
+      "r": "p.5, Troubles du comportement/psychiatrie : agitation/violence/délire, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13813",
+        "question": "Quel(s) type(s) de traitement instaurez-vous ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "13815",
+        "question": "Cette malade refuse les soins et cherche à partir de l'hôpital. Que faites-vous ?"
+      }
+    ]
+  },
+  {
+    "g": 1055,
+    "ancien": 323,
+    "decision": {
+      "g": 323,
+      "n": "2",
+      "j": "Douleurs abdominales vives d'apparition brutale avec récidive après traitement et douleur pelvienne vive à l'examen.",
+      "r": "p.2, Douleur abdominale : douleur sévère, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "14861",
+        "question": "Avec les antibiotiques vous prescrivez :"
+      }
+    ]
+  },
+  {
+    "g": 1056,
+    "ancien": 324,
+    "decision": {
+      "g": 324,
+      "n": "4",
+      "j": "Nervosité et angoisse avec crises de larmes, sans attaque de panique majeure, délire ou idée suicidaire décrits ; Basedow reste suspecté.",
+      "r": "p.5, Anxiété/consultation psychiatrique : tri moyen 4"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17496",
+        "question": "Dans la maladie de Graves-Basedow le goitre peut être :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17499",
+        "question": "Si le diagnostic de maladie de Graves-Basedow est confirmé, le choix de l'indication thérapeutique se fera entre :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17500",
+        "question": "Au cours du traitement par le Néomercazole, on peut observer :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17498",
+        "question": "Dans la maladie de Graves-Basedow, il peut y avoir tachycardie :"
+      }
+    ]
+  },
+  {
+    "g": 1059,
+    "ancien": 325,
+    "decision": {
+      "g": 325,
+      "n": "5",
+      "j": "Plaques érythématosquameuses limitées aux coudes et genoux, sans atteinte du tronc ni signe général.",
+      "r": "p.4, Éruption : localisé, tri 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7171",
+        "question": "Chez cette jeune femme, à la place des plaques érythémato-squameuses, le psoriasis aurait pu se présenter sous la forme :"
+      }
+    ]
+  },
+  {
+    "g": 1060,
+    "ancien": 326,
+    "decision": {
+      "g": 326,
+      "n": "3B",
+      "j": "Vertiges et instabilité à la marche actuels depuis trois semaines, examen sans signe neurologique ni trouble circulatoire.",
+      "r": "p.3, Vertiges/trouble de l'équilibre : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13412",
+        "question": "Comme traitement vous proposez :"
+      }
+    ]
+  },
+  {
+    "g": 1064,
+    "ancien": 327,
+    "decision": {
+      "g": 327,
+      "n": "3B",
+      "j": "Tachycardie à 120/min et amaigrissement avec diplopie progressive ; pas de fréquence ≥130 ni de crise thyrotoxique décrite.",
+      "r": "p.1, Tachycardie : FC >110/min, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17399",
+        "question": "Pour traiter l'exophtalmie de cette jeune femme, vous pouvez choisir :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17395",
+        "question": "Parmi les manifestations suivantes, présentes chez la malade, les valeurs de T4 et de T3 sont en relation avec :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17396",
+        "question": "Si l'on considère, dans cette observation, uniquement la valeur de la TSH, vous devez envisager parmi les étiologies suivantes :"
+      }
+    ]
+  },
+  {
+    "g": 1067,
+    "ancien": 328,
+    "decision": {
+      "g": 328,
+      "n": null,
+      "j": "Bilan de Hodgkin découvert sur adénopathie, sans symptôme aigu ni complication actuelle.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "787",
+        "question": "En l'absence de facteurs de mauvais pronostic et de laparotomie, quel(s) schéma(s) thérapeutique(s) peu(ven)t être adopté(s)  ?"
+      }
+    ]
+  },
+  {
+    "g": 1068,
+    "ancien": 329,
+    "decision": {
+      "g": 329,
+      "n": "3B",
+      "j": "Genou chaud avec épanchement tendu abondant et mobilisation très douloureuse, température à 38,2 °C ; état clinique explicitement persistant au troisième jour.",
+      "r": "p.6, Douleur articulaire : fièvre ou signes locaux importants, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "5998",
+        "question": "Parmi les hypothèses diagnostiques suivantes, désignez celle(s) qui, étant la(les) plus plausible(s), doi(ven)t être examinée(s) en premier :"
+      }
+    ]
+  },
+  {
+    "g": 1071,
+    "ancien": 331,
+    "decision": {
+      "g": 331,
+      "n": "3B",
+      "j": "Sciatique douloureuse imposant un alitement permanent ; pas de plainte obstétricale, déficit moteur ou syndrome de queue de cheval objectivé.",
+      "r": "p.6, Douleur de membre/sciatique : impotence du membre, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "6024",
+        "question": "Quelle(s) mesure(s) thérapeutique(s) peu(ven)t être envisagée(s) pour traiter l'hypercalcémie ? (sans tenir compte de la grossesse)"
+      }
+    ]
+  },
+  {
+    "g": 1073,
+    "ancien": 332,
+    "decision": {
+      "g": 332,
+      "n": "3B",
+      "j": "Épisode urinaire actuel avec hématurie macroscopique la veille, sans saignement abondant actif ni fièvre.",
+      "r": "p.2, Hématurie : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20647",
+        "question": "Dans l'hypothèse où il s'agirait d'un Proteus mirabilis résistant au traitement, vous devriez craindre que:"
+      }
+    ]
+  },
+  {
+    "g": 1080,
+    "ancien": 334,
+    "decision": {
+      "g": 334,
+      "n": "3B",
+      "j": "Diplopie progressivement installée, sans difficulté respiratoire ni déficit moteur généralisé décrit ; les effets d'un surdosage sont seulement proposés.",
+      "r": "p.4, Trouble visuel : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "9295",
+        "question": "Concernant les mécanismes physiopathologiques de la myasthénia gravis, il s'agit :"
+      }
+    ]
+  },
+  {
+    "g": 1098,
+    "ancien": 338,
+    "decision": {
+      "g": 338,
+      "n": "2",
+      "j": "Voile noir monoculaire apparu brusquement un matin, avec décollement de rétine diagnostiqué.",
+      "r": "p.4, Trouble visuel : début brutal, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "10158",
+        "question": "L'ophtalmologiste a examiné l'oeil gauche. La(les) lésions qu'il recherche en périphérie rétinienne et qui justifi(en)t un traitement prophylactique est(sont) :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "10157",
+        "question": "Parmi les appareils suivants, le(s)quel(s) le spécialiste a pu utiliser pour faire le diagnostic de décollement de la rétine au cours d'un examen courant ?"
+      }
+    ]
+  },
+  {
+    "g": 1101,
+    "ancien": 339,
+    "decision": {
+      "g": 339,
+      "n": "3B",
+      "j": "Selles mélangées de sang et glaires, douleurs modérées et anémie, sans rectorragie décrite comme abondante.",
+      "r": "p.2, Méléna/rectorragies : selles souillées de sang, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "20633",
+        "question": "Les manifestations extra-digestives des maladies inflammatoires du tube digestif peuvent être:"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20631",
+        "question": "Dans le cadre des maladies inflammatoires du tube digestif, quelles sont les propositions exactes :"
+      }
+    ]
+  },
+  {
+    "g": 1104,
+    "ancien": 340,
+    "decision": {
+      "g": 340,
+      "n": "3B",
+      "j": "Amaigrissement objectivé de seize kilogrammes avec restriction et vomissements, sans trouble hémodynamique mesuré ; l'hypokaliémie est seulement éventuelle.",
+      "r": "p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13806",
+        "question": "On doit craindre une évolution péjorative à long terme devant :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13803",
+        "question": "On peut rencontrer des conduites de restriction alimentaire au cours de :"
+      }
+    ]
+  },
+  {
+    "g": 1107,
+    "ancien": 343,
+    "decision": {
+      "g": 343,
+      "n": null,
+      "j": "La question revient au bilan métabolique préopératoire, alors que le récit inclut ensuite un arrêt respiratoire sous anesthésie. Instant de triage ambigu et natrémie transcrite à 25 mmol/l ; ne pas transformer cette complication ultérieure en niveau du bilan initial.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17458",
+        "question": "Parmi les examens biologiques suivants, non faits à l'entrée, indiquez celui ou ceux qu'il aurait fallu faire impérativement avant l'intervention :"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "17461",
+        "question": "La réanimation médicale de cette jeune fille peut comporter plusieurs attitudes dont certaines sont à proscrire. Laquelle ou lesquelles ?"
+      }
+    ]
+  },
+  {
+    "g": 1114,
+    "ancien": 346,
+    "decision": {
+      "g": 346,
+      "n": "3B",
+      "j": "Douleurs abdominales et subictère avec fièvre à 39 °C, sans douleur sévère actuelle ou hypotension chiffrée ; le pic douloureux initial a été calmé.",
+      "r": "p.2, Douleur abdominale ou ictère : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "4554",
+        "question": "Le ou les risques évolutifs est ou sont chez cette malade :"
+      }
+    ]
+  },
+  {
+    "g": 1116,
+    "ancien": 347,
+    "decision": {
+      "g": 347,
+      "n": "3B",
+      "j": "Dyspnée avec amaigrissement de six kilogrammes et signes thyrotoxiques, sans tachycardie sévère ni détresse décrite.",
+      "r": "p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17321",
+        "question": "L'éventualité d'un traitement a l'iode radio-actif étant discutée, l'un ou plusieurs des éléments suivants sont des contre-indications habituelles :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "17324",
+        "question": "Une rechute survenant après l'arrêt du traitement, une thyroïdectomie sub-totale est proposée. En dehors de la guérison souhaitée sans séquelles, la(les) évolution(s) possible(s) lui sont exposée(s). Laquelle(lesquelles) est(sont) réelle(s) ?"
+      }
+    ]
+  },
+  {
+    "g": 1127,
+    "ancien": 348,
+    "decision": {
+      "g": 348,
+      "n": "5",
+      "j": "Dermatophyties cutanées localisées sans fièvre, douleur ou mauvaise tolérance décrites ; les lésions concernent deux enfants et ne sont pas cumulées chez un seul.",
+      "r": "p.4, Éruption/parasitose : localisé, tri 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7574",
+        "question": "Quelle attitude thérapeutique adoptez-vous pour Pierre ?"
+      }
+    ]
+  },
+  {
+    "g": 1130,
+    "ancien": 350,
+    "decision": {
+      "g": 350,
+      "n": "2",
+      "j": "Température à 40 °C lors de l'admission pour coliques néphrétiques.",
+      "r": "p.1, Fièvre : température ≥40 °C, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "8381",
+        "question": "Les urgences chirurgicales de la lithiase des voies excrétrices supérieures comprennent :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "8380",
+        "question": "Il convient de réaliser en urgence devant cette lombalgie droite fébrile :"
+      }
+    ]
+  },
+  {
+    "g": 1135,
+    "ancien": 351,
+    "decision": {
+      "g": 351,
+      "n": "2",
+      "j": "Expectoration de sang à trois reprises dans les jours précédant l'hospitalisation : hémoptysies répétées explicitement décrites.",
+      "r": "p.6, Hémoptysie : répétée, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12856",
+        "question": "Le diagnostic confirmé, vous avez le choix entre deux protocoles thérapeutiques : lesquels ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "12855",
+        "question": "Pour étayer le diagnostic de tuberculose, dès l'admission, vous demandez :"
+      }
+    ]
+  },
+  {
+    "g": 1139,
+    "ancien": 352,
+    "decision": {
+      "g": 352,
+      "n": null,
+      "j": "Bilan étiologique d'une névralgie faciale évoluant depuis plusieurs semaines, sans défaillance ni rubrique spécifique suffisamment adaptée.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "20705",
+        "question": "Quels sont les éléments en faveur de son caractère essentiel ?"
+      }
+    ]
+  },
+  {
+    "g": 1143,
+    "ancien": 353,
+    "decision": {
+      "g": 353,
+      "n": "2",
+      "j": "Grossesse à 32 SA avec contractions utérines douloureuses régulières et modification du col, sans accouchement imminent décrit.",
+      "r": "p.3, Problèmes de grossesse du troisième trimestre : douleur, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18267",
+        "question": "Parmi les examens suivants, le(s)quel(s) fait (font) partie du bilan étiologique à réaliser devant cette menace d'accouchement prématuré (M.A.P.) ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "18268",
+        "question": "Les différents examens complémentaires pratiqués permettent de mettre en évidence une infection urinaire à colibacilles. Celle-ci doit être considérée comme :"
+      }
+    ]
+  },
+  {
+    "g": 1144,
+    "ancien": 354,
+    "decision": {
+      "g": 354,
+      "n": "5",
+      "j": "Lésions dermatophytiques limitées à la joue, au cou et à une plaque du cuir chevelu, sans signe général.",
+      "r": "p.4, Éruption/parasitose : localisé, tri 5"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "7567",
+        "question": "Quel(s) antifongique(s) pourriez-vous utilisez :"
+      }
+    ]
+  },
+  {
+    "g": 1159,
+    "ancien": 356,
+    "decision": {
+      "g": 356,
+      "n": "2",
+      "j": "Déficit moteur objectivé coté 3 aux membres inférieurs et 3+ aux membres supérieurs, avec progression récente ; complications de déglutition seulement hypothétiques.",
+      "r": "p.3, Déficit moteur : tri moyen 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "14982",
+        "question": "Au cours de l'évolution on devra redouter :"
+      }
+    ]
+  },
+  {
+    "g": 1164,
+    "ancien": 357,
+    "decision": {
+      "g": 357,
+      "n": "3B",
+      "j": "Arthralgies avec articulations fluxionnaires et mobilisation très douloureuse, associées à fièvre à 39 °C.",
+      "r": "p.6, Douleur articulaire : fièvre ou signes locaux importants, tri 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11343",
+        "question": "Parmi les symptômes suivants, quel(s) est(sont) celui(ceux) que l'on peut observer au cours d'un syndrome post-streptococcique ?"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "11346",
+        "question": "La péricardite fait partie des atteintes cardiaques du syndrome post-streptococcique. Cette péricardite :"
+      },
+      {
+        "chemin": "mcqm/train.json",
+        "id": "11345",
+        "question": "Parmi les affections suivantes, quelle(s) est(sont) celle(s) qui fait(font) partie des syndromes post-streptococciques ?"
+      }
+    ]
+  },
+  {
+    "g": 1172,
+    "ancien": 358,
+    "decision": {
+      "g": 358,
+      "n": "3B",
+      "j": "Infection respiratoire avec douleur thoracique basale et fièvre, sans détresse et avec bon état général décrit.",
+      "r": "p.6, Douleur thoracique/pneumopathie : tri moyen 3B"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "13058",
+        "question": "Parmi les signes radiologiques thoraciques suivants, vous pouvez observer :"
+      }
+    ]
+  },
+  {
+    "g": 1177,
+    "ancien": 360,
+    "decision": {
+      "g": 360,
+      "n": "2",
+      "j": "Température actuelle à 40 °C ; enfant conscient après une crise, sans critère de tri 1 décrit. Une récidive reste hypothétique.",
+      "r": "p.1, Fièvre : température ≥40 °C, tri 2"
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "11371",
+        "question": "Le traitement que vous proposez pour la rhinopharyngite fébrile est le suivant :"
+      }
+    ]
+  },
+  {
+    "g": 1181,
+    "ancien": 361,
+    "decision": {
+      "g": 361,
+      "n": null,
+      "j": "Mesures collectives face à une méningite suspectée, sans symptômes, constantes ni état de conscience de l'enfant permettant un classement individuel fiable.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14407",
+        "question": "Le laboratoire confirme que l'agent pathogène est un méningocoque. Quelle(s) est (sont) la (les) mesure(s) à prendre dans la pouponnière ?"
+      },
+      {
+        "chemin": "mcqm/test.json",
+        "id": "14408",
+        "question": "Le méningocoque en cause est identifié comme étant un sérotype C. Vous entreprenez une prophylaxie par vaccination. A quel(s) groupe(s) allez-vous appliquer cette vaccination ?"
+      }
+    ]
+  },
+  {
+    "g": 1191,
+    "ancien": 362,
+    "decision": {
+      "g": 362,
+      "n": null,
+      "j": "Bilan immunitaire de suivi pour infections répétées, sans épisode infectieux actuel décrit.",
+      "r": ""
+    },
+    "questions": [
+      {
+        "chemin": "mcqm/train.json",
+        "id": "3837",
+        "question": "Quelles sont les pathologies que l'on peut retrouver associées au déficit isolé en IgA ?"
+      }
+    ]
+  }
+]

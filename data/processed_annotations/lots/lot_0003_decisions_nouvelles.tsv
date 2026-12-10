@@ -1,0 +1,942 @@
+g	code	observation
+2	N	Exercice de performance diagnostique.
+3	OB2	Menorragies profuses persistantes et anemie symptomatique.
+4	P3	Excitation sans agitation dangereuse ou delire etabli.
+5	D2	Polypnee 35/min au nouvel episode de degradation.
+6	TR2	Ejection du vehicule avec tetraplegie, traumatisme cervical suspecte.
+7	ME3	Lombosciatique imposant l'alitement ; complications motrices seulement possibles.
+8	P2	Hallucinations imperatives et defenestration recente.
+9	HT2	PAS 190 et cephalees.
+10	P4	Compulsions avec conscience du trouble, sans danger actuel decrit.
+11	F2	Fievre 39 avec cephalees.
+12	BI2	Hypocalcemie 60 mg/l avec convulsion recente.
+13	AE3	Perte ponderale de 22 kg et restriction alimentaire.
+14	DIa	Diarrhee chez nourrisson de onze mois ; hyporeactivite sans coma decrit.
+15	TR2	Accident automobile important, choc et douleur abdominale.
+17	U	Infection necrosante postoperatoire avec degradation rapide, mais constantes et etat actuel apres intervention insuffisamment renseignes dans une question de prophylaxie retrospective.
+18	AS3	Crise dyspneique d'asthme sans critere de detresse decrit.
+19	D1	Detresse respiratoire explicite, FR60 et cyanose.
+21	N	Demarches de maladie professionnelle lors d'une visite systematique.
+22	P2	Delire de persecution et d'influence actif.
+25	CH2	Douleur thoracique avec ECG anormal non typique de SCA et frottement pericardique ; scenario de deuxieme semaine conditionnel.
+26	R	Douleurs et fonction renale normalisees avant conseils.
+27	F2	Fievre 39,5 avec cephalees et purpura.
+28	EY2	Baisse visuelle et douleur brutales.
+29	N	Bilan de cancer cutane, excellent etat general.
+30	N	Bilan de retard scolaire ancien.
+31	SK3	Eruption febrile a 38,2 au cas index.
+33	U	Fievre et fontanelle bombante avec meningite documentee, sans temperature chiffree, trouble de conscience ou parametres permettant de choisir une branche precise.
+34	D3	Dyspnee d'effort progressive, sans detresse actuelle.
+36	F2	Temperature 40,2.
+37	GH2	Etat subcomateux, Glasgow non fourni.
+38	P2	Delire et hallucinations actuels.
+40	CO3	Toux et infection pulmonaire febrile.
+41	CH3	Douleur thoracique et dyspnee sans critere de detresse.
+42	GY3	Metrorragies et douleurs pelviennes, grossesse ecartee dans la question.
+43	NE2	Deficit moteur et sensitif objective.
+44	N	Irradiation et pronostic apres orchidectomie sans symptome actuel.
+45	N	Conseils dietetiques pour hyperuricemie asymptomatique.
+46	N	Nodule de depistage, examen general normal.
+47	OM3	Oedemes avec signes d'insuffisance cardiaque, pas de detresse decrite.
+49	N	Cancer depiste sur frottis, sans symptome aigu.
+50	N	Cancer depiste sur frottis, sans symptome aigu.
+51	ORa	Consultation pedopsychiatrique, sans violence en cours.
+52	N	Statistiques de mortalite infantile.
+53	SK4	Lesions infectieuses crouteuses avec adenopathies.
+54	N	Bilan du developpement sans deterioration aigue.
+55	N	Bilan du developpement sans deterioration aigue.
+56	N	Bilan auditif et developpemental ancien.
+57	N	Conseil genetique avant mariage.
+60	N	Enquete epidemiologique collective.
+61	N	Prophylaxie de l'entourage sans symptome chez les contacts.
+62	U	Myasthenie avec gene masticatoire sans decompensation respiratoire ni rubrique suffisamment adaptee a cette presentation.
+63	P2	Delire avec menaces de faire justice lui-meme.
+64	N	Statistiques de depenses de sante.
+65	F2	Fievre et cephalees actuelles.
+66	N	Statistiques de mortalite infantile.
+67	N	Statistiques de mortalite infantile.
+69	N	Pronostic et traitement d'absences breves, examen actuel normal.
+70	N	Enquete epidemiologique historique.
+71	ORa	Anxiete et troubles du sommeil de l'enfant, sans crise dangereuse.
+72	CH3	Douleur thoracique avec polypnee, sans detresse decrite.
+73	BI2	Thrombopenie 10000 avec saignements muqueux.
+75	A3	Douleurs abdominales persistantes sans severite decrite.
+76	IC3	Subictere actuel ; tentatives de suicide anciennes uniquement.
+77	IC3	Ictere actuel sans fievre ni mauvaise tolerance decrite.
+78	HT4	HTA asymptomatique sous 180 de systolique.
+79	D2	FR32 et tirage intercostal.
+82	CO3	Toux avec lesion pulmonaire objectivee, sans detresse.
+83	A2	Douleurs pelviennes et culs-de-sac tres douloureux.
+84	R	Discussion apres chirurgie ou curietherapie, etat contemporain non decrit.
+85	U	Suspicion d'epiglottite sans signes respiratoires effectivement decrits.
+86	U	Hematome cranien chez hemophile, sans Glasgow ni criteres de tolerance ou trouble neurologique decrits.
+87	N	Conseils educatifs de proprete et sommeil, sans recours aigu.
+88	U	Oedemes de nephrose, sans rubrique renale discriminante ni tolerance respiratoire decrite.
+89	CO3	Respiration bruyante et sibilances actuelles associees au tableau chronique, sans detresse.
+90	C2	Cephalees progressivement intenses avec vomissements.
+91	D3	Dyspnee aigue sans critere de detresse precise.
+92	DI3	Diarrhee incessante avec deshydratation et adynamie.
+93	HT3	PAS180, aucune manifestation fonctionnelle decrite.
+94	HT3	PAS180, aucune manifestation fonctionnelle decrite.
+95	N	Conseils dietetiques pour dyslipidemie asymptomatique.
+96	N	Conseils dietetiques pour dyslipidemie asymptomatique.
+97	N	Analyse collective d'eau potable, pas de patient individuel.
+98	OR5	Otite moyenne suppuree sans complication decrite.
+99	SK4	Prurit et eruption principalement du tronc.
+101	N	Protocole d'essai therapeutique.
+102	N	Protocole d'essai therapeutique.
+103	N	Serologie de depistage et symptomes anciens resolus.
+104	P2	Idees delirantes de persecution actives avec aggravation.
+105	U	Conseils d'une nephrose avec oedemes renaux ; pas de critere renal de triage suffisamment precis.
+106	R	Luxations deja reduites, bilan ulterieur sans symptomatologie aigue.
+107	N	Image radiologique systematique, examen clinique normal.
+108	CH3	Douleur thoracique avec dyspnee, sans detresse ou hypotension ≤90.
+109	F2	Temperature40 avec cephalees.
+110	HP2	Crachats hemoptoiques persistants depuis huit jours.
+111	G4	Glycemie 9,1–10 sans cetonurie.
+112	P3	Troubles comportementaux progressifs sans delire ou agitation explicites.
+113	PRa	Probleme medical a 37 semaines sans douleur, HTA ou metrorragie.
+114	CF3	Desorientation et amnesie progressives sans fievre, delire etabli ou deterioration aigue decrits.
+115	HE3	Hematurie indolore recurrente sans abondance active decrite.
+116	HE3	Hematurie indolore recurrente sans abondance active decrite.
+119	TM3	Traumatisme de cheville, marche impossible.
+122	P2	Delire et hallucinations avec idees suicidaires.
+123	U	Oedemes renaux apparus apres chute ; aucune tolerance respiratoire ou constante discriminante decrite pour le recours actuel.
+124	CV2	Deuxieme crise convulsive avec perte de connaissance.
+126	J4	Polyarthralgies sans fievre ou signes articulaires importants decrits.
+127	N	Exploration d'infertilite et amenorrhee.
+129	OC2	Arret complet des matieres et gaz, meteorisme et douleurs.
+130	J4	Polyarthralgies sans fievre ou signes articulaires importants decrits.
+131	N	Traitement endocrinien sans symptome actuel precise.
+132	U	Aggravation progressive d'angor d'effort, sans ECG ou etat actuel discriminant.
+134	A3	Constipation avec douleurs abdominales, sans syndrome occlusif.
+138	IC3	Ictere actuel et recidive febrile non chiffree apres traitement.
+139	GU5	Prurit et pertes vaginales sans fievre decrite.
+140	HT2	PAS180 avec cephalees.
+141	EY3	Baisse visuelle progressive sur deux jours, sans debut brutal.
+142	D3	Dyspnee d'effort et signes droits, sans detresse ou saturation fournie.
+143	NE2	Deficit neurologique objective avec syndrome pyramidal et troubles sensitifs.
+144	HP2	Hemoptysies quotidiennes depuis huit jours.
+146	RA5	Douleurs lombaires basses sans fievre ou deficit decrit.
+148	BI2	Anomalie d'hemostase avec volumineux hematome douloureux.
+150	TC4	Hematome frontal apres chute, sans perte de conscience ou deficit decrit.
+151	N	Decision obstetricale concernant grossesse precedente terminee.
+152	R	Traitement d'entretien apres regulation du rythme, constantes non actualisees.
+153	MA3	Syncope avec recuperation, patiente vive et constantes normales a l'examen.
+155	D3	Dyspnee d'effort avec anemie, sans detresse.
+156	SUIC2	Tentative de suicide par noyade et delire depressif.
+157	NE2	Deficit moteur progressif depuis48heures.
+158	HT3	PAS190 sans signe fonctionnel hypertensif decrit.
+159	T3	Frequence120 avec amaigrissement.
+160	U	Douleurs osseuses apres radiotherapie, sans localisation ni atteinte neurologique ou tolerance precisees.
+161	AE3	Amaigrissement de2kg en15jours avec asthenie.
+162	CF3	Desorientation massive chronique sans fievre ou Glasgow abaisse decrit.
+163	P4	Anxiete phobique sans crise actuelle ou idees suicidaires.
+164	P4	Anxiete phobique sans crise actuelle ou idees suicidaires.
+165	N	Valvulopathie de depistage asymptomatique.
+166	N	Risques de grossesse sans symptome actuel.
+167	GY3	Menorragies chroniques sans abondance active caracterisee.
+168	N	Bilan de debut de grossesse sans douleur ni saignement.
+170	GY3	Metrorragies minimes actuelles.
+172	H2	PAS80 avec pouls120.
+174	PR2	HTA170/110 a30SA avec cephalees.
+175	R	Hemiparesie et trouble du langage totalement regressifs depuis l'episode de deux jours ; etat actuel et avis referent non precises.
+176	EY2	Baisse visuelle brutale depuis deux heures.
+177	P4	Depression avec prostration, sans idee suicidaire ou delire explicitement etabli.
+178	N	Contraception et conseils lipidiques, examen normal.
+179	HT2	PAS200 avec cephalees et vomissements.
+180	N	Suivi renal chronique sans symptome aigu actuel.
+181	P4	Crises anxieuses recurrentes, examen actuel normal.
+182	P2	Hallucinations et delire actifs.
+183	P2	Hallucinations et delire actifs.
+185	N	Grossesse sans plainte, examens neonataux preventifs.
+186	N	Suivi renal chronique sans decompensation decrite.
+187	R	Crise cedee apres48heures, bilan etiologique ulterieur.
+189	RA5	Dorsolombalgies sans deficit neurologique ou fievre decrits.
+190	N	Prestations sociales, sans probleme obstetrical aigu.
+191	N	IVG et prestations sociales, sans plainte obstetricale.
+193	CO3	Toux persistante et fievre38–39.
+195	DIa	Vomissements chez nourrisson de dix mois, sans hypotonie ou perte ponderale decrite.
+196	F2	Temperature40 au recours initial ; sevices ensuite confirmes.
+199	P2	Agitation et exaltation actuelles.
+201	CH2	Douleur thoracique avec ECG anormal non typique de SCA.
+202	N	Conseils contraceptifs et grossesse sans complication decrite.
+204	SUIC2	Tentative de pendaison le matin meme.
+205	P4	Obsessions et compulsions sans danger immediat decrit.
+206	N	Arret planifie de benzodiazepine sans sevrage actuel.
+207	G4	Glycemie2,54g/l et cetonurie nulle.
+208	NE1	A l'entree, aphasie objectivee trois heures apres debut.
+210	P2	Agitation actuelle apres48heures ; oedeme pulmonaire initial non suppose persistant.
+211	U	Syndrome canalaire sensitif chronique sans motif aigu directement adapte a la grille.
+212	BI2	Hypercalcemie3,7 avec torpeur et deshydratation.
+213	EY3	Ophtalmoplegie subaigue persistante sans debut brutal decrit.
+214	BI2	Anemie6g/dl avec epistaxis grave et baisse tensionnelle.
+216	P2	Hallucinations auditives actives meme apres apaisement.
+218	P4	Anxiete phobique chronique, sans crise actuelle decrite.
+220	N	Conduite de protection envers le nourrisson sans symptome propre ; ne pas lui attribuer la psychose maternelle.
+221	AS3	Crises dyspneiques recurrentes avec sibilances actuelles, sans detresse decrite.
+222	F2	Fievre40 et cephalees intenses.
+223	N	Hematurie microscopique de depistage sans plainte actuelle aigue.
+225	P3	Troubles du comportement et retrait, sans agitation ou delire etabli.
+226	C2	Cephalee brutale intolérable avec vomissements.
+227	C2	Cephalee brutale intolérable avec vomissements.
+228	F2	Temperature40 a l'hospitalisation.
+229	N	Hematurie microscopique de depistage, examen normal.
+233	L3	Douleur lombaire avec hematurie, sans douleur intense decrite.
+235	SUIC2	Tentative de pendaison recente et idees de mort.
+236	TM4	Douleur post-traumatique du genou sans impotence totale decrite.
+237	A3	Douleur abdominale persistante avec diarrhee et fievre38.
+238	MA3	Syncope avec recuperation immediate et examen normal.
+239	NE2	Lombosciatique avec deficit moteur du gros orteil cote4.
+241	D3	Dyspnee d'effort progressive sans critere de detresse.
+242	P4	Obsessions et compulsions, sans crise majeure actuelle.
+243	F2	Fievre38,5 avec confusion.
+244	F2	Confusion avec fievre38 et hallucinations.
+246	F2	Fievre40 avec confusion.
+247	R	Deficits neurologiques totalement regressifs a l'accueil ; delai depuis debut non fourni.
+248	OR4	Masse cervicale non inflammatoire sans signe respiratoire.
+249	D3	Dyspnee progressive, sans orthopnee ou constantes respiratoires discriminantes.
+252	R	Question a trois jours d'un infarctus sans etat clinique contemporain.
+253	U	Polypnee et hypoxemie arterielle40mmHg mais saturation/FR et tolerance non precisees pour choisir le niveau exact.
+254	R	Question de suppleance apres resolution annoncee des problemes aigus.
+255	R	Fievre et signes cliniques resolus avant sortie.
+256	R	Fievre et signes cliniques resolus avant sortie.
+258	UR3	Anurie totale avec vessie vide, douleur actuelle vague sans agitation.
+260	J4	Douleur du genou avec leger epanchement sans fievre.
+261	HT4	HTA sous180 systolique sans signe fonctionnel actuel au bilan initial.
+262	B1	Bradycardie36/min.
+263	BI2	Hypokaliemie avec manifestations ECG et musculaires.
+264	D3	Polypnee non chiffree et suboedeme sans critere de detresse explicitement decrit.
+265	D3	Polypnee non chiffree et suboedeme sans critere de detresse explicitement decrit.
+266	R	Dyspnee amelioree apres traitement, sans etat respiratoire actuel quantifie ; etat de mal seulement theorique dans la question.
+267	RA5	Lombalgies chroniques avec irradiations sans deficit ou fievre.
+268	CH1	ECG avec ondeQ et sus-decalageST inferieur, contexte ischemique symptomatique.
+269	BI2	Anemie7g/dl avec dyspnee et signes neurologiques.
+270	BI2	Anemie7g/dl avec dyspnee et signes neurologiques.
+272	H2	PAS90 avec tachycardie120.
+274	P2	Agitation et delire de grandeur actuels.
+275	P2	Convictions delirantes de persecution actives.
+278	NE1	Hemiplegie a l'admission trente minutes apres debut ; hypoglycemie reste une hypothese.
+279	P2	Delire persistant apres apaisement de l'agitation.
+280	B1	Bradycardie35/min.
+281	P4	Obsessions chroniques sans agitation ni delire.
+282	P4	Obsessions chroniques sans agitation ni delire.
+286	RA5	Dorsolombalgies sans deficit neurologique ou fievre decrits.
+287	UR3	Anurie brutale sans douleur intense ni mauvaise tolerance.
+288	N	Surveillance biologique apres douze jours en reanimation, sans etat clinique actuel.
+290	N	Conseils preventifs avant expatriation.
+291	CH2	Douleur thoracique avec ECG anormal non typique de SCA.
+294	U	Pic febrile ancien40,2 puis temperature inferieure a40 au cours suivant ; signes et tolerance contemporains de la question insuffisamment precises.
+295	N	Geographie des resistances antipaludiques, sans patient actuel a classer dans la question.
+296	N	Suivi d'un syndrome parkinsonien ancien sans aggravation aigue.
+297	N	Suivi d'un syndrome parkinsonien ancien sans aggravation aigue.
+298	P2	Delire et hallucinations actuels.
+299	P2	Agitation et confusion fluctuantes a l'accueil.
+300	R	Sortie au dixieme jour sans douleur ni insuffisance cardiaque ; recidive seulement conditionnelle.
+301	F2	Fievre avec cephalees et troubles comportementaux recents.
+303	NE2	Deficit moteur objectif avec troubles bulbaires, sans avis referent de declassement.
+304	H2	PAS80 avec lipothymies.
+305	D1	FR40/min lors de l'admission puis aggravation decrite, sans resolution.
+306	SK4	Prurit et sillons sur plusieurs territoires cutanes.
+307	SK5	Prurit limite aux plis inguinocruraux.
+310	P2	Tentative d'etranglement de l'epouse et delire de jalousie.
+312	HT2	PAS195 avec cephalees.
+313	P2	Agitation et propos delirants actuels.
+314	H2	Hemorragie digestive avec PAS80.
+315	D3	Dyspnee au moindre effort, sans FR ou saturation de majoration fournie.
+316	HT3	PAS212 sans signe fonctionnel aigu decrit.
+318	ME5	Douleurs talonnieres et fessieres sans fievre ou impotence.
+319	RA5	Lombalgies mecaniques sans deficit ou fievre.
+320	N	Consultation vaccinale et bilan de decouverte, sans plainte aigue.
+321	BI2	Neutropenie majeure60/mm3 avec infection febrile persistante.
+322	B3	Frequence45, absence de symptome nouveau et hemodynamique satisfaisante.
+323	CF3	Confusion avec retrait depressif sans fievre ni delirium explicitement etabli.
+325	OR3	Angine avec dysphagie importante.
+328	SUIC2	Desir de mort exprime actuellement.
+329	AE3	Fatigue et nausees avec maladie renale objectivée, sans decompensation hemodynamique.
+330	P2	Excitation psychomotrice et agressivite actuelles.
+331	P2	Hallucinations visuelles et persecution.
+332	CO3	Toux et temperature38.
+333	U	Anurie et hyperkaliemie7,8 sans ECG ou signes de tolerance renseignes ; pas de critere precis suffisant pour qualifier cette gravite biologique dans la grille.
+334	P4	Anxiete phobique avec crises recurrentes, pas de crise en cours decrite.
+335	N	Organisation d'admission en addictologie sans intoxication ou sevrage aigu decrit.
+336	P2	Hallucinations avec delire et confusion actuels.
+337	D3	Dyspnee sans detresse, saturation97%.
+338	J3	Arthralgies avec fievre38,5 actuelles.
+339	CV3	Crises breves terminees et examen normal, sans fievre ou deficit persistant.
+340	D3	Dyspnee moderee et syncope terminee, sans critere de detresse.
+341	P4	Anxiete anticipatoire entre crises, sans attaque en cours.
+342	P4	Anxiete phobique chronique sans crise actuelle.
+343	F2	Temperature40 et cephalees.
+344	P2	Agitation avec delire de grandeur.
+345	SUIC2	Souhait actuel de ne plus exister.
+346	F2	Confusion postoperatoire avec temperature38.
+347	A3	Epigastralgies, vomissements et diarrhee sans douleur severe ou intolerance decrite.
+350	HE3	Hematurie macroscopique actuelle sans volume abondant precise ; Hb46g/l discordante avec etat floride non utilisee pour majorer.
+351	AE3	Fatigue et nausees avec insuffisance renale objectivee.
+353	F2	Fievre40 avec stupeur, sans Glasgow fourni.
+354	SUIC2	Souhait actuel de ne plus exister.
+355	N	Valvulopathie de depistage asymptomatique.
+356	SK5	Prurit limite a la nuque sans fievre.
+359	N	Conseils vaccinaux familiaux sans malade symptomatique.
+360	N	Image radiologique de depistage, sans symptome.
+361	N	Bilan renal de depistage sans complication aigue decrite.
+362	N	Exercice de depistage statistique.
+364	N	Exercice de depistage statistique.
+365	N	Bilan de retard developpemental depuis premiere enfance, sans deterioration aigue.
+366	CV2	Crise tonico-clonique avec traumatisme cranien et perte de connaissance initiale.
+368	BI2	TCA98s avec volumineux hematome post-traumatique.
+369	TM3	Traumatisme d'epaule avec impotence fonctionnelle.
+370	P2	Delire de persecution et menaces envers parents.
+371	C2	Nouvelles cephalees intenses au huitieme jour.
+372	N	Enquete de cohorte sans recours clinique individuel.
+373	C2	Nouvelles cephalees avec vomissements incoercibles.
+375	SUIC2	Tentative de suicide medicamenteuse recente.
+376	SK5	Eczema limite aux plis et intertrigo local, sans fievre.
+377	OR5	Angine recurrente sans aphagie ou intolerance decrite.
+378	P2	Hallucinations et delire actuels pendant grossesse.
+379	F2	Temperature40, cephalees et purpura.
+380	P2	Hallucinations d'influence et vecu delirant.
+381	P2	Hallucinations d'influence et vecu delirant.
+382	F2	Nouvelle fievre avec cephalees et vomissements.
+383	A3	Douleur abdominale localisee avec defense, sans severite actuelle qualifiee ou mauvaise tolerance.
+385	D3	Dyspnee progressive sans critere respiratoire de majoration.
+387	D3	Dyspnee modeste avec fievre, sans detresse.
+388	GH2	Coma profond sans Glasgow fourni, constantes hemodynamiques conservees.
+389	N	Questions retrospectives sur prevention et complications d'un accident ancien de quinze ans.
+390	TF3	Traumatisme facial avec oedeme et hematome, sans haute velocite decrite.
+391	TM2	Chute de six metres avec traumatisme du pied.
+392	SK3	Eruption etendue avec temperature38,2.
+393	F2	Fievre40 et confusion.
+394	R	Diabete equilibre apres deux mois ; ne pas reporter la cetonurie initiale au suivi.
+395	R	Gazometrie stabilisee a la sortie, sans etat clinique contemporain de la question univoque.
+396	SK3	Eruption vesiculeuse avec episode febrile38, sans resolution de fievre decrite.
+397	SK3	Eruption vesiculeuse associee a l'episode febrile38.
+398	SK5	Plaques prurigineuses limitees au cuir chevelu.
+399	SK5	Plaques prurigineuses limitees au cuir chevelu.
+400	OR5	Angine a38,5 sans aphagie ou mauvaise tolerance decrites.
+402	OR3	Tumefaction cervicale infectee avec fievre38 et pus.
+403	AS3	Crise d'asthme sans critere de detresse fourni.
+404	AS3	Crise d'asthme sans critere de detresse fourni.
+405	SK3	Infection cutanee avec temperature38.
+406	DI3	Diarrhee12selles avec douleurs abdominales, pertes frequentes.
+407	OR3	Tumefaction cervicale infectee avec fievre38 et pus.
+409	OR5	Otalgie et otite purulente sans complication decrite.
+411	OR5	Otite sans mastoidite ou mauvaise tolerance generale decrite.
+413	DIa	Diarrhee abondante chez nourrisson de quatre mois, sans perte≥10% ou hypotonie decrite.
+414	IC3	Ictere actuel sans trouble de conscience.
+416	TC3	Traumatisme cranien avec perte de connaissance breve, enfant venu a pied.
+417	SK5	Lesion dermatophytique limitee au cuir chevelu sans fievre.
+418	N	Bilan visuel de depistage motive par difficulte scolaire sans changement aigu.
+419	SK4	Prurit et eczema etendus sans fievre ou detresse respiratoire actuelle decrite.
+420	N	Immunologie de crises dyspneiques recurrentes sans crise actuelle decrite.
+421	N	Litige a l'age adulte apres accident de l'enfance, sans symptome actuel.
+422	U	Bilan de glomerulonephrite, urines colorees sans hematurie explicitement confirmee ni tolerance renseignee.
+423	J4	Arthralgies sans fievre ou signes locaux importants decrits.
+424	SK4	Prurit et lesions repartis sur coudes et thorax.
+425	AS3	Crise d'asthme de douze heures, sans critere de detresse fourni.
+426	U	Meningite du nourrisson sans temperature chiffree, conscience ou parametres permettant un classement precis.
+428	N	Surveillance hormonale apres chirurgie, sans symptome actuel decrit.
+429	N	Methodologie d'essai comparatif.
+430	U	Douleur thoracique progressive mais ECG non fourni ; signes de pericardite seulement a rechercher.
+431	U	Oedemes de nephrose avec epanchement mais sans dyspnee ou tolerance renseignes pour un classement fiable.
+432	F2	Fievre avec cephalees et purpura.
+433	F2	Fievre39–40 avec purpura et saignements muqueux.
+434	F2	A la presentation, fievre39–40 et purpura avec saignements muqueux.
+435	F2	Fievre39–40 associee a un purpura et des saignements muqueux.
+436	J3	Articulations chaudes et gonflees avec impotence et fievre38,4.
+437	EP3	Epistaxis recidivante sans abondance ou mauvaise tolerance decrite.
+438	TM4	Traumatisme indirect du genou avec epanchement et limitation partielle, sans deformation ni impotence totale.
+439	AE3	Asthenie avec paleur objective et masse abdominale chez un enfant de5ans ; vomissements associes.
+440	A3	Douleur provoquee de l'hypochondre droit avec subictere et asthenie, sans signe de detresse.
+441	BI3	Thrombopenie objective avec purpura ; pas de fievre ni saignement actif abondant decrit.
+442	CV2	Etat de mal convulsif en cours avec trouble de conscience a l'admission.
+444	U	Neuropathie symetrique evoluant depuis2mois ; gazometrie indiquee a l'etat de base, pas de decompensation actuelle caracterisee.
+445	SE4	Demande de traitement de dependance sans signe de detresse ou sevrage severe decrit.
+446	N	Bilan metabolique et choix dietetique chez un patient sans symptome aigu decrit.
+447	U	Bilan de malaises anciens soulages par sucre ; pas de malaise actuel documente malgre glycemies basses.
+448	GU5	Pesanteur et tumefaction testiculaire sans douleur intense, fievre ou signe de torsion.
+450	F2	Fievre39 avec cephalees intenses actuelles et eruption.
+451	N	Suivi diabetique chronique avec complications ; pas de decompensation aigue decrite.
+452	EY2	Baisse brutale unilaterale de l'acuite visuelle.
+453	D3	Dyspnee importante mais sans orthopnee, tirage, FR ou saturation permettant un niveau superieur.
+454	SK4	Prurit et lesions de grattage dissemines sur les membres et le tronc sans detresse.
+457	AE3	Asthenie actuelle avec paleur et anemie objective a9g/dl.
+458	NE2	Deficit moteur et trouble du langage presents ; delai exact depuis le debut non fourni.
+459	U	Oedemes avec syndrome nephrotique mais aucun motif ou critere FRENCH suffisamment precis pour les oedemes non cardiaques.
+460	N	Exploration et pronostic d'un nodule decouvert fortuitement, sans symptome aigu.
+461	N	Bilan et surveillance d'un nodule thyroidien asymptomatique decouvert fortuitement.
+462	GU5	Ecoulement urethral purulent sans fievre ou signe de mauvaise tolerance.
+463	D3	Dyspnee d'effort recente avec examen cardio-pulmonaire normal et sans signe de detresse.
+464	D3	Dyspnee d'effort recente sans critere de gravite respiratoire documente.
+465	J3	Genou chaud gonfle et douloureux avec flexum, signes locaux articulaires importants.
+466	R	Question portant sur le prelevement apres deces constate ; triage du patient vivant non applicable a cet instant.
+467	SE2	Etat de manque actuel avec tremblements, douleurs musculaires, frissons, diarrhee et vomissements apres arret des prises.
+468	D3	Dyspnee febrile sans FR, saturation ou signe de lutte documente.
+469	SK4	Eruption prurigineuse etendue a plusieurs regions sans atteinte muqueuse ni mauvaise tolerance.
+472	SK4	Exantheme prurigineux presque generalise lors du dernier examen ; pas de detresse ou fievre actuelle precisee.
+474	GU5	Ulcere genital indolore avec adenopathies non inflammatoires sans fievre.
+476	F2	Fievre associee a des cephalees ; gonflement articulaire et eruption concomitants.
+477	SK5	Morsure de chien localisee a la jambe avec plaies superficielles sans infection ou mauvaise tolerance.
+478	SK5	Trois vesicules localisees a la fesse avec brulures et sans fievre.
+479	SK5	Morsure localisee de chien avec plaies superficielles et sans signe de gravite decrit.
+480	DI5	Diarrhee explicitement moderee sans sang ni glaires ; examen normal.
+481	DI3	Diarrhee actuellement abondante avec amaigrissement et oedeme, sans detresse decrite.
+482	DI3	Diarrhee abondante persistante avec perte de poids et oedeme recent.
+483	HT2	PAS180mmHg avec dyspnee permanente et signes congestifs pulmonaires et systemiques.
+484	DI3	Selles decrites abondantes avec amaigrissement et oedeme recent ; incoherence du poids de selles sans impact sur ce motif.
+485	J4	Douleurs articulaires et rachidiennes avec arthrite sans fievre ou importance locale precisee.
+487	C2	Apres reprise de conscience, fortes cephalees avec raideur de nuque et liquide cephalorachidien hemorragique.
+489	SK5	Deux plaques prurigineuses localisees aux plis inguinaux sans signe general.
+490	GU5	Petite erosion genitale indolore recente sans signe general decrit.
+491	DI3	Diarrhee persistante avec amaigrissement de10kg et syndrome febrile.
+492	EY2	Baisse brutale de l'acuite visuelle unilaterale.
+493	OC2	Vomissements avec arret des matieres et des gaz et douleurs abdominales.
+494	CH2	Douleur thoracique avec ECG anormal decrit comme pericarditique, non typique de syndrome coronarien aigu.
+495	G2	Hyperglycemie avec trouble de conscience actuel decrit comme etat stuporeux.
+496	N	Conseils ponderaux dans un bilan de prevention ; pas de motif aigu decrit.
+497	A3	Douleurs epigastriques et nausees depuis une demi-journee, sans mauvaise tolerance documentee.
+498	AE3	Baisse actuelle de l'etat general avec splenomegalie et hyperleucocytose objective.
+499	R	Recit retrospectif apres reveil le lendemain, sans deficit actuel ; ne pas attribuer au reveil la gravite du coma passe.
+500	HE3	Hematurie macroscopique avec oligurie, sans saignement abondant actif decrit.
+501	SK4	Furoncle localise, etat general conserve, sans fievre.
+503	HP3	Hemoptysie unique de50ml avec FR20, FC90, PA130/80 et sans dyspnee ou cyanose.
+505	IC3	Ictere apparu en3jours, sans fievre ni douleur abdominale.
+506	U	Crise terminee mais recuperation postcritique et examen actuel non decrits ; ne pas supposer une recuperation complete.
+507	F2	Syndrome meninge febrile avec cephalees dans le recit actuel.
+508	F2	Syndrome meninge avec fievre et cephalees decrites.
+510	EY2	Baisse recente de vision apres projection metallique dans l'oeil ; photophobie et larmoiement.
+513	F2	Temperature40degres mesuree avec douleur thoracique et pneumopathie.
+514	F2	Fievre40degres avec douleur thoracique et expectoration striee de sang.
+515	EY3	Baisse progressive de vision unilaterale sur quelques mois, sans debut brutal ou douleur intense.
+516	HT3	PAS180mmHg ; asthenie sans signe fonctionnel specifique d'urgence hypertensive decrit.
+517	AE3	Asthenie avec hepatomegalie et anomalies biologiques objectives, sans detresse decrite.
+518	HT2	PAS235a250mmHg avec cephalees.
+519	I2	Douleur brutale des membres inferieurs avec refroidissement, aspect livide et abolition des pouls.
+520	TM3	Luxation persistante de l'epaule avec fracture et deficit sensitif, sans ischemie ou grande deformation decrite.
+521	F2	Fievre40degres mesuree a l'examen actuel avec pneumopathie ; evolution defavorable au3e jour seulement hypothetique.
+522	AE3	Asthenie actuelle avec hepatomegalie et anomalies biologiques objectives.
+523	CHa	Douleurs thoraciques recentes avec ECG intercritique normal et facteur de risque tabagique.
+526	F5	Fievre prolongee sans confusion, cephalee, purpura ou mauvaise tolerance precisee.
+527	PC3	Augmentation douloureuse du volume d'un membre inferieur avec suspicion clinique de phlebite ilio-cave.
+529	N	Bilan de diabete et de neuropathie chroniques ; absence de malaise ou decompensation aigue.
+530	HT3	PAS180mmHg avec asthenie, sans cephalee, douleur thoracique ou dyspnee rapportee.
+531	HT3	PAS180mmHg sans signe fonctionnel specifique de complication aigue rapporte.
+532	C2	Cephalee brutale persistante avec vomissements et syndrome meninge.
+533	R	Question situee apres parotidectomie ; etat actuel et complication eventuelle non decrits.
+534	EY3	Baisse progressive de vision sur plusieurs mois, sans debut brutal.
+535	SK4	Eruption etendue au tronc et aux membres superieurs, sans fievre et avec bon etat general.
+536	SK4	Eruption etendue au tronc et aux membres superieurs sans fievre ni mauvaise tolerance.
+537	HT3	PAS180mmHg avec asthenie, sans signe fonctionnel specifique de complication hypertensive aigue.
+539	HT3	PAS180mmHg avec asthenie et sans cephalee, dyspnee ou douleur thoracique decrite.
+540	N	Consultation preventive et conseils dietetiques sans symptome aigu rapporte.
+541	SK4	Plaques cutanees etendues sur plusieurs regions, sans fievre ou detresse decrite.
+542	TR2	Polytraumatisme avec douleurs abdominales et fracture du cotyle ; PAS120mmHg sans choc documente.
+543	DI3	Diarrhee abondante a850gparjour avec amaigrissement, paleur et asthenie importante.
+545	OR4	Goitre sans compression ou fievre, sans signe de detresse.
+546	NE2	Paralysie faciale apparue au reveil ; delai exact depuis le debut indetermine et contexte otologique febrile.
+547	OR5	Mouchage purulent et douleur sous-orbitaire sans fievre, oedeme ou alteration generale.
+548	OR5	Mouchage purulent unilateral sans fievre, oedeme facial ou mauvaise tolerance.
+549	A3	Douleurs epigastriques actuelles depuis2semaines sans alteration generale ; persistance apres2mois seulement hypothetique.
+550	A3	Douleurs epigastriques actuelles sans mauvaise tolerance decrite.
+551	HT3	PAS180mmHg sans signe fonctionnel rapporte ; hematurie macroscopique resolue, urines redevenues claires.
+552	OR4	Tumefactions cervicales avec plenitude auriculaire, etat general excellent et sans signe compressif.
+553	GU5	Ulcerations genitales petites et sensibles avec adenopathies ; pas de fievre ni detresse.
+554	R	Diagnostic histologique obtenu apres intervention ; absence d'etat actuel ou complication justifiant un nouveau triage.
+555	D3	Dyspnee d'effort progressive actuellement a la marche rapide, sans aggravation aigue ou signe de lutte.
+556	NE2	Deficit moteur de la main progressif avec diminution nette de force actuelle ; pas de delai recent pour un niveau1.
+557	OR5	Dysphagie avec lesion oropharyngee et adenopathie sans aphagie, dyspnee ou mauvaise tolerance documentee.
+558	HP3	Hemoptysie de moyenne abondance ; repetition ou abondance majeure non rapportee.
+559	N	Question de facteurs de risque dans une histoire oncologique retrospective, sans instant clinique actuel a trier.
+560	F2	Fievre39 avec confusion actuelle a l'admission ; pas de saturation ou FR permettant d'inferer un niveau1.
+561	F2	Fievre39 avec confusion a l'entree ; ne pas convertir la PaO2 en saturation supposee.
+562	D3	Dyspnee avec douleur thoracique progressive et bilan de pleuresie, sans detresse decrite.
+563	N	Consultation nutritionnelle pour surcharge ponderale et dyslipidemie sans symptome aigu.
+565	AE3	Alteration de l'etat general avec amaigrissement4kg, anorexie et fatigabilite actuels a l'admission.
+566	HP3	Hemoptysie sans abondance ou repetition precisee, etat general relativement conserve.
+567	L3	Douleur du flanc irradiant au testicule, sans intensite severe ou fievre decrite.
+569	RC3	Dyspnee d'effort moderee avec cardiopathie, sans orthopnee, hypotension ou signe de detresse.
+570	HT3	PAS180mmHg mesuree sans trouble fonctionnel, lors d'un bilan de polyglobulie.
+571	HT2	PAS220mmHg avec cephalees, baisse visuelle et atteinte renale aigue.
+572	R	Question de precautions de radiotherapie apres traitement chirurgical, sans complication actuelle decrite.
+573	CO3	Toux avec expectoration et fievre38,5 ; douleur basithoracique associee sans signe de detresse.
+574	N	Bilan d'extension oncologique sans symptome ou complication aigue decrits.
+575	SK4	Eczema touchant pieds, avant-bras et mains, sans fievre ou mauvaise tolerance.
+577	AE3	Asthenie progressive avec paleur, anemie, ascite et autres signes objectifs d'alteration.
+578	D2	Polypnee30/min avec douleur thoracique et suspicion d'embolie ; pas d'hypotension.
+580	EY3	Baisse visuelle rapidement progressive sur8jours avec amputation du champ visuel ; debut brutal de la baisse non affirme.
+582	OR5	Otalgie sans fievre, signe local important ou alteration generale.
+584	N	Question de facteurs de risque dans un recit oncologique retrospectif sans situation actuelle definie.
+585	CT2	Douleur thoracique constrictive persistante dans un infarctus confirme ; absence d'ECG fourni pour appliquer le critere de niveau1.
+586	EY2	Diplopie apparue brutalement avec douleurs orbitaires.
+587	EY2	Diplopie de debut brutal avec douleur orbitaire.
+588	CT2	Douleur thoracique retrosternale constrictive intense irradiant au cou et aux epaules, avec sueurs ; ECG non fourni.
+589	R	Reveil immediat apres glucose et hospitalisation pour bilan ; question retrospective sur l'accident avec coma sans etat hypoglycemique actuel.
+590	R	Hypoglycemie et coma corriges avant l'admission ; examen et glycemie actuels non fournis.
+591	HP2	Hemoptysie recidivant en presence du medecin ; abondance faible mais repetition objective.
+593	HT2	PAS190mmHg associee a une dyspnee d'effort rapportee.
+594	DI5	Diarrhee chronique a4a6selles par jour sans douleur ni mauvaise tolerance, examen normal.
+595	CH1	Douleur angineuse persistante avec onde de Pardee et sus-decalage inferieur du ST.
+596	VE2	Vertiges recents avec hypoesthesie corneenne et autres signes neurologiques associes.
+598	CO3	Toux et expectoration mucopurulente avec fievre38,5, sans detresse respiratoire.
+599	HT3	PASjusqua200mmHg sans syndrome fonctionnel associe rapporte.
+600	P2	Apparition actuelle d'agressivite et de delire dans le contexte d'alcoolisme et infection ; saturation90egalement compatible avec tri2.
+601	P2	Troubles actuels avec agressivite et delire apres hospitalisation pour pneumopathie.
+602	J3	Arthrite avec signes locaux tres marques, impotence et fievre38,2.
+604	N	Bilan et traitement d'un diabete sans decompensation aigue ; crampes nocturnes anciennes.
+605	R	Colique nephretique resolue, douleurs disparues et absence de fievre.
+607	HT2	PAS190mmHg avec cephalees et vertiges a l'examen.
+608	U	Souffle nouveau apres infarctus avec rales mais sans dyspnee, FR, saturation ou tolerance actuelle suffisantes pour classer cette complication.
+609	H2	Hematemeses repetees puis melena avec PAS90mmHg et FC120/min.
+611	D1	Decompensation respiratoire avec SaO2mesuree85pourcent sous le seuil86.
+612	PAL4	Palpitations frequentes sans frequence chiffree ou mauvaise tolerance decrite.
+613	U	Tachycardie ventriculaire nouvelle dans la question mais frequence, pression et tolerance non precisees.
+614	H2	PAS90mmHg avec tachycardie140/min, paleur et melena.
+616	NE2	Hemiplegie et aphasie presentes mais delai exact de debut non fourni.
+619	N	Question de drainage ganglionnaire d'un cancer lingual sans symptome ou complication aigue documentes.
+621	NE2	Deficit moteur et sensitif avec troubles sphincteriens recents dans une compression medullaire evolutive.
+622	H2	Malaise avec chute et PAS80mmHg mesuree en position debout.
+623	H2	Malaise avec PAS80mmHg debout, malgre normalisation en decubitus.
+624	U	Syndrome septicemique nomme sans temperature, constantes ou signes de tolerance permettant un classement clinique fiable.
+625	EY2	Douleur oculaire violente avec baisse visuelle recente.
+626	D3	Dyspnee d'effort avec anemie, sans signe de detresse respiratoire.
+628	J3	Arthrite aigue du genou avec fievre38 et liquide inflammatoire.
+629	D3	Dyspnee liee a une ascite abondante a l'arrivee sans FR, saturation ou signe de lutte precise.
+630	SA2	Rectorragies de sang rouge persistantes, sans simple souillure de selles decrite.
+631	EY2	Baisse brutale unilaterale de vision.
+632	AE3	Amaigrissement4kg avec dysphagie et dysphonie sans aphagie ou dyspnee precisee.
+634	AE3	Alteration marquee de l'etat general avec fievre et infection pulmonaire objective a l'admission.
+635	BI3	Anemie macrocytaire nouvellement observee apres traitement, sans symptome actuel de mauvaise tolerance fourni.
+636	CH2	Douleur thoracique avec ECG anormal montrant une ischemie sous-epicardique ; pas de trace decrit typique de SCA avec sus-decalage.
+637	HT3	PAS180mmHg ; cephalees seulement dans les antecedents, sans symptome fonctionnel actuel precise.
+639	GH2	Obnubilation actuelle avec fievre39 et infection de jambe ; pas de GCS fourni.
+640	GH2	Obnubilation avec fievre et infection cutanee etendue ; ne pas assimiler a un coma GCSinferieur8.
+641	SA2	Episode de rectorragie chez un patient anticoagule, sans simple souillure de selles decrite.
+642	U	Aggravation d'arteriopathie avec pied froid mais duree exacte de cette aggravation non fournie et pas de cyanose ou deficit moteur decrit.
+643	L3	Douleurs lombaires actuelles avec dysphagie, sans intensite severe ou signe neurologique decrit.
+645	BI3	Hyponatremie objective a118mmol/l sans symptome clinique rapporte et avec examen normal.
+647	CH2	Angor d'effort recent avec ECG actuel anormal d'ischemie sous-epicardique anterieure.
+648	N	Reeducation et reprise de conduite trois semaines apres AVC, sans aggravation neurologique aigue.
+650	R	Deficit moteur totalement resolu depuis plus de deux jours, sans sequelle ou nouveau symptome rapporte.
+651	GH2	Obnubilation majeure empechant l'interrogatoire avec deshydratation et hypercalcemie ; GCS non fourni.
+652	A3	Douleur de l'hypochondre droit sans intensite severe ou mauvaise tolerance immediate decrite.
+653	BI2	Hyponatremie115mmol/l avec troubles confusionnels actuels.
+655	M4	Masse abdominale ressentie comme battante sans douleur ni mauvaise tolerance decrite.
+656	AE3	Asthenie avec adenopathies et lymphocytose objective, sans detresse decrite.
+657	AE3	Alteration de l'etat general avec amaigrissement et lombalgies persistantes.
+658	N	Bilan annuel systematique avec anevrysme petit et asymptomatique ; complications seulement envisagees.
+659	U	Trismus rapidement progressif sans fievre, dysphagie ou detresse renseignes ; diagnostic suspecte sans rubrique permettant ici un niveau fiable.
+660	ME5	Douleur du mollet a la marche sans fievre, impotence, froideur ou ischemie aigue decrites.
+661	AS3	Aggravation de BPCO avec dyspnee et surinfection ; ni FR ni saturation ou signe de lutte ne permettent un niveau superieur.
+662	SK3	Dermatose bulleuse avec lesions muqueuses et fievre38degres.
+663	HT2	PAS180mmHg avec douleurs abdominales et lombaires actuelles ; masse battante associee.
+664	F3	Aggravation febrile avec baisse tensionnelle et mauvaise tolerance ; PAS non chiffree pour un classement specifique d'hypotension.
+665	U	Douleurs d'effort resolutives avec syncopes anciennes ; ECG et caracteristiques actuelles du malaise non fournis.
+666	R	Oedeme pulmonaire traite avant l'examen ; rales residuels mais dyspnee et tolerance actuelles non decrites.
+667	R	Apres traitement de l'oedeme pulmonaire, rales residuels sans etat respiratoire actuel precise.
+668	IC3	Ictere progressif actuel avec amaigrissement, sans douleur ou fievre.
+669	HE3	Hematurie macroscopique revelant la lithiase, sans saignement abondant actif decrit.
+670	N	Question de complications potentielles d'une radiotherapie choisie, sans complication reelle actuelle.
+671	N	Effets potentiels d'une radiotherapie, sans symptome aigu actuel precis.
+672	GH2	Coma a l'admission sans GCS permettant d'affirmer un niveau1 ; hypoglycemie seulement suspectee et non mesuree.
+674	LI3	Ischemie de l'orteil evoluant depuis4jours, sans cyanose ou deficit moteur decrit ; necrose localisee.
+676	AE3	Etat general altere avec amaigrissement5kg et anemie objective, dans des douleurs osseuses progressives.
+677	H2	PAS90mmHg mesuree assis en contexte d'insuffisance renale aigue ; ECG inchange et pas de detresse decrite.
+678	U	Mouvements anormaux dans un traitement ancien de Parkinson, sans critere FRENCH assez precis pour les dyskinesies decrites.
+679	UR3	Retention aigue d'urine sans douleur intense, agitation ou fievre documentee.
+680	BI3	Anemie objective a7g/dl avec paleur ; pas de mauvaise tolerance hemodynamique ou respiratoire decrite.
+681	C3	Cephalees persistantes sans debut brutal, fievre ou intensite severe indiquee.
+682	C3	Cephalees persistantes depuis un an sans signe de majoration aigu ou fievre.
+684	OR5	Dysphagie et brulures alimentaires avec lesion linguale, examen general normal, sans aphagie ou detresse.
+686	BI3	Insuffisance renale aigue oligurique avec hyperkaliemie7,5 ; pas de symptome ou ECG actuel fourni pour une majoration de grille.
+687	CH3	Douleur thoracique dans un contexte infectieux pulmonaire febrile, sans detresse decrite.
+689	D3	Dyspnee progressive devenue de repos, sans signe de lutte, FR ou saturation permettant une majoration.
+690	RA5	Lombalgies et douleurs inguinales mecaniques sans deficit neurologique ou fievre, etat general conserve.
+691	RA5	Lombalgies mecaniques sans signe neurologique ou fievre, etat general conserve.
+693	M4	Ascite volumineuse avec sujet conscient sans douleur, dyspnee ou mauvaise tolerance decrite.
+694	CO3	Toux incessante avec fievre39 et pneumopathie, sans detresse respiratoire decrite.
+695	EY2	Projection recente d'eau de Javel concentree dans un oeil, brulure chimique oculaire.
+697	F2	Fievre39 associee a des cephalees dans l'episode actuel.
+698	F2	Fievre40 avec obnubilation et syndrome meninge ; pas de GCS precis pour niveau1.
+699	AE3	Fatigue avec perte5kg et pli cutane de deshydratation ; PAS100sans frequence fournie pour classer l'hypotension.
+700	D1	Decompensation respiratoire avec SaO2mesuree75pourcent, inferieure86.
+701	GU5	Ecoulement urethral persistant faible sans fievre ou mauvaise tolerance.
+702	GH2	Obnubilation actuelle dans un contexte febrile et infection de jambe, sans GCS indique.
+703	RA5	Lombalgies depuis3mois avec masse abdominale mais sans fievre, deficit ou douleur severe precisee.
+705	J3	Gonalgie avec gonflement, douleur vive provoquee et flessum irreductible, signes locaux importants.
+707	U	Embolie pulmonaire mentionnee mais signes respiratoires et constantes non decrits ; traitement deja commence, tolerance actuelle insuffisamment precisee.
+708	F2	Fievre40 avec douleurs a la deglutition et angine actuelle.
+709	P2	Propos delirants persecutifs avec angoisse et intention de fuite.
+710	P2	Delire de persecution actuel avec angoisse et intention de fuite.
+711	OR5	Angine ulceronecrotique avec dysphagie mais sans aphagie ou mauvaise tolerance et examen general normal.
+713	U	Oedemes diffus et prise5kg avec syndrome nephrotique, sans signe respiratoire ou critere suffisamment precis de triage.
+714	SK3	Eruption diffuse cutaneomuqueuse febrile avec erosions empechant l'alimentation ; pas de detresse respiratoire decrite.
+715	TC2	Apres reveil d'un traumatisme cranien, paralysie faciale avec otorragie et fracture du rocher ; coma initial resolu.
+716	IC3	Ictere recent authentifie par bilirubine libre elevee, sans fievre ou autre signe de detresse.
+717	F5	Fievre38,5 avec sueurs et douleurs diffuses sans cephalee, confusion ou mauvaise tolerance importante decrite.
+718	SE2	Etat de manque symptomatique avec tremblements, douleurs, diarrhee et vomissements apres arret des prises.
+719	J4	Oligoarthrite actuelle sans fievre ni importance locale des signes precisee.
+720	GU5	Ecoulement urethral purulent avec brulures mictionnelles sans fievre ni detresse.
+721	U	Embolie pulmonaire mentionnee sans description des signes respiratoires ou constantes ; absence de collapsus seule insuffisante.
+722	SK4	Prurit et lesions cutanees sur plusieurs regions, sans fievre ou mauvaise tolerance documentee.
+723	SK4	Prurit avec lesions cutanees etendues sur plusieurs regions sans signe general aigu decrit.
+724	TM2	Fracture ouverte du tibia apres accident de saut, mecanisme de haute energie et plaie complexe associee.
+725	OR5	Gene pharyngee avec tumeur amygdalienne sans aphagie, dyspnee, fievre ou mauvaise tolerance documentee.
+726	U	Tableau septicemique nomme et traitement adapte, sans temperature ou tolerance clinique permettant un niveau fiable.
+727	U	Septicemie postoperatoire traitee sans signes vitaux ou gravite actuelle renseignes.
+728	U	Septicemie nommee mais constantes, symptomes et tolerance actuelle non decrits.
+729	NE2	Troubles sensitifs et deficit de marche progressifs avec signes pyramidaux et troubles sphincteriens actuels.
+730	U	Hematemeses passees et effets chroniques des corticoides ; presence et tolerance d'un saignement actuel non precisees.
+731	RA3	Lombosciatique avec paresthesies actuelles sans deficit moteur decrit.
+734	D3	Dyspnee d'effort et vertiges avec examen thoracique normal, sans critere de detresse decrit.
+736	GU5	Ecoulement urethral persistant sans fievre ou signe general decrit.
+737	AE3	Asthenie avec amaigrissement6kg et adenopathie objective ; toux et signes ORL associes.
+738	N	Examen medico-legal d'un corps froid et raide, sans patient vivant a trier.
+739	P2	Agitation actuelle avec logorrhee et exaltation, absence de sommeil depuis3jours.
+740	PL2	Section de l'annulaire par scie circulaire, plaie delabrante avec amputation digitale.
+743	SK5	Eruption surtout faciale avec dermite du siege, enfant apyretique en bon etat general sans autre symptome.
+744	PN2	Nourrisson de12mois avec dyspnee sifflante, tirage modere et expiration active ; rubrique pediatrique specifique.
+745	PN2	Dyspnee sifflante avec tirage modere chez un enfant de12mois, rubrique pediatrique specifique.
+746	D1	Detresse cardio-respiratoire manifeste avec polypnee80, cyanose, pouls mal percus et PAS40 chez un nourrisson.
+749	PN2	Dyspnee avec sibilants et tirage chez un nourrisson de6mois.
+750	SK4	Eruption prurigineuse etendue visage et membres sans fievre ou alteration generale.
+751	SK4	Eruption tres prurigineuse etendue au visage et aux membres, enfant en bon etat general.
+752	DP3	Diarrhee avec vomissement chez un nourrisson de7mois ; perte6,25pourcent et sans hypotonie, pas de seuil de perte10pourcent.
+755	J3	Impotence douloureuse de hanche avec oedeme de la racine de cuisse et pleurs au contact ; pas de deficit neurologique affirme.
+756	J3	Limitation douloureuse importante de hanche avec absence de gesticulation chez un nouveau-ne, sans coma actuel.
+757	H2	PAS100mmHg avec FC110/min et douleur abdominale avec contracture.
+758	TM2	Traumatisme de haute energie par chute d'un lieu eleve avec plaie du genou et lesion nerveuse decrite dans la question.
+759	AS3	Gene respiratoire et sibilants expiratoires, sans signe de lutte ou DEP renseigne.
+760	U	Nevralgie faciale intense sans trouble visuel actuel, deficit ou signe general ; rubrique et criteres FRENCH insuffisamment precis pour ce motif.
+761	R	Mesures accompagnant une radiotherapie apres chirurgie ; pas de symptome aigu ou complication actuelle decrits a cet instant.
+762	D3	Dyspnee d'effort progressive avec pleuresie sans detresse respiratoire decrite.
+763	H3	Apres syncope, PAS100mmHg et FC57/min avec conscience recuperee et examen normal.
+766	C2	Cephalee brutale violente persistante avec syndrome meninge.
+767	EY2	Baisse brutale d'acuite visuelle avec oeil rouge et douloureux.
+769	RA3	Lombalgies associees a une fievre38a38,5 sans deficit ou detresse decrits.
+771	CHa	Douleurs thoraciques recentes de type coronaire avec ECG normal et tabagisme important.
+772	EY2	Baisse brutale de l'acuite visuelle unilaterale.
+773	CH2	Douleur thoracique avec ECG anormal et chute tensionnelle non chiffree ; onde Q secondaire sans description permettant le critere ECG typique de niveau1.
+775	NE2	Troubles sensitifs objectifs et trouble de marche avec syndrome pyramidal actuels.
+776	C2	Douleurs craniofaciales orbitaires tres intenses et inhabituelles, crises de debut brutal repetees.
+777	U	Resultats d'un test d'effort avec chute tensionnelle ; etat clinique a distance du test non decrit pour un triage actuel.
+778	EY3	Baisse forte de vision quelques jours apres photopsies ; baisse elle-meme non decrite comme brutale.
+779	EY3	Baisse forte de vision apres plusieurs jours de phosphene et corps flottants ; vitesse de la baisse non precisee.
+780	CH1	A l'arrivee, douleur angineuse persistante avec sus-decalage ST et diagnostic d'infarctus ; les questions tardives sont individualisees.
+781	OR5	Dysphonie et douleurs pharyngolaryngees sans dysphagie, fievre ou detresse.
+782	U	Douleurs thoraciques sans ECG ni signe permettant une orientation de grille fiable.
+783	CT2	Douleur retrosternale en barre tres violente prolongee avec malaises et sueurs ; pas de trace typique de niveau1 fourni.
+784	HP3	Hemoptysie sans abondance, repetition ou detresse precisees.
+785	F2	Fievre39,6 avec cephalees intenses, somnolence et signes meninges.
+786	P4	Symptomes depressifs avec anxiete sans agitation, idee suicidaire ou delire explicitement caracterise.
+787	OR5	Dysphagie douloureuse avec dysphonie sans aphagie, dyspnee ou mauvaise tolerance decrite.
+790	GU5	Dysurie et pollakiurie chroniques avec infection urinaire, sans fievre ; episodes d'hematurie non situes a l'instant actuel.
+791	GU5	Dysurie et pollakiurie avec infection sans fievre et bon etat general ; hematurie episodique sans saignement actuel decrit.
+792	TR3	Contusion lombaire apres chute avec sensibilite residuelle ; hematurie resolue et urines limpides a l'examen.
+794	SU3	Mauvaise tolerance d'une sonde urinaire sans douleur intense, fievre ou detresse precisee.
+795	CO3	Toux avec expectoration et fievre38,5 sans signe de detresse respiratoire decrit.
+796	EY2	Diplopie d'apparition brutale.
+797	CVa	Convulsion febrile de30secondes chez un enfant de13mois suivie du reveil, sans recidive decrite.
+799	D2	Gene respiratoire avec tirage et battement des ailes du nez ; aucune saturation ou description de detresse vitale fournie.
+800	D1	Detresse respiratoire explicitement constatee a une heure de vie, apres recuperation initiale de l'Apgar.
+801	D1	Detresse respiratoire neonatale explicitement constatee a une heure de vie.
+802	N	Statistiques de mortalite dans des populations sans patient individuel a trier.
+804	IN2	Exposition documentee au monoxyde de carbone avec troubles mnesiques, vertiges et cephalees persistantes actuels.
+805	H1	PAS70mmHg avec FC150/min et deshydratation lors d'une diarrhee severe.
+806	TM2	Traumatisme d'epaule avec main enflee et cyanose, signe de complication vasculaire actuelle.
+807	TM2	Traumatisme d'epaule avec cyanose et oedeme de la main avant reduction.
+808	TM2	Traumatisme d'epaule avec cyanose et gonflement de la main avant reduction.
+809	NE2	Hemiplegie, paralysie faciale et diplopie apres AVC, delai de debut non precise.
+810	SK4	Prurit et lesions de grattage etendus aux membres, fesses et tronc sans signe general decrit.
+811	AU4	Baisse auditive apres hospitalisation avec instabilite, sans vertige ou detresse decrits.
+812	CO3	Toux productive avec fievre38,6 et signes pulmonaires sans detresse decrite.
+813	SA2	Rectorragies recurrentes de sang rouge, non decrites comme simples selles souillees de sang ; pas de saignement abondant.
+814	HT3	PAS182mmHg sans signe fonctionnel actuel rapporte.
+815	F2	Fievre40degres encore presente a l'examen avec signes pulmonaires.
+816	P2	Delire persecutif avec hallucinations auditives et olfactives actuelles.
+818	N	Constipation corrigee et parcours oncologique opere ; surveillance et complications envisagees sans etat aigu actuel.
+820	ME5	Douleurs des membres avec paresthesies sans fievre ou impotence ; ulceration plantaire sans infection caracterisee.
+821	AE3	Amaigrissement10kg avec dysphagie progressive, sans aphagie ou detresse respiratoire decrite.
+822	AE3	Amaigrissement10kg avec dysphagie progressive, sans aphagie ou detresse decrite.
+824	N	Exploration d'une proteinurie asymptomatique sans complication aigue decrite.
+825	U	Nevralgie faciale par crises sans intensite ni signes associes permettant un classement FRENCH suffisamment precis.
+826	U	Fluctuations fonctionnelles chroniques de Parkinson sans critere FRENCH suffisamment precis pour cette presentation.
+828	EY3	Baisse visuelle avec signes premonitoires quelques jours avant, sans debut brutal affirme.
+829	N	Question de droits lies aux accidents du travail sur un recit retrospectif, sans etat actuel du patient permettant un triage.
+831	N	Traitement hormonal et surveillance biologique apres chirurgie, sans symptome aigu ou complication actuelle precisee.
+835	OR4	Goitre diffus ferme indolore depuis1mois sans signe compressif ou detresse decrits.
+836	N	Bilan d'amenorrhee apres arret contraceptif sans plainte fonctionnelle ou complication aigue decrite.
+837	H2	PAS90mmHg mesuree avec etourdissements orthostatiques, fatigue et amaigrissement.
+839	R	Questions de prevention et analgesie apres chirurgie de la plaie ; etat clinique postoperatoire insuffisamment decrit pour reprendre le niveau initial.
+840	CH3	Douleurs thoraciques avec pleuresie et fievre39 sans signe de detresse respiratoire decrit.
+841	BI2	Hypokaliemie2,6mmol/l associee a des acces de fatigue et allongement du QT documente.
+842	SA2	Rectorragies recentes de sang rouge en fin de selles ; petite abondance, sans description de simples selles souillees de sang.
+843	AE3	Amaigrissement6kg avec asthenie et faiblesse musculaire objective empechant le relevement ; FC110sans seuil de majoration tachycardique.
+845	IC3	Ictere rapidement progressif actuel avant chirurgie, sans douleur severe ou detresse decrite.
+846	U	Nouvel episode d'embolie pulmonaire en postoperatoire mais symptomes, constantes et tolerance actuelle non decrits.
+848	N	Calcul de risque genetique dans une famille sans patient symptomatique a trier.
+850	SK5	Dermite prurigineuse localisee aux lobules des oreilles sans signe general.
+851	N	Demande de contraception chez une femme sans probleme particulier ; risques du sterilet seulement envisages.
+852	AS3	Aggravation recente d'asthme avec sibilants et dyspnee d'effort persistante, sans DEP, tirage ou cyanose decrits.
+853	PR2	Grossesse au7e mois avec HTA165/100, cephalees, oedemes et proteinurie.
+855	N	Bilan d'equilibre diabetique et amenorrhee, examen normal et grossesse exclue ; pas de decompensation aigue.
+856	PAL4	Palpitations avec FC110/min ; pas de malaise ou frequence superieure110 decrits.
+857	SK3	Nodules inflammatoires douloureux des jambes avec fievre38,5.
+859	J3	Cheville augmentee de volume avec douleurs articulaires et fievre38,5, nodules cutanes associes.
+860	J3	Arthrite de cheville avec fievre38,5 et nodules cutanes douloureux.
+861	SK4	Eruption diffuse du tronc sans fievre ou alteration generale ; grossesse mentionnee sans douleur ni saignement obstetrical.
+862	N	Bilan d'amenorrhee chronique avec galactorrhee provoquee, sans complication aigue documentee.
+863	SK5	Lesion cutanee pigmentee localisee et indolore, sans signe general ou mauvaise tolerance.
+864	NE2	Deficit moteur de la cuisse et de la jambe avec hypoesthesie actuels ; debut ancien sans critere de niveau1 ni avis de declassement fourni.
+865	GU5	Trois petites ulcerations genitales recidivantes sans fievre ni mauvaise tolerance decrite ; grossesse sans complication obstetricale rapportee.
+866	HT2	PAS180mmHg associee a des douleurs lombaires et oedemes dans un syndrome nephritique aigu.
+867	N	Bacteriurie asymptomatique dans un bilan de grossesse ; pas de cystite, lombalgie ou complication aigue decrite.
+868	N	Bilan d'amenorrhee chronique et galactorrhee apres arret contraceptif, sans symptome aigu decrit.
+871	R	Acces febriles passes resolutifs sous automedication ; examen et hemogramme strictement normaux lors de la consultation.
+872	VE3	Vertiges persistants avec vomissements et syndrome vestibulaire peripherique, sans cephalee brutale ou deficit neurologique decrit.
+873	N	Renouvellement contraceptif avec HTA de decouverte fortuite ; patiente explicitement asymptomatique.
+874	TR2	Traumatisme abdominal recent avec douleur sous-costale et defense, paleur et sueurs ; pression non fournie pour un niveau de choc.
+876	SUIC2	Tentative de suicide recente par ingestion medicamenteuse avec propos de desespoir actuels, sans coma documente.
+877	HT2	PAS250mmHg documentee pendant les acces avec douleurs et cephalees ; pression normale entre les episodes.
+878	IC3	Subictere actuel avec asthenie et anorexie, sans signe de detresse decrit.
+879	J3	Douleurs articulaires avec tumefactions chaudes et fievre38degres.
+880	AU4	Surdite bilaterale progressive sur plusieurs mois, sans debut brutal ou autre signe de gravite decrit.
+881	J4	Douleur mecanique de hanche chronique, sans fievre ou signe local important rapporte.
+884	N	Question retrospective sur les signes ayant du alerter avant le diagnostic histologique, sans situation de triage actuelle precisee.
+885	R	Hemiparesie resolue, examen neurologique normal ; question de prevention avant chirurgie programmee sans nouvel episode decrit.
+887	IC3	Subictere avec asthenie et anorexie depuis10jours, sans detresse actuelle decrite.
+888	PC3	Douleur et oedeme du mollet en24heures avec signe de Homans, suspicion clinique de phlebite avec signes locaux francs.
+889	C2	Cephalees permanentes et intenses depuis1semaine, differentes des crises anterieures ; refroidissement des extremites associe.
+890	A3	Douleur brutale du flanc et de la fosse iliaque avec nausees ; intensite severe et mauvaise tolerance non precisees.
+891	U	Oedemes avec proteinurie et hypoalbuminemie sans signe cardiaque ou respiratoire ; motif FRENCH suffisamment precis non etabli pour ce bilan renal.
+892	SK4	Eruption sur plusieurs extremites avec erosions labiales et conjonctivite ; pas de fievre ou mauvaise tolerance rapportee.
+894	SK4	Plaques psoriasiques sur plusieurs regions avec atteinte du cuir chevelu et des plis, sans fievre ou detresse.
+895	SE4	Demande de prise en charge d'une dependance alcoolique sans etat de manque actuel ; manifestations de sevrage seulement possibles.
+896	GU5	Ulceration vulvaire sans douleur severe, fievre ou mauvaise tolerance ; atteinte foetale uniquement hypothetique.
+898	HT2	PAS180mmHg avec cephalees, palpitations et gene thoracique rapportees dans l'histoire actuelle.
+899	SK4	Plaques erythematosquameuses etendues a plusieurs regions sans signe general.
+901	D3	Dyspnee d'effort avec paleur et anemie a7g/dl ; absence de FR, saturation ou signe de lutte permettant une majoration respiratoire.
+902	C2	Cephalees hemicraniennes tres intenses, insomniantes et resistantes aux antalgiques, actuelles et repetees.
+903	HT3	PAS200mmHg a l'entree, examen actuel normal par ailleurs ; chiffres220et symptomes anciens non transposes a cet instant.
+904	OR4	Goitre nodulaire ayant grossi sans compression, adenopathie ou trouble fonctionnel actuel decrit.
+905	N	Bilan metabolique et conseils nutritionnels pour obesite sans decompensation ou symptome aigu decrit.
+906	B3	Bradycardie50/min sans malaise ou mauvaise tolerance hemodynamique rapportes dans le tableau progressif d'hypothyroidie.
+908	T2	Fibrillation auriculaire actuelle avec frequence ventriculaire140/min ; perte de connaissance et cecite transitoire decrites auparavant.
+909	P2	Hyperactivite actuelle, agitation verbale et agressivite avec insomnie presque complete ; tentative de suicide seulement ancienne.
+910	AU4	Hypoacousie bilaterale progressive et bourdonnements, sans debut brutal ou signe de detresse.
+913	AE3	Asthenie avec syndrome anemique et hemoglobine8,7g/dl, sans mauvaise tolerance vitale decrite.
+915	GY3	Saignements en dehors des regles et au contact du col, sans abondance importante ou grossesse precisee.
+916	R	Recit incluant chirurgie et resultats histologiques ; etat clinique actuel apres intervention non decrit pour un triage fiable.
+917	R	Recit avec intervention et resultats histologiques, sans complication postoperatoire ou etat actuel decrit.
+918	GY5	Tumefaction mammaire de4cm avec adenopathies, sans inflammation, fievre ou mauvaise tolerance decrite ; chirurgie evoquee separement.
+919	T1	Tachycardie reguliere200/min mesuree pendant une crise avec lipothymie et PAS90mmHg.
+922	D3	Dyspnee d'effort actuelle avec paleur et anemie7,5g/dl, sans signe de detresse respiratoire decrit.
+923	D3	Dyspnee d'effort avec anemie7,5g/dl et paleur, sans critere respiratoire de majoration fourni.
+924	D3	Dyspnee d'effort persistante avec anemie7,5g/dl, sans FR, saturation ou signe de lutte renseignes.
+925	DI3	Diarrhee abondante700gparjour avec6a8selles et amaigrissement5kg, sans detresse decrite.
+926	C2	Cephalees recentes severes, permanentes et insomniantes ; syndrome cerebellovestibulaire confirme dans une question.
+927	A2	Douleur explicitement severe de l'hypochondre droit avec defense et alteration marquee de l'etat general.
+928	GY5	Masse mammaire avec atteinte cutanee et adenopathies sans fievre, abces ou mauvaise tolerance decrits ; etat general conserve.
+931	GY5	Anomalie mammaire inflammatoire tumorale sans fievre, abces ou mastite decrits ; ne pas assimiler la malignite a une urgence vitale.
+932	GY5	Anomalie mammaire tumorale avec inflammation locale mais sans fievre, abces, mastite ou mauvaise tolerance rapportes.
+933	PC4	Zone rouge oedematiee limitee de la jambe, sans oedeme diffus, fievre ou signe de Homans ; signes locaux moderes.
+935	CO5	Expectoration matinale chronique, parfois purulente ou hemoptoique, sans hemoptysie actuelle, fievre ou dyspnee decrite.
+936	P2	Conviction actuelle d'une tumeur cachee et d'une condamnation malgre examens normaux, propos de tonalite delirante dans un syndrome depressif.
+937	U	Douleurs osseuses persistantes malgre antalgiques ; siege et signes associes insuffisants pour une rubrique FRENCH precise, sans detresse decrite.
+938	GY3	Metrorragies persistantes d'abondance moyenne depuis3semaines, sans douleur, grossesse connue ou saignement abondant rapporte.
+941	PC4	Douleur de membre avec phlebite confirmee de siege poplite distal ; pas de signes locaux francs ou mauvaise tolerance decrits.
+942	EY2	Douleur orbitaire brutale avec baisse visuelle unilaterale et vomissements.
+944	A3	Crampes abdominales et diarrhee chronique avec examen sans alteration generale ; douleur severe non decrite.
+945	D3	Dyspnee d'effort chronique sans dyspnee de repos ni cyanose ; PaO2fournie sans saturation ou FR permettant une majoration.
+949	BI2	Hyponatremie113mmol/l avec obnubilation, cephalees et nausees actuelles.
+950	RA5	Douleurs dorsales avec tassement vertebral apres effort, sans fievre ou signe neurologique ; pas de traumatisme externe decrit.
+952	ME5	Sciatique sans fievre, impotence ou deficit moteur rapporte ; reflexe achilleen faible isole.
+953	U	Oedemes progressifs avec proteinurie sans detresse ou signe cardiaque renseignes ; allergies anciennes non transposables a l'etat actuel.
+956	SK5	Lesion pigmentee localisee ancienne sans signe general, adenopathie ou modification recente des autres lesions.
+957	SK5	Lesion pigmentee localisee avec examen general normal et sans adenopathie.
+958	DI3	Diarrhee importante avec deshydratation evidente et asthenie ; aucune pression ou frequence fournie pour une majoration specifique.
+959	F5	Febricule chronique ne depassant pas38degres, examen strictement negatif et sans mauvaise tolerance aigue rapportee.
+960	RA5	Cervicalgie irradiant au bras, sans deficit sensitif ou moteur constate ; signe reflexe seulement a rechercher.
+961	RA5	Lombalgies avec tassement vertebral apres effort, sans fievre ou anomalie neurologique decrite.
+962	CF3	Episodes actuels de desorientation avec somnolence dans un contexte hepatique, sans fievre ou GCS de coma fourni.
+964	J3	Genou chaud et douloureux avec epanchement, impotence et fievre38,2.
+965	R	Deficit du membre superieur totalement disparu sans gene residuelle ; delai depuis le debut a la consultation non precise.
+966	GY5	Nodule mammaire sans inflammation, douleur, fievre ou alteration generale, en bilan de risque oncologique.
+967	GY5	Nodule mammaire avec attraction cutanee, sans douleur, inflammation ou alteration generale decrites.
+968	IC3	Subictere actuel trois jours apres transfusion, avec fievre38 sans mauvaise tolerance decrite ; ne pas reprendre l'hemorragie initiale comme active.
+969	P2	Delire persecutif avec hallucinations olfactives et auditives actuelles.
+971	N	Bilan mammaire systematique sous hormonotherapie, sans plainte et avec examen clinique normal.
+972	M4	Augmentation du volume abdominal par ascite avec nodules pelviens, sans douleur severe, occlusion ou dyspnee rapportees.
+974	ME3	Douleurs des membres inferieurs avec impotence fonctionnelle a la marche et difficulte a se lever ; pas de detresse decrite.
+975	N	Bilan de frilosite et prise de poids progressive sans symptome aigu ou critere de triage suffisamment precise.
+977	D3	Dyspnee d'effort recente avec anemie60g/l, sans FR, saturation ou signe de lutte permettant une majoration respiratoire.
+978	A2	Violente douleur abdominale actuelle avec defense de l'hypochondre droit et fievre.
+979	ME5	Douleurs et paresthesies des doigts sans deficit sensitif constate, fievre ou impotence.
+980	EY3	Baisse progressive d'acuite visuelle bilaterale sans debut brutal ou douleur intense.
+981	RA5	Douleur rachidienne actuelle irradiant au thorax sans deficit neurologique actuel constate ; paraparesie ancienne explicitement sans sequelle.
+983	R	Diagnostic histologique lors d'une operation thyroidienne, sans symptome aigu ou complication postoperatoire actuelle decrite.
+984	IN2	A l'examen initial, intoxication digitalique documentee avec nausees, hallucinations, bradyarythmie45/min et dyspnee importante ; catheterisme ulterieur apres guerison.
+985	TM4	Traumatisme du poignet avec gonflement et impotence non qualifiee de totale, sans deformation majeure ou ischemie decrite.
+986	N	Bilan renal et tensionnel sans symptome actuel ; douleurs lombaires febriles et goutte seulement dans les antecedents.
+987	AE3	Asthenie avec ralentissement et modifications cutanees objectives, sans coma, hypotension ou bradycardie pathologique chiffree.
+988	A3	Brulures d'origine epigastrique postprandiales, sans douleur severe, dysphagie ou mauvaise tolerance decrite.
+989	A3	Brulures a point de depart epigastrique actuelles sans douleur severe ou mauvaise tolerance ; complications seulement possibles.
+990	A3	Brulures a point de depart epigastrique sans douleur severe ou mauvaise tolerance rapportee.
+991	A3	Brulures postprandiales d'origine epigastrique, sans dysphagie ou mauvaise tolerance.
+992	AE3	Asthenie progressive avec ralentissement et modifications cutanees objectives, sans decompensation vitale decrite.
+993	AE3	Asthenie avec ralentissement et modifications cutanees objectives, sans decompensation vitale ; angor ancien resolu.
+994	SK4	Lesions cutanees des plis avec prurit modere et infection mycologique objective, sans fievre ou mauvaise tolerance.
+995	BI3	Anemie objective decouverte a l'hemogramme avec paleur moderee, sans mauvaise tolerance immediate documentee.
+996	OM3	Oedemes des membres inferieurs et ascite avec valvulopathie et dyspnee d'effort, sans detresse decrite a l'admission.
+997	OM3	Oedemes des membres inferieurs avec decompensation valvulaire, sans orthopnee, FR ou saturation de gravite renseignes.
+998	OC2	Douleurs abdominales avec vomissement, arret du transit et meteorisme, symptomes d'occlusion.
+1000	TR3	Fracture traumatique de hanche avec marche tres douloureuse, etat general bon et sans signe de choc.
+1001	C2	Douleurs craniofaciales paroxystiques d'intensite explicitement insupportable, actuelles et repetees.
+1003	EY3	Amputation progressive du champ visuel apres photopsie, sans baisse de vision explicitement brutale.
+1004	NE1	Episode brutal de troubles visuels, sensitifs et du langage resolu en20minutes ; examen2heures plus tard, donc debut dans la fenetre4h30, sans deficit persistant invente.
+1006	SA2	Rectorragies de sang rouge repetees depuis1mois ; diarrhee postoperatoire ancienne amelioree, pas de saignement abondant decrit.
+1007	C2	Cephalees bitemporales nouvelles depuis1semaine avec arteres temporales inflammatoires et impotence des ceintures.
+1008	BI2	Hyponatremie110mmol/l avec desorientation, obnubilation, vomissements et cephalees actuels ; PAS100et non l'HTA anterieure.
+1009	AE3	Alteration progressive de l'etat general avec douleurs osseuses et lesions objectives ; pas de detresse actuelle decrite.
+1010	CH2	Douleurs angineuses actuelles avec ECG anormal de necrose ancienne, sans modification typique de SCA aigu fournie.
+1011	CH2	Douleurs angineuses actuelles avec ECG anormal de necrose ancienne inchangee ; pas de sus-decalage aigu documente.
+1012	BI3	Insuffisance renale aigue et hyponatremie110 objectives, sans trouble neurologique actuel decrit ; collapsus peroperatoire ancien traite.
+1014	H1	PAS60mmHg avec malaise et perte de connaissance pendant l'orthostatisme, documentee lors de l'examen.
+1015	OC2	Vomissements avec arret des matieres et des gaz et masse crurale irreductible douloureuse.
+1016	TR3	Traumatisme de hanche avec impotence totale, raccourcissement et rotation externe ; patiente consciente sans pression de choc fournie.
+1018	SK4	Lesion cutanee chronique avec inflammation et prurit periulcereux localises, sans fievre ou mauvaise tolerance generale.
+1019	P4	Les questions ciblent explicitement l'etat avant Tofranil : ralentissement, pleurs, culpabilite et cauchemars ; ne pas appliquer l'agitation et la desorientation apparues ensuite.
+1021	J4	Douleurs chroniques des hanches et pieces osseuses avec etat general bon, sans fievre ou signe inflammatoire local important.
+1022	D1	Detresse respiratoire explicitement decrite a l'admission avec cyanose, sueurs, orthopnee et somnolence ; PaO2non convertie en saturation supposee.
+1024	B3	FC50/min mesuree a l'entree avec conscience normale et sans malaise ou mauvaise tolerance de la bradycardie explicites.
+1026	OC2	Masse crurale irreductible douloureuse avec vomissements, arret des gaz et niveaux liquides digestifs.
+1027	EY2	Baisse brutale unilaterale d'acuite visuelle avec cephalees nouvelles et arteres temporales anormales.
+1029	IC3	Ictere progressif avec prurit ; douleur initiale regressive et absence de detresse actuelle documentee.
+1032	PR2	Hemorragie obstetricale interne documentee par hematome retroplacentaire a8mois, avec troubles de coagulation ; pas de choc chiffre fourni.
+1033	PR2	Hematome retroplacentaire a8mois avec hypofibrinogenemie, hemorragie obstetricale documentee sans constantes de detresse fournies.
+1036	GU5	Signes actuels d'infection urinaire basse sans fievre ou lombalgie decrites, grossesse sans complication obstetricale rapportee.
+1037	M4	Petite tumefaction crurale douloureuse avec vomissements, mais transit conserve et abdomen souple non distendu ; douleur severe non explicitement decrite.
+1038	N	Question juridique de certification d'une interruption de grossesse, sans etat clinique individuel documente.
+1039	OC2	Douleurs abdominales avec vomissements, absence de selles, defense generalisee et niveaux liquides chez une enfant.
+1040	GU5	Rougeur vulvaire avec issue de pus et incontinence chronique, sans fievre actuelle ; fievres40dans les antecedents uniquement.
+1041	SK4	Dermatose extensive avec lesions bulleuses et pustuleuses sur plusieurs regions, bon etat general sans fievre decrite.
+1042	N	Conseils dietetiques apres decouverte systematique de dyslipidemie, sans symptome aigu ou complication decrite.
+1043	N	Bilan lipidique systematique et risques possibles, sans patient actuellement symptomatique.
+1045	PR2	Grossesse34semaines avec douleur costovertebrale et fievre39, contractions regulieres ; pas d'accouchement imminent affirme.
+1046	IC3	Ictere actuel avec fatigue intense et cytolyse, sans trouble de conscience ou detresse decrits ; chronicite seulement envisagee.
+1047	C2	Cephalees retro-orbitaires anciennes mais augmentant recemment d'intensite ; pas de trouble visuel ou deficit actuellement constate.
+1048	N	Information preventive apres exposition possible a la rubeole chez une femme enceinte sans symptome propre rapporte.
+1049	U	Bilan d'infections urinaires recidivantes ; douleurs seulement lors de certains episodes, sans localisation temporelle certaine des symptomes actuels.
+1050	DI3	Diarrhee abondante1800gparjour avec une dizaine de selles, amaigrissement et amyotrophie, sans detresse hemodynamique decrite.
+1051	CO3	Toux avec expectoration purulente et fievre, sans detresse respiratoire actuelle documentee.
+1052	A3	Douleurs pelviennes avec fievre et touchers douloureux, sans douleur explicitement severe ni mauvaise tolerance generale.
+1053	OR4	Adenopathie sus-claviculaire decouverte recemment, sans fievre, amaigrissement ou compression decrits.
+1057	HT4	PAS160mmHg lors d'un bilan d'HTA, sans critere de majoration hypertensive a ce chiffre ; cephalees occasionnelles non decrites comme severes ou inhabituelles.
+1058	N	Bilan d'amenorrhee apres arret de contraception, examen clinique normal sans complication aigue.
+1061	BI2	Thrombopenie10000/mm3 avec bulles hemorragiques buccales, purpura et saignement menstrual persistant actuels.
+1062	BI2	Thrombopenie10000/mm3 avec syndrome hemorragique actuel, sans hypotension ou coma documentes.
+1063	N	Demande de contraception avec diabete chronique, sans acidocetose ou hypoglycemie actuelle ; episodes anciens explicitement termines.
+1065	AU4	Gene auditive et acouphenes progressifs sans vertige ou trouble de l'equilibre.
+1066	N	Question visant le nouveau-ne de poids normal et apparemment sain, sans symptome propre decrit ; ne pas lui attribuer les lesions genitales maternelles.
+1069	N	Preparation d'une grossesse avec diabete chronique ; hypoglycemies episodiques corrigees, sans decompensation actuelle decrite.
+1070	N	Bilan d'absence de retour de couches avec galactorrhee6mois apres accouchement, sans complication aigue decrite.
+1072	ME3	Sciatique avec impotence imposant l'alitement permanent ; grossesse decrite normale sans douleur obstetricale identifiee.
+1074	GU5	Dysurie et pollakiurie actuelles sans fievre ; hematurie macroscopique signalee la veille sans saignement abondant actuel decrit.
+1075	U	Question lors d'une nouvelle visite avec bacteriurie persistante apres absence de traitement ; symptomes et tolerance a cet instant non fournis.
+1076	C3	Cephalee actuelle avec photophobie discrete dans un tableau de lesions genitales douloureuses ; pas de fievre ou cephalee brutale/intense decrite.
+1077	AE3	Asthenie avec paleur, signes trophiques et anemie7,5g/dl ; tachycardie non chiffree ne permettant pas un classement specifique.
+1078	AE3	Amaigrissement4kg avec signes objectifs de thyrotoxicose, diarrhee associee non quantifiee ; FC75/min.
+1079	J4	Douleur mecanique de hanche a la marche avec amplitudes conservees et bon etat general ; pas de complication obstetricale rapportee.
+1081	EY2	Baisse brutale massive d'acuite visuelle, bien que survenue8jours avant, sans recuperation decrite.
+1082	OC2	Nouveau-ne avec vomissements bilieux et absence d'evacuation du meconium au2e jour ; signes respiratoires associes sans constante permettant d'affirmer un niveau1.
+1083	R	Hemiparesie resolue avec examen neurologique normal ; traitement preventif avant chirurgie programmee, sans nouvel accident decrit.
+1084	R	Examen neurologique normal apres regression de l'hemiparesie ; etat actuel sans nouveau deficit, delai initial non precise.
+1085	N	Bilan neonatal futur apres seroconversion maternelle, sans enfant actuellement symptomatique a trier.
+1086	N	Question preventive de bilan neonatal futur ; aucun etat clinique neonatal actuel decrit.
+1087	U	Bilan endocrinien chronique sans decompensation clinique aigue ; kaliemie notee32mmol/l incoherente, non corrigee arbitrairement en3,2.
+1088	T2	Fibrillation auriculaire130/min mesuree avec dyspnee et rales crepitants, sans hypotension ou detresse respiratoire explicitement decrite.
+1089	PV4	Phlebite profonde du membre inferieur confirmee, sans siege proximal precise, signe local franc ou embolie pulmonaire rapportes.
+1090	U	Polyurie sans quantification, constantes, trouble de conscience ou signe de deshydratation permettant une qualification FRENCH suffisamment precise.
+1091	CO3	Episodes respiratoires recidivants avec bronchorrhee purulente et rales localises, sans detresse respiratoire decrite.
+1092	EY2	Brulure chimique oculaire bilaterale par ammoniaque avec douleur, photophobie et atteinte corneenne.
+1093	N	Questions de parcours juridique d'IVG ; absence de situation clinique actuelle de triage suffisamment caracterisee.
+1094	R	Oedeme pulmonaire recent passe ; bilan chirurgical sans description de tolerance ou dyspnee actuelle.
+1095	N	Question apres IVG realisee sans symptome ou complication actuelle decrits.
+1096	F2	Fievre39 avec cephalees actuelles dans un syndrome infectieux, sans detresse respiratoire decrite.
+1097	PRa	Grossesse30semaines avec fievre39 et syndrome infectieux, sans douleur obstetricale, saignement ni souffrance foetale decrits.
+1099	PC3	Douleur et oedeme de jambe ; question precisant une phlebite suro-poplitee confirmee, donc atteinte proximale poplitee.
+1100	AE3	Amaigrissement majeur avec denutrition objectivable, hypotrophie musculaire et anomalies nutritionnelles ; PAS100 sans frequence cardiaque permettant un autre modificateur.
+1102	OC2	Douleurs abdominales avec vomissements, arret du transit, contracture et niveaux hydroaeriques multiples.
+1103	AE3	Perte16kg avec maigreur et restriction alimentaire majeure ; pas de constante ni d'agitation aigue permettant de majorer.
+1105	AE3	Amaigrissement et denutrition objectivable avec poids39kg pour168cm et anomalies nutritionnelles.
+1106	IN2	Ingestion caustique suicidaire avec dyspnee, cyanose et sialorrhee hemorragique ; pas de frequence respiratoire ou saturation mesuree.
+1108	I2	Membres inferieurs froids cyaniques sans pouls avec dysesthesies ; signes ischem iques actuels sans extrapoler une valeur de saturation.
+1109	SK5	Eczema localise chronique sans fievre ni signe de mauvaise tolerance rapporte.
+1110	P2	Delire actuel avec agitation, sentiment d'envoutement et refus alimentaire depuis3jours.
+1111	EY2	Baisse brutale unilaterale de vision, limitee actuellement a la perception lumineuse.
+1112	H2	PAS80/50 mesuree avec tachycardie120, stupeur et acidocetose ; pas de PAS<=70 ni GCS permettant le niveau1.
+1113	GY5	Nodule mammaire indolore15mm avec adenopathie ; absence de complication aigue ou signe de gravite systemique.
+1115	OC2	Coliques abdominales avec vomissements fecaloides et meteorisme compatibles avec une occlusion actuelle.
+1117	J4	Douleurs articulaires chroniques persistantes ; absence de fievre et de signes inflammatoires locaux documentes dans cette observation.
+1118	A3	Douleur hypochondre droit avec defense localisee et fievre38.5 ; etat general conserve, sans intensite majeure explicite.
+1119	SE2	Tableau actuel associant hallucinations, agitation, sueurs et tremblements dans un contexte alcoolique ; syndrome de sevrage clinique.
+1120	C3	Cephalees frequentes actuelles avec constipation chronique et crampes ; pas de caractere brutal, inhabituel ou intense documente.
+1121	A3	Douleurs abdominales persistantes avec ballonnement et douleur provoquee ; sans alteration generale ni signe de gravite rapporte.
+1122	GH2	Obnubilation actuelle avec alteration generale et dyspnee ; pas de GCS permettant de retenir un niveau1.
+1123	BI2	Kaliemie2.4mmol/l avec pertes de connaissance et anomalies ECG dont QT allonge ; rythme actuel68/min.
+1124	A3	Douleurs abdominales persistantes et defense localisee avec pouls120/min ; pas de douleur intense explicite ni signe radiologique d'occlusion completement etabli.
+1125	N	Surveillance prealable aux cures de chimiotherapie sans symptome ou complication actuelle decrits.
+1126	N	Surveillance prealable aux cures de chimiotherapie sans symptome ou complication actuelle decrits.
+1128	PR2	Grossesse32semaines avec contractions douloureuses et modifications cervicales ; accouchement imminent non etabli.
+1129	GY3	Menorragies actuelles avec masse pelvienne ; grossesse ou saignement abondant actif non documentes.
+1131	PR2	Amenorrhee avec douleurs pelviennes et pertes sanguines, grossesse confirmee par HCG dans la question.
+1132	N	Question portant sur les soins futurs a la naissance ; aucun nouveau-ne actuellement malade decrit.
+1133	OB2	Amenorrhee6semaines avec desir de grossesse, douleurs pelviennes et metrorragies ; grossesse suspectee.
+1134	N	Question generale sur les localisations metastatiques apres description d'une piece operatoire ; pas de complication actuelle decrite.
+1136	AE3	Asthenie avec paleur, signes muqueux objectifs et anemie7g/dl ; absence de signes hemodynamiques ou respiratoires aigus rapportes.
+1137	U	Question pharmacologique lors d'une septicemie sans constantes ni manifestations actuelles permettant de qualifier le triage.
+1138	U	Bilan de varices et ulcere chronique ; absence de description de douleur, surinfection, saignement ou complication actuelle pour appliquer precisement la grille.
+1140	N	Bilan de menopause avec amenorrhee et bouffees de chaleur ; aucun motif aigu de triage caracterise.
+1141	N	Depistage controlateral apres traitement du cancer, sans anomalie actuelle du sein droit.
+1142	RA5	Lombalgie mecanique soulagee au repos, apyretique et sans anomalie neurologique ; tassement precise dans une question sans traumatisme rapporte.
+1145	R	Questions explicitement situees apres guerison de l'episode febrile aigu ; ne pas reprendre la fievre40 initiale.
+1146	D1	Nourrisson avec polypnee65/min explicitement mesuree et quintes cyanosantes ; application du seuil respiratoire de la grille fournie.
+1147	PR2	Grossesse37semaines avec douleur epigastrique violente, troubles visuels et hypertension rapportee ; ne pas reprendre litteralement l'unite manifestement erronee cmHg150/90.
+1148	PR2	Grossesse36semaines avec hypertension18/12 et proteinurie ; pas d'accouchement imminent decrit.
+1149	N	Questions professionnelles, tests allergologiques et prestations ; pas d'evaluation d'un episode clinique actuel de triage.
+1150	PAN2	Episodes actuels de peur intense avec striction thoracique, peur de mourir et restriction majeure des activites ; attaques de panique decrites.
+1151	N	Conseils preventifs de vitamineD et vaccinations chez un enfant sans manifestation pathologique actuelle decrite.
+1152	P2	Delire de jalousie avec violences, menaces et arme cachee ; dangerosite actuelle decrite par l'entourage.
+1153	F2	Enfant avec fievre rapportee jusqu'a40 et eruption generalisee ; pas de trouble de conscience decrit.
+1154	N	Information preventive sur les effets indesirables possibles, sans intolerance ou complication actuelle decrite.
+1155	N	Projet de grossesse apres traitement favorable d'une polyarthrite ; pas de poussee ou complication actuelle decrite.
+1156	N	Question sur les facteurs de risque d'un cancer depiste en bon etat general, sans symptome actuel de triage rapporte.
+1157	RA2	Lombosciatalgie aigue avec anomalie sensitive de l'hemiselle et signes neurologiques objectifs ; deficit sensitif associe a la douleur rachidienne.
+1158	CV2	Crise recente avec cephalee importante, raideur de nuque et deficit visuel actuel ; debut exact du deficit non precise.
+1160	F2	Fievre38.5 avec alteration actuelle de la conscience ; PAS140 et FR20 ne motivent pas de niveau1.
+1161	NE2	Deficits moteurs objectifs des quatre membres depuis plusieurs jours avec difficulte a marcher ; dysphagie seulement conditionnelle dans une question.
+1162	D3	Gene respiratoire intense actuelle avec fievre39, sans frequence respiratoire, saturation, tirage ou detresse explicitement qualifies ; niveau de base de la dyspnee, gravite exacte a clarifier.
+1163	OR5	Obstruction nasale, pharyngite et rhinorrhee avec fievre39.5 ; enfant explicitement sthenique, sans detresse ou aphagie.
+1165	CV2	Convulsion prolongee avec fievre39, inconscience persistante et hemiplegie postcritique ; aucun GCS chiffre.
+1166	CV2	Crise hemicorporelle10minutes avec fievre39, inconscience persistante et hemiplegie postcritique ; aucun GCS chiffre.
+1167	A2	Nourrisson avec crises douloureuses abdominales repetees, vomissements et intolerance alimentaire absolue ; mauvaise tolerance actuelle.
+1168	D2	Dyspnee inspiratoire avec tirage sus-sternal et sus-claviculaire, position demi-assise et cyanose ; pas de FR ou saturation permettant le niveau1.
+1169	F2	Syndrome infectieux respiratoire avec fievre40, douleur thoracique et hypoxemie ; ne pas convertir la PaO2 en saturation inventee.
+1170	F2	Pneumopathie febrile40 avec douleur thoracique et hypoxemie ; frequence respiratoire et SpO2 non fournies.
+1171	F2	Fievre40 mesuree avec dyspnee, frissons et condensation pulmonaire ; absence de critere respiratoire chiffre de niveau1.
+1173	F5	Nourrisson10mois avec fievre39.7, etat general et appetit conserves ; FC130 inferieure au seuil pediatrique de tachycardie.
+1174	F2	Fievre40 avec toux et rhinopharyngite ; absence de signe meninge ou de mauvaise tolerance rapporte.
+1175	GH2	Femme enceinte comateuse dans une intoxication collective au CO ; coma profond sans GCS chiffre permettant d'affirmer <=8.
+1176	F3	Fievre39 avec enfant abattu et syndrome catarrhal ; absence de cephalee ou de signe neurologique rapporte.
+1178	AE3	Nouveau-ne avec refus alimentaire et signes objectifs de mauvaise perfusion, recoloration3-4secondes et cyanose des extremites ; pas de fievre, hypotonie ou perte ponderale documentees.
+1179	TM3	Poignet deforme et douloureux apres chute, avec impotence fonctionnelle totale ; absence d'ischemie ou de grande deformation explicitement qualifiee.
+1180	N	Questions de consentement, epidemiologie et mesures collectives ; pas de manifestations cliniques individuelles permettant le triage dans l'enonce.
+1182	EY3	Baisse visuelle bilaterale rapidement progressive, sans debut brutal ni douleur oculaire aigue rapporte.
+1183	N	Examen prenatal preventif et recherche de risques de prematurite, sans probleme actuel de grossesse decrit.
+1184	D3	Dyspnee chronique avec douleurs basithoraciques et signes auscultatoires ; absence de detresse, orthopnee ou constantes respiratoires qualifiantes.
+1185	D3	Dyspnee progressive avec douleurs basithoraciques et anomalies auscultatoires ; pas de detresse ou constantes respiratoires qualifiantes.
+1186	EY2	Oeil rouge douloureux avec baisse visuelle, diagnostic de glaucome aigu precise dans la question.
+1187	AE3	Asthenie, amaigrissement, paleur et subictere objectifs avec dyspnee d'effort ; aucun signe de mauvaise tolerance hemodynamique aigu rapportee.
+1188	N	Questions sur secret professionnel et avis d'inaptitude ; description de crise ne precisant ni etat actuel ni recuperation.
+1189	U	Question15jours apres debut du sevrage sur GGT toujours elevee ; pas de syndrome de manque actuel ni autre signe de tolerance decrit.
+1190	U	Question15jours apres debut du sevrage sur GGT toujours elevee ; pas de syndrome de manque actuel ni autre signe de tolerance decrit.

@@ -1,0 +1,362 @@
+{"g":2,"n":null,"j":"Enquête rétrospective sur une toxi-infection collective ; aucun patient individuel à trier ni état actuel précisé.","r":""}
+{"g":3,"n":null,"j":"Visite systématique de médecine du travail et conduite administrative face à un eczéma chronique ; pas de situation de triage décrite.","r":""}
+{"g":4,"n":null,"j":"Exploration d'une protéinurie ancienne avec examen normal ; la question concerne le dosage, sans motif aigu de recours.","r":""}
+{"g":5,"n":null,"j":"Bilan d'un syndrome néphrotique hospitalisé, sans fièvre ni altération générale ; les œdèmes rénaux ne suffisent pas à appliquer les critères cardiorespiratoires de la grille.","r":""}
+{"g":6,"n":null,"j":"Conseils après résolution des douleurs et normalisation rénale en six jours ; l'épisode obstructif initial ne doit pas être présenté comme encore actif.","r":""}
+{"g":7,"n":"3B","j":"Toux quinteuse persistante avec râles pulmonaires associés ; aucune détresse respiratoire décrite.","r":"p.6, Toux/bronchite : signes respiratoires associés, tri 3B"}
+{"g":8,"n":"3B","j":"Toux nocturne en aggravation, fièvre récidivante et râles aux bases ; pas de critère mesuré de détresse respiratoire.","r":"p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"}
+{"g":9,"n":"2","j":"La question précise une reprise alarmante des hémoptysies avec risque asphyxique et anémique ; pas de détresse respiratoire effectivement décrite pour retenir 1.","r":"p.6, Hémoptysie : répétée ou abondante, tri 2"}
+{"g":10,"n":"3B","j":"Altération de l'état général objectivée par une anémie et fièvre à 38,5 °C avec polypnée discrète ; pas de critère de détresse renseigné.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":11,"n":"3B","j":"PAS à 185 mmHg chez une patiente explicitement asymptomatique, sans retentissement clinique décrit.","r":"p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels, tri 3B"}
+{"g":12,"n":"4","j":"Inflammation péri-unguéale localisée avec écoulement purulent ; pas de fièvre ni d'abcès volumineux décrit.","r":"p.4, Abcès ou infection localisée de la peau : tri moyen 4"}
+{"g":13,"n":"4","j":"Périonyxis localisé douloureux avec écoulement purulent, sans fièvre ni extension importante décrite.","r":"p.4, Abcès ou infection localisée de la peau : tri moyen 4"}
+{"g":14,"n":null,"j":"Interprétation de caryotypes et malformations ; aucun signe actuel permettant un triage.","r":""}
+{"g":15,"n":"4","j":"Hypoacousie subaiguë persistante après une méningite guérie ; pas de surdité brutale actuelle décrite.","r":"p.4, Trouble de l'audition/acouphènes : tri moyen 4"}
+{"g":16,"n":"2","j":"Anomalies hématologiques majeures associées à une anémie clinique, des vertiges et un syndrome hémorragique cutanéomuqueux.","r":"p.8, Anomalie de résultat biologique : symptomatique, tri 2"}
+{"g":17,"n":null,"j":"Consultation pour difficultés scolaires et relationnelles anciennes, sans crise psychiatrique ni motif aigu de triage décrit.","r":""}
+{"g":18,"n":"2","j":"Dyspnée avec saturation artérielle à 87 % à l'air au repos, sans détresse ni saturation de repos inférieure à 86 % décrite.","r":"p.6, Dyspnée/insuffisance respiratoire : saturation 86–90 %, tri 2"}
+{"g":19,"n":"1","j":"Nouveau-né transféré pour une détresse respiratoire explicitement décrite dès la première heure de vie.","r":"p.6, Dyspnée/insuffisance respiratoire : détresse respiratoire, tri 1"}
+{"g":20,"n":null,"j":"Polyfractures et anomalies de coagulation, sans localisation traumatique, cinétique ni tolérance décrites ; le bilan seul ne permet pas de choisir le critère traumatique.","r":""}
+{"g":21,"n":"3B","j":"PAS à 92 mmHg et pouls à 96/min au moment de la consultation.","r":"p.1, Hypotension artérielle : PAS 90–100 et FC ≤100/min, tri 3B"}
+{"g":22,"n":"2","j":"Délire et comportement hallucinatoire actifs décrits ; la tentative de pendaison ancienne n'est pas utilisée comme une tentative actuelle.","r":"p.5, Troubles du comportement/psychiatrie : délire ou hallucinations, tri 2"}
+{"g":23,"n":null,"j":"Bilan et traitement d'un syndrome néphrotique pédiatrique avec œdèmes ; absence de critère de gravité ou de rubrique rénale directement discriminante dans la grille.","r":""}
+{"g":24,"n":null,"j":"Suivi de début de grossesse sans plainte obstétricale aiguë ; tachycardies paroxystiques non quantifiées et temporalité non précisée.","r":""}
+{"g":25,"n":"5","j":"Leucorrhées, prurit et brûlures vulvovaginales depuis deux jours, sans fièvre ni mauvaise tolérance décrites.","r":"p.3, Anomalie vulvovaginale : tri moyen 5"}
+{"g":26,"n":"5","j":"Fissure commissurale labiale localisée et douloureuse, sans aphagie ni mauvaise tolérance décrites.","r":"p.4, Douleur de gorge/angine/stomatite : tri moyen 5"}
+{"g":27,"n":null,"j":"Dépistage sérologique maternel puis bilan d'un nouveau-né cliniquement normal ; pas de recours aigu décrit.","r":""}
+{"g":28,"n":"2","j":"La patiente exprime le désir de rejoindre son mari décédé dans un contexte dépressif actuel.","r":"p.5, Idée/comportement suicidaire : tri moyen 2"}
+{"g":29,"n":"2","j":"Déficit moteur et sensitif objectivé du membre supérieur ; aucun avis référent permettant le déclassement du déficit ancien n'est renseigné.","r":"p.3, Déficit moteur/sensitif : tri moyen 2 ; déclassement ancien soumis à avis référent"}
+{"g":30,"n":"4","j":"Polyarthralgies des coudes et genoux, sans fièvre ni signes articulaires locaux importants décrits ; le lupus reste une hypothèse.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":31,"n":"3B","j":"Bradycardie mesurée à 47/min sans mauvaise tolérance hémodynamique actuelle décrite ; douleurs thoraciques spontanément résolutives.","r":"p.1, Bradycardie : FC 40–50/min sans mauvaise tolérance, tri 3B"}
+{"g":32,"n":"4","j":"Anxiété chronique avec évitement phobique ; ni attaque de panique en cours ni idée suicidaire décrite.","r":"p.5, Anxiété/dépression/consultation psychiatrique : tri moyen 4"}
+{"g":33,"n":null,"j":"Syndrome néphrotique et pression dite basse sans valeur ; impossible de classer l'hypotension ou d'assimiler les œdèmes rénaux à une décompensation cardiaque.","r":""}
+{"g":34,"n":null,"j":"Bilan étiologique d'un syndrome néphrotique ; les complications vasculaires ne sont pas établies et aucun critère aigu de triage n'est suffisamment renseigné.","r":""}
+{"g":35,"n":null,"j":"Question sur des complications prévisibles de protéinurie ; œdèmes sans critère cardiorespiratoire et traumatisme ancien non caractérisé pour le triage actuel.","r":""}
+{"g":36,"n":"2","j":"Membre inférieur douloureux, froid et cyanique avec aggravation brutale et pouls distaux absents.","r":"p.1, Membre douloureux/froid ou pâle/ischémie : cyanose ou début ≤24 h, tri 2"}
+{"g":37,"n":"3B","j":"Baisse visuelle douloureuse évoluant progressivement sur deux jours, sans début brutal décrit.","r":"p.4, Trouble visuel/œil douloureux/cécité : tri moyen 3B"}
+{"g":38,"n":"5","j":"Taches cutanées localisées au thorax, non prurigineuses, sans signe général ; la grossesse ne s'accompagne d'aucun problème obstétrical décrit.","r":"p.4, Éruptions cutanées : localisé, tri 5"}
+{"g":39,"n":"2","j":"Impotence douloureuse brutale avec pied pâle et froid, déficit sensitif et moteur et abolition des pouls distaux.","r":"p.1, Membre douloureux/froid ou pâle/ischémie : durée ≤24 h ou déficit moteur, tri 2"}
+{"g":40,"n":"2","j":"Douleur hypogastrique décrite comme intense et hyperalgique avec défense et fièvre, en post-partum.","r":"p.2, Douleur abdominale : douleur sévère, tri 2"}
+{"g":41,"n":"4","j":"Masse pelvienne et pesanteur depuis deux mois sans douleur sévère ni symptômes d'occlusion décrits.","r":"p.2, Hernie/masse/distension abdominale : tri moyen 4"}
+{"g":42,"n":null,"j":"Exploration de troubles menstruels anciens et suivi de grossesse sans plainte aiguë ; pas de motif de triage.","r":""}
+{"g":43,"n":"2","j":"Après une tentative de suicide médicamenteuse, persistance d'un désir de mort et tentative de chute du lit pour se tuer.","r":"p.5, Idée/comportement suicidaire : tri moyen 2"}
+{"g":44,"n":"2","j":"Désir de mort exprimé actuellement, refus alimentaire et repli majeur depuis plusieurs jours.","r":"p.5, Idée/comportement suicidaire : tri moyen 2"}
+{"g":45,"n":"3B","j":"Excitation et activités désordonnées avec insomnie, explicitement sans trouble majeur du comportement ni agitation dangereuse actuelle.","r":"p.5, Troubles du comportement/psychiatrie : tri moyen 3B"}
+{"g":46,"n":"3B","j":"Excitation modérée et insomnie sans trouble majeur du comportement actuel ; les épisodes d'agitation sont des antécédents.","r":"p.5, Troubles du comportement/psychiatrie : tri moyen 3B"}
+{"g":47,"n":"2","j":"Fièvre à 39 °C, PAS à 90 mmHg et pouls à 120/min, chez une patiente sous chimiothérapie.","r":"p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"}
+{"g":48,"n":"3B","j":"Ictère actuel depuis cinq jours avec fièvre ; la douleur intense était antérieure et n'est pas décrite comme persistante.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":49,"n":"4","j":"Palpitations par accès avec extrasystoles documentées, sans malaise ni tachycardie soutenue quantifiée.","r":"p.1, Palpitations : tri moyen 4"}
+{"g":50,"n":"5","j":"Angine à fausses membranes et température à 38 °C, sans aphagie, mauvaise tolérance ou obstruction décrite ; la suspicion étiologique ne suffit pas à inventer une défaillance.","r":"p.4, Douleur de gorge/angine/stomatite : tri moyen 5"}
+{"g":51,"n":null,"j":"Demande d'IVG puis droits sociaux, grossesse de neuf semaines sans problème aigu décrit ; PAS 160 insuffisante pour une majoration hypertensive.","r":""}
+{"g":52,"n":"2","j":"Douleur abdominale et apparition de selles hémorragiques ; le volume du saignement n'est pas décrit comme faible.","r":"p.2, Méléna/rectorragies : tri moyen 2"}
+{"g":53,"n":"2","j":"Délire corporel et hallucinations actives avec refus alimentaire.","r":"p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"}
+{"g":54,"n":null,"j":"Découverte radiographique systématique avec examen actuel normal et symptômes anciens régressés ; pas de plainte actuelle à trier.","r":""}
+{"g":55,"n":"4","j":"Consultation psychiatrique pour anorexie évoluant depuis un an, sans décompensation somatique mesurée ni idée suicidaire décrite.","r":"p.5, Consultation psychiatrique : tri moyen 4"}
+{"g":56,"n":null,"j":"Demande de contraception et conseils nutritionnels à partir d'un bilan chronique, sans symptôme aigu.","r":""}
+{"g":57,"n":null,"j":"Information sur la composition d'une contraception, sans maladie ni plainte aiguë.","r":""}
+{"g":58,"n":"2","j":"Délire de persécution actif avec hallucinations et restriction alimentaire responsable d'une dénutrition.","r":"p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"}
+{"g":59,"n":null,"j":"Récit rétrospectif d'un travail et accouchement normaux ; question sur les critères initiaux du travail, sans instant unique de triage à retenir.","r":""}
+{"g":60,"n":null,"j":"Interprétation et conduite face à une séroconversion toxoplasmique pendant le suivi de grossesse, sans symptôme aigu décrit.","r":""}
+{"g":61,"n":"3B","j":"Amaigrissement objectivé de huit kilogrammes avec signes physiques d'hyperthyroïdie ; FC 110 sans critère de tachycardie sévère.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":62,"n":null,"j":"Exploration d'une polyneuropathie toxique professionnelle suivie depuis plusieurs mois ; pas d'aggravation aiguë ni de données de tolérance pour classer une intoxication actuelle.","r":""}
+{"g":63,"n":null,"j":"Douleurs d'effort récidivantes mais ECG demandé sous forme de QCM, sans résultat fourni ; les branches du triage coronarien dépendent de cet ECG.","r":""}
+{"g":64,"n":"4","j":"Glycémie actuelle à 15 mmol/l, sans cétonurie ni trouble de conscience décrit.","r":"p.8, Hyperglycémie : ≤20 mmol/l et cétose négative, tri 4"}
+{"g":65,"n":null,"j":"Bilan de troubles mnésiques progressifs anciens ; la confusion figure comme hypothèse de QCM et n'est pas établie dans le cas.","r":""}
+{"g":66,"n":"5","j":"Ulcération génitale superficielle et indolore sans fièvre, avec examen général normal.","r":"p.2, Écoulement ou lésion cutanéomuqueuse génitale : tri moyen 5"}
+{"g":67,"n":"4","j":"Lésion infectieuse localisée du cuir chevelu avec orifices purulents ; pas de fièvre ni de grande collection décrite.","r":"p.4, Abcès ou infection localisée de la peau : tri moyen 4"}
+{"g":68,"n":"3B","j":"Arthrite avec hydarthrose importante et température de 38 à 39 °C.","r":"p.6, Douleur articulaire : fièvre ou signes locaux importants, tri 3B"}
+{"g":69,"n":"2","j":"PAS à 195 mmHg associée à des céphalées actuelles.","r":"p.1, Hypertension artérielle : PAS ≥180 et signes fonctionnels associés, tri 2"}
+{"g":70,"n":"2","j":"Agitation actuelle, propos délirants de transformation corporelle et attitudes d'écoute.","r":"p.5, Troubles du comportement/psychiatrie : agitation/délire/hallucinations, tri 2"}
+{"g":71,"n":"2","j":"Agitation d'installation brutale avec agressivité et idées délirantes de grandeur.","r":"p.5, Troubles du comportement/psychiatrie : agitation ou délire, tri 2"}
+{"g":72,"n":"3A","j":"Douleurs thoraciques de type coronaire avec ECG de repos normal et facteurs de risque coronariens documentés.","r":"p.1, Douleur thoracique/SCA : ECG normal et comorbidité coronaire/facteurs de risque, tri 3A"}
+{"g":73,"n":"2","j":"Épisodes de cécité monoculaire d'apparition brutale, récidivant encore le matin de la consultation.","r":"p.4, Trouble visuel/cécité : début brutal, tri 2"}
+{"g":74,"n":null,"j":"Consultation nutritionnelle et bilan lipidique, sans plainte aiguë.","r":""}
+{"g":75,"n":"3B","j":"Consultation pour une anomalie biologique rénale objectivée ; la douleur et la poussée hypertensive sont anciennes de quinze jours, sans symptôme actuel précisé.","r":"p.8, Anomalie de résultat biologique : tri moyen 3B"}
+{"g":76,"n":"3B","j":"Toux productive avec fièvre à 39,5 °C et signes pulmonaires ; la compression cave mentionnée ensuite n'a pas de retentissement respiratoire décrit.","r":"p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"}
+{"g":77,"n":"2","j":"Paraparésie objectivée et progressive motivant l'hospitalisation ; le déclassement du déficit ancien nécessite un avis référent absent de l'énoncé.","r":"p.3, Déficit moteur : tri moyen 2"}
+{"g":78,"n":null,"j":"Conseils préventifs avant un voyage prévu dans six mois, sans patient malade.","r":""}
+{"g":79,"n":"1","j":"PAS à 60 mmHg lors de l'admission ; le coma décrit en stades n'est pas converti arbitrairement en Glasgow.","r":"p.1, Hypotension artérielle : PAS ≤70 mmHg, tri 1"}
+{"g":80,"n":null,"j":"Consultation systématique d'un sujet sans plainte avec hyperéosinophilie de dépistage ; pas de motif aigu de recours décrit.","r":""}
+{"g":81,"n":null,"j":"Compression cave supérieure décrite sans dyspnée ni paramètres de tolérance ; pas de critère spécifique suffisamment discriminant dans la grille fournie.","r":""}
+{"g":82,"n":"2","j":"Aggravation de dyspnée avec saturation à 87 % et orthopnée ; aucune détresse formellement décrite ni saturation <86 %.","r":"p.6, Dyspnée/insuffisance respiratoire : saturation 86–90 % ou orthopnée, tri 2"}
+{"g":83,"n":null,"j":"Surveillance biologique après douze jours en réanimation ; le choc initial ne définit pas un triage actuel et aucun symptôme contemporain du bilan n'est précisé.","r":""}
+{"g":84,"n":"3B","j":"Hémoptysies motivant l'hospitalisation avec dyspnée d'effort ; ni abondance, répétition quantifiée ni détresse décrite.","r":"p.6, Hémoptysie : tri moyen 3B"}
+{"g":85,"n":null,"j":"Adaptation du traitement phosphocalcique d'une insuffisance rénale chronique suivie, sans nouveau motif aigu décrit.","r":""}
+{"g":86,"n":null,"j":"Question de facteurs favorisant une lithiase après conseils et élimination de calculs ; l'intensité et la persistance d'une douleur actuelle ne sont pas établies.","r":""}
+{"g":87,"n":"3B","j":"Toux avec fièvre et foyer infectieux pulmonaire, vomissements et signes de déshydratation, sans hypotension ni trouble de conscience décrit.","r":"p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"}
+{"g":88,"n":null,"j":"Bilan métabolique de diabète découvert en médecine du travail ; cétose non renseignée, sans motif aigu distinct permettant une qualification fiable.","r":""}
+{"g":89,"n":"3B","j":"Grande asthénie avec amaigrissement objectivé de cinq kilogrammes et anémie ; la faiblesse ressentie n'est pas un déficit moteur objectivé.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":90,"n":"5","j":"Lombalgies depuis un mois, explicitement sans fièvre ni altération générale ; aucun déficit neurologique rapporté.","r":"p.6, Douleur rachidienne : tri moyen 5"}
+{"g":91,"n":"3B","j":"Hémoptysies décrites sans abondance, répétition caractérisée ni détresse respiratoire.","r":"p.6, Hémoptysie : tri moyen 3B"}
+{"g":92,"n":"5","j":"Douleurs lombaires depuis un mois, sans fièvre ni déficit sensitif ou moteur objectivé ; l'empêchement douloureux à se lever n'est pas assimilé à une paralysie.","r":"p.6, Douleur rachidienne : tri moyen 5"}
+{"g":93,"n":"3B","j":"Épisodes d'hématurie sans saignement abondant actif rapporté ; discordance d'unité de calcémie non utilisée pour inventer une gravité.","r":"p.2, Hématurie : tri moyen 3B"}
+{"g":94,"n":"4","j":"Parasitose prurigineuse avec lésions sur plusieurs territoires (poignets, doigts et creux axillaires), sans fièvre ni signes locaux importants.","r":"p.4, Morsure/piqûre/prurit/parasitose : étendu, tri 4"}
+{"g":95,"n":"3B","j":"PAS actuelle 180–190 mmHg et examen clinique normal ; la valeur 220 appartient à un épisode antérieur.","r":"p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels associés, tri 3B"}
+{"g":96,"n":"2","j":"Violence récente envers l'épouse et conviction délirante de jalousie motivant l'admission en urgence.","r":"p.5, Troubles du comportement/psychiatrie : violence ou délire, tri 2"}
+{"g":97,"n":"3B","j":"Recours pour insuffisance rénale biologique ; les symptômes douloureux et hypertensifs datent de quinze jours et ne sont pas décrits comme actuels.","r":"p.8, Anomalie de résultat biologique : tri moyen 3B"}
+{"g":98,"n":"3B","j":"Angine avec dysphagie importante, altérant la tolérance locale ; aucune obstruction ni aphagie complète décrite.","r":"p.4, Douleur de gorge/angine/stomatite : mauvaise tolérance, tri 3B"}
+{"g":99,"n":"4","j":"Crise douloureuse articulaire du gros orteil, sans fièvre ni signes locaux importants explicitement décrits.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":100,"n":"3B","j":"Fatigue motivant la consultation avec anomalie biologique objectivée (VS puis hypergammaglobulinémie).","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":101,"n":"3B","j":"Ictère progressif actuel avec amaigrissement et douleurs épigastriques vagues, sans fièvre ni douleur sévère.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":102,"n":"2","j":"Hallucinations et idées délirantes persistantes après prise de LSD, sans trouble de conscience décrit.","r":"p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"}
+{"g":103,"n":"2","j":"PAS actuelle à 90 mmHg, associée à douleur thoracique et dyspnée.","r":"p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"}
+{"g":104,"n":null,"j":"Récit de purpura récidivant : fièvre et arthralgies concernent l'épisode précédent, sans température actuelle ni critères spécifiques suffisants pour classer le recours présent.","r":""}
+{"g":105,"n":"2","j":"Fièvre actuelle à 38,2 °C associée à un purpura, indépendamment du diagnostic étiologique suggéré.","r":"p.1, Fièvre : purpura associé, tri 2"}
+{"g":106,"n":null,"j":"Exercice de performance diagnostique et d'effectifs de dépistage, sans patient à trier.","r":""}
+{"g":107,"n":null,"j":"Calcul de sensibilité, spécificité et effectifs attendus ; aucun recours clinique individuel.","r":""}
+{"g":108,"n":"3B","j":"Première crise dyspnéique d'asthme ; ni détresse caractérisée, DEP, dyspnée à la parole ni tirage renseignés. Les signes de gravité sont à rechercher et non déjà observés.","r":"p.6, Asthme ou aggravation BPCO : tri moyen 3B"}
+{"g":109,"n":null,"j":"Traitement à poursuivre après la crise et bilan à quatre jours ; le déficit s'atténue et l'état actuel n'est pas précisé, empêchant de dater un triage unique.","r":""}
+{"g":110,"n":"5","j":"Écoulement urétral et brûlures mictionnelles depuis la veille sans fièvre décrite ; les complications sont seulement recherchées.","r":"p.2, Écoulement/lésion génitale et dysurie : tri moyen 5"}
+{"g":111,"n":"4","j":"Douleur et raideur du genou avec limitation chronique, sans fièvre ni signes locaux importants décrits.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":112,"n":"2","j":"Température mesurée à 40 °C avec douleur basithoracique et hépatomégalie douloureuse.","r":"p.1, Fièvre : température ≥40 °C, tri 2"}
+{"g":113,"n":null,"j":"Bilan pronostique de myélome sans symptômes actuels ni motif aigu de recours décrits.","r":""}
+{"g":114,"n":null,"j":"Pharmacologie d'une chimiothérapie programmée ; aucune complication clinique actuelle.","r":""}
+{"g":115,"n":"4","j":"Lésions cutanées infectieuses croûteuses et bulleuses localisées au visage, sans fièvre ou volumineux abcès décrits.","r":"p.4, Abcès ou infection localisée de la peau : tri moyen 4"}
+{"g":116,"n":null,"j":"Bilan histologique de glomérulonéphrite ; la coloration anormale des urines n'est pas explicitement une hématurie et la tolérance rénale aiguë reste insuffisamment décrite.","r":""}
+{"g":117,"n":null,"j":"Œdème et urines colorées avec suspicion de glomérulonéphrite, sans hématurie formellement décrite ni critère discriminant de gravité ; question histologique.","r":""}
+{"g":118,"n":null,"j":"Nouvel épisode d'hyperthermie après chimiothérapie ; température, constantes et neutrophiles non fournis. La grille ne donne pas ici de critère spécifique permettant de classer fiablement ce contexte.","r":""}
+{"g":119,"n":"4","j":"Hypoacousie de transmission bilatérale documentée ; la brutalité concerne la prononciation et ne suffit pas à affirmer une surdité brusque.","r":"p.4, Trouble de l'audition : tri moyen 4"}
+{"g":120,"n":"3B","j":"Éruption fébrile avec toux et râles bronchiques ; les indications d'hospitalisation sont des propositions à sélectionner, non des signes établis.","r":"p.4, Éruption : fièvre, tri 3B ; p.6, Toux avec fièvre, tri 3B"}
+{"g":121,"n":"4","j":"Lésions cutanées infectieuses croûteuses sur fond d'eczéma, sans fièvre ni abcès volumineux décrits.","r":"p.4, Abcès ou infection localisée de la peau : tri moyen 4"}
+{"g":122,"n":"3B","j":"Douleur du membre associée à une fièvre à 39,5 °C, sans défaillance ou signes ischémiques décrits.","r":"p.6, Douleur de membre : fièvre, tri 3B"}
+{"g":123,"n":"2","j":"Céphalées récentes de plus en plus intenses avec vomissements matinaux et signes d'hypertension intracrânienne.","r":"p.3, Céphalée : inhabituelle/intense, tri 2"}
+{"g":124,"n":"4","j":"Lésions infectieuses cutanées croûteuses sur plusieurs sites, sans fièvre ni abcès volumineux décrits.","r":"p.4, Abcès ou infection localisée de la peau : tri moyen 4"}
+{"g":125,"n":"2","j":"Céphalées brutales avec fièvre à 39,5 °C, raideur méningée et purpura ; aucun choc décrit.","r":"p.1, Fièvre : céphalée ou purpura associé, tri 2"}
+{"g":126,"n":"3B","j":"Asthénie de quinze jours avec adénopathies objectivées ; aucun critère de défaillance décrit.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":127,"n":"4","j":"Érythème prurigineux réparti sur les plis des coudes et le thorax, sans fièvre ni mauvaise tolérance décrite.","r":"p.4, Prurit : étendu, tri 4"}
+{"g":128,"n":"3B","j":"Diarrhée persistante avec dénutrition avancée objectivée et fièvre à 38,5 °C.","r":"p.2, Diarrhée : mauvaise tolérance, tri 3B"}
+{"g":129,"n":"4","j":"Consultation psychiatrique pour obsessions et compulsions avec retentissement scolaire, sans agitation ni idée suicidaire.","r":"p.5, Anxiété/consultation psychiatrique : tri moyen 4"}
+{"g":130,"n":null,"j":"Bilan endocrinien de retard pubertaire et obésité sans symptôme aigu.","r":""}
+{"g":131,"n":"4","j":"Masse abdominale palpable, sans douleur sévère ni ensemble de symptômes d'occlusion décrit ; vomissements seuls insuffisants pour affirmer une occlusion.","r":"p.2, Hernie/masse/distension abdominale : tri moyen 4"}
+{"g":132,"n":null,"j":"Bilan de céphalées professionnelles évoluant depuis des mois et disparaissant hors travail ; exposition actuelle et instant symptomatique non établis pour un triage d'intoxication.","r":""}
+{"g":133,"n":"2","j":"Demande explicite d'une pilule pour rejoindre les proches décédés, exprimant un désir de mort actuel.","r":"p.5, Idée/comportement suicidaire : tri moyen 2"}
+{"g":134,"n":"2","j":"Céphalées récentes et mal calmées avec flou papillaire ; les crises espacées depuis 25 mois ne sont pas assimilées à un état convulsif en cours.","r":"p.3, Céphalée : inhabituelle/premier épisode, tri 2"}
+{"g":135,"n":"4","j":"Prurit et lésions de grattage disséminées sur membres et tronc, sans signe général.","r":"p.4, Prurit/parasitose : étendu, tri 4"}
+{"g":136,"n":"3B","j":"Traumatisme crânien avec perte de connaissance, examen neurologique actuellement normal ; rhinorrhée claire non assimilée arbitrairement à une otorragie.","r":"p.7, Traumatisme crânien : perte de connaissance avant ou après, tri 3B"}
+{"g":137,"n":"3B","j":"Douleurs pharyngées avec dysphagie dans un contexte d'anorexie et asthénie marquées, traduisant une mauvaise tolérance de l'angine.","r":"p.4, Douleur de gorge/angine/stomatite : mauvaise tolérance, tri 3B"}
+{"g":138,"n":null,"j":"Bilan préopératoire d'hémostase avec antécédents de saignement anciens, sans hémorragie actuelle.","r":""}
+{"g":139,"n":"5","j":"Petit écoulement urétral et brûlures mictionnelles actuels, sans fièvre ; l'épisode antérieur plus abondant n'est pas considéré comme actuel.","r":"p.2, Écoulement/lésion génitale ou dysurie : tri moyen 5"}
+{"g":140,"n":"4","j":"Au dernier examen, éruption prurigineuse disséminée sur presque tout le tégument ; la fièvre de l'épisode initial n'est pas dite persistante.","r":"p.4, Éruption : étendu, tri 4"}
+{"g":141,"n":"2","j":"État stuporeux actuel associé à une hyperglycémie et réserve alcaline abaissée ; pas de Glasgow chiffré pour retenir 1.","r":"p.8, Hyperglycémie : trouble de conscience, tri 2"}
+{"g":142,"n":"3B","j":"Douleur actuelle du flanc droit sans intensité sévère explicitée ni fièvre ; les indications chirurgicales ne sont pas des complications observées.","r":"p.2, Douleur de la fosse lombaire/du flanc : tri moyen 3B"}
+{"g":143,"n":"2","j":"Agitation actuelle avec idées délirantes de grandeur, amené par les pompiers.","r":"p.5, Troubles du comportement/psychiatrie : agitation/délire, tri 2"}
+{"g":144,"n":"3B","j":"Diplopie progressivement aggravée avec examen sans déficit moteur ; pas de début brutal ni de défaillance bulbaire actuelle objectivée.","r":"p.4, Trouble visuel : tri moyen 3B"}
+{"g":145,"n":"3B","j":"Subictère actuel et amaigrissement objectivé de six kilogrammes, sans douleur sévère ni trouble de conscience décrit.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":146,"n":"2","j":"Douleur du flanc droit explicitement hyperalgique et d'apparition brusque.","r":"p.2, Douleur de la fosse lombaire/du flanc : douleur intense, tri 2"}
+{"g":147,"n":"1","j":"PAS initiale à 60 mmHg, restant à 65 mmHg dans la question de réévaluation ; l'hypotension suffit à retenir ce niveau.","r":"p.1, Hypotension artérielle : PAS ≤70 mmHg, tri 1"}
+{"g":148,"n":"3B","j":"Baisse de l'état général avec splénomégalie objectivée ; les complications et évolutions sont hypothétiques.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":149,"n":"5","j":"Sciatique douloureuse avec examen neurologique normal, sans fièvre ni impotence rapportée.","r":"p.6, Douleur de membre/sciatique : tri moyen 5"}
+{"g":150,"n":null,"j":"La question se place après une splénectomie sans décrire l'état postopératoire ; la présentation initiale ne permet pas un triage de cette nouvelle étape.","r":""}
+{"g":151,"n":null,"j":"Conseils nutritionnels pour diabète équilibré, examen clinique normal et absence de plainte aiguë.","r":""}
+{"g":152,"n":"3B","j":"Toux et expectoration avec fièvre à 38 °C et baisse de l'état général ; pas de détresse respiratoire décrite.","r":"p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"}
+{"g":153,"n":"5","j":"Ulcération génitale récente avec adénopathie locale, sans fièvre ni mauvaise tolérance rapportée.","r":"p.2, Écoulement ou lésion cutanéomuqueuse génitale : tri moyen 5"}
+{"g":154,"n":"3B","j":"Troubles visuels et céphalées sans début brutal ni intensité inhabituelle précisée, dans un bilan endocrinien.","r":"p.4, Trouble visuel : tri moyen 3B"}
+{"g":155,"n":"3B","j":"Baisse progressive de la vision depuis plusieurs mois ; le corps étranger reste une hypothèse et aucune brûlure ou douleur intense n'est décrite.","r":"p.4, Trouble visuel : tri moyen 3B"}
+{"g":156,"n":null,"j":"Perte de connaissance brutale sans indication de récupération, conscience actuelle, constantes ou signes de crise observés ; impossible de distinguer malaise résolu et coma persistant.","r":""}
+{"g":157,"n":"2","j":"Agitation actuelle avec désinhibition et agressions récentes des voisins.","r":"p.5, Troubles du comportement/psychiatrie : agitation/violence, tri 2"}
+{"g":158,"n":"3B","j":"Hématurie objectivée avec insuffisance rénale ; pas de saignement abondant actif, anurie ni défaillance respiratoire décrits.","r":"p.2, Hématurie : tri moyen 3B"}
+{"g":159,"n":"5","j":"Érosion génitale indolore récente avec adénopathie locale, sans fièvre ; risques évolutifs non encore réalisés.","r":"p.2, Écoulement ou lésion cutanéomuqueuse génitale : tri moyen 5"}
+{"g":160,"n":"5","j":"Érosion génitale indolore récente, sans fièvre ni complication actuelle décrite.","r":"p.2, Écoulement ou lésion cutanéomuqueuse génitale : tri moyen 5"}
+{"g":161,"n":"2","j":"État d'agitation anxieuse et confusion actuelles ; tachycardie à 120/min sans hypotension.","r":"p.5, Troubles du comportement/psychiatrie : agitation, tri 2"}
+{"g":162,"n":"5","j":"Prurit et plaques limités aux régions inguinales, sans fièvre ni signes locaux importants.","r":"p.4, Prurit/parasitose : localisé, tri 5"}
+{"g":163,"n":"3B","j":"Asthénie et amaigrissement avec pâleur, organomégalie et anémie objectivées, sans défaillance actuelle décrite.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":164,"n":"2","j":"Fièvre à 38 °C associée à des céphalées actuelles dans un contexte d'œdème en pèlerine.","r":"p.1, Fièvre : céphalée associée, tri 2"}
+{"g":165,"n":null,"j":"La question porte sur la prise en charge après sortie de cure de sevrage ; l'état clinique de sortie n'est pas décrit.","r":""}
+{"g":166,"n":"2","j":"Hallucinations visuelles, auditives et tactiles avec désorientation ; l'origine toxique reste une hypothèse non nécessaire au classement.","r":"p.5, Troubles du comportement/psychiatrie : hallucinations, tri 2"}
+{"g":167,"n":"3B","j":"Toux productive avec fièvre à 38,5 °C et râles pulmonaires, sans détresse décrite.","r":"p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"}
+{"g":168,"n":"3B","j":"Ictère conjonctival avec asthénie et signes objectifs de maladie hépatique, sans trouble de conscience ou hémorragie active décrit.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":169,"n":"4","j":"Tuméfaction cervicale récente sans fièvre ni signes inflammatoires locaux importants décrits.","r":"p.4, Tuméfaction ORL ou cervicale : tri moyen 4"}
+{"g":170,"n":"5","j":"Otalgie isolée depuis trois semaines chez un sujet apyrétique en bon état général.","r":"p.4, Pathologie de l'oreille/otite : tri moyen 5"}
+{"g":171,"n":null,"j":"Évaluation de facteurs de risque d'une petite tumeur cutanée indolore ; pas de rubrique tumorale spécifique ni de plainte aiguë décrite.","r":""}
+{"g":172,"n":"3B","j":"Ictère conjonctival avec fatigue et nausées, sans trouble de conscience ni autre signe de défaillance décrit.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":173,"n":"2","j":"Douleurs rachidiennes et diagnostic explicitement retenu de syndrome typique de la queue de cheval ; les détails sphinctériens du QCM ne sont pas ajoutés aux observations.","r":"p.6, Douleur rachidienne avec atteinte neurologique associée, tri 2"}
+{"g":174,"n":"2","j":"Vertiges récents avec hypoesthésie cornéenne et signes neurologiques associés, distincts de la surdité ancienne.","r":"p.3, Vertiges/trouble de l'équilibre : signes neurologiques associés, tri 2"}
+{"g":175,"n":"2","j":"Fièvre à 38,5 °C associée à céphalées, vomissements et paralysie oculomotrice.","r":"p.1, Fièvre : céphalée associée, tri 2"}
+{"g":176,"n":"2","j":"PAS à 80 mmHg avec tachycardie et douleur abdominale actuelle.","r":"p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"}
+{"g":177,"n":"3B","j":"Dyspnée et lipothymies à l'effort, sans détresse au repos ni paramètres de gravité décrits.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":178,"n":null,"j":"Bilan radiologique et réparation médico-légale d'un cancer sur pneumoconiose suivie, sans plainte aiguë actuelle.","r":""}
+{"g":179,"n":"3B","j":"Œil rouge douloureux depuis 48 heures avec iridocyclite ; pas de début brutal ni douleur intense explicitée.","r":"p.4, Trouble visuel/œil douloureux : tri moyen 3B"}
+{"g":180,"n":"1","j":"Dyspnée inspiratoire rapidement aggravée avec cyanose, sueurs et ralentissement respiratoire : tableau de détresse respiratoire.","r":"p.6, Dyspnée/insuffisance respiratoire : détresse respiratoire, tri 1"}
+{"g":181,"n":"4","j":"Arthrite aiguë goutteuse du genou sans fièvre ni signes locaux importants décrits ; les effets indésirables cités sont anciens.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":182,"n":"4","j":"Ascite avec distension abdominale sans douleur, fièvre, dyspnée ou encéphalopathie décrite.","r":"p.2, Masse/distension abdominale : tri moyen 4"}
+{"g":183,"n":"3B","j":"Aggravation respiratoire sur bronchite chronique avec polypnée non chiffrée ; ni détresse, orthopnée, tirage ni saturation discriminante décrits.","r":"p.6, Asthme ou aggravation BPCO : tri moyen 3B"}
+{"g":184,"n":"3B","j":"Dyspnée d'effort avec épisode lipothymique deux jours auparavant, sans défaillance actuelle décrite ; douleur d'effort non indiquée comme présente à l'examen.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":185,"n":"3B","j":"Dyspnée d'effort avec pâleur et anémie, sans détresse respiratoire ni critère de majoration décrit ; complications thérapeutiques seulement possibles.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":186,"n":"3B","j":"Ictère motivant l'hospitalisation, sans encéphalopathie ni saignement actif décrit ; incohérences d'unités de bilirubine non exploitées.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":187,"n":"2","j":"Épisode douloureux thoracique actuel avec PAS à 90 mmHg au bras droit ; le niveau ne repose pas sur l'interprétation supposée d'un SCA.","r":"p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"}
+{"g":188,"n":null,"j":"Bilan d'adénopathies découvertes fortuitement, sans douleur, fièvre ni motif aigu discriminant.","r":""}
+{"g":189,"n":"2","j":"PAS à 180 mmHg avec malaise motivant l'hospitalisation ; signes fonctionnels associés à l'HTA.","r":"p.1, Hypertension artérielle : PAS ≥180 et signes fonctionnels associés, tri 2"}
+{"g":190,"n":null,"j":"Dysphagie tumorale œsophagienne sans aphagie, hypersialorrhée ni tolérance nutritionnelle précisée ; pas de critère direct adapté dans la grille.","r":""}
+{"g":191,"n":"3B","j":"Céphalées sans début brutal, fièvre ni intensité inhabituelle décrits, associées à un bilan de polyglobulie.","r":"p.3, Céphalée : tri moyen 3B"}
+{"g":192,"n":"3B","j":"Dyspnée d'effort progressive avec examen sans cyanose ni décompensation aiguë décrite ; aggravation seulement éventuelle dans la question.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":193,"n":"3B","j":"Dyspnée d'effort et asthénie avec anémie, sans détresse ni paramètres respiratoires de majoration décrits.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":194,"n":"4","j":"Pesanteur abdominale avec volumineuse splénomégalie indolore, patient apyrétique en bon état général.","r":"p.2, Masse/distension abdominale : tri moyen 4"}
+{"g":195,"n":null,"j":"Discussion des contre-indications de traitements d'une cardiopathie ischémique chronique ; pas de douleur thoracique actuelle ni d'aggravation récente définie pour un triage aigu.","r":""}
+{"g":196,"n":"2","j":"Hyponatrémie à 115 mEq/l associée à des troubles confusionnels actuels.","r":"p.8, Anomalie de résultat biologique : symptomatique, tri 2"}
+{"g":197,"n":"2","j":"Cécité unilatérale installée brutalement depuis quelques heures, avec épisode transitoire antérieur.","r":"p.4, Trouble visuel/cécité : début brutal, tri 2"}
+{"g":198,"n":null,"j":"Dysphagie œsophagienne aux solides avec bon état général, sans aphagie ni trouble respiratoire ; rubrique spécifique absente de la grille.","r":""}
+{"g":199,"n":"3B","j":"Asthénie avec splénomégalie, adénopathies et hyperleucocytose objectivées, sans fièvre ni compression.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":200,"n":"2","j":"Confusion avec signes focaux moteurs objectivés et trouble de marche ; pas d'avis référent permettant un déclassement du déficit ancien.","r":"p.3, Déficit moteur : tri moyen 2"}
+{"g":201,"n":"3B","j":"Altération de l'état général avec épanchement pleural et masse thoracique objectivés ; aucune détresse décrite.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":202,"n":"3B","j":"Troubles mictionnels avec masse sus-pubienne sensible évoquant un globe ; pas de douleur intense ou agitation décrite.","r":"p.2, Rétention d'urine/anurie : tri moyen 3B"}
+{"g":203,"n":"2","j":"Fièvre mesurée à 40 °C avec obnubilation actuelle, sans hypotension.","r":"p.1, Fièvre : température ≥40 °C ou confusion, tri 2"}
+{"g":204,"n":"2","j":"Température à 40 °C et obnubilation au moment de l'examen.","r":"p.1, Fièvre : température ≥40 °C ou confusion, tri 2"}
+{"g":205,"n":"3B","j":"Hématurie toujours présente à l'examen mais sans saignement décrit comme abondant ; la douleur de colique néphrétique est résolue.","r":"p.2, Hématurie : tri moyen 3B"}
+{"g":206,"n":"2","j":"Projection d'eau de Javel dans l'œil, constituant une brûlure chimique oculaire.","r":"p.4, Corps étranger/brûlure oculaire : brûlure chimique, tri 2"}
+{"g":207,"n":"3B","j":"Toux avec fièvre à 38 °C, anorexie et amaigrissement, sans détresse respiratoire décrite.","r":"p.6, Toux/bronchite : fièvre ou signes respiratoires associés, tri 3B"}
+{"g":208,"n":"2","j":"Épisode convulsif associé à hyperthermie et signes neurologiques ; récupération complète non décrite.","r":"p.3, Convulsions : fièvre associée, tri 2"}
+{"g":209,"n":"4","j":"Douleur de hanche avec limitation d'amplitude et boiterie, mais marche possible, température normale et absence de traumatisme.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":210,"n":"4","j":"Gonalgie/coxalgie avec boiterie, examen neurologique normal et absence de fièvre ; pas d'impotence totale décrite.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":211,"n":null,"j":"Récit rétrospectif complet jusqu'à guérison après convalescence ; question générale sur l'atteinte neurologique, sans recours actuel à classer.","r":""}
+{"g":212,"n":"2","j":"Propos délirants actuels lors d'une errance, avec dialogues hallucinatoires rapportés.","r":"p.5, Troubles du comportement/psychiatrie : délire/hallucinations, tri 2"}
+{"g":213,"n":"2","j":"PAS à 90 mmHg à l'accueil, avec polypnée, vomissements et déshydratation.","r":"p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"}
+{"g":214,"n":"4","j":"Traumatisme récent de cheville avec tuméfaction et marche encore possible avec aide ; pas de grande déformation ni d'ischémie décrite.","r":"p.7, Traumatisme distal de membre : impotence modérée, tri 4"}
+{"g":215,"n":"3B","j":"Lombosciatique persistante avec paresthésies plantaires ; la complication motrice éventuelle est à rechercher et n'est pas observée.","r":"p.6, Douleur rachidienne : paresthésies, tri 3B"}
+{"g":216,"n":"3B","j":"Altération de l'état général avec fonte musculaire objectivée et ascite tendue, sans défaillance décrite.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":217,"n":null,"j":"Insuffisance respiratoire initiale améliorée sous oxygène, sans constantes ni symptômes après amélioration ; impossible de qualifier l'état de l'étape discutée.","r":""}
+{"g":218,"n":null,"j":"La question se situe au dixième jour sur une thrombopénie de surveillance, sans état clinique contemporain ; ne pas réutiliser le triage de l'épisode thoracique initial.","r":""}
+{"g":219,"n":"3B","j":"Toux persistante accompagnée d'anorexie et d'amaigrissement rapporté ; pas de détresse respiratoire.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":220,"n":"3B","j":"Ictère actuel intense ; douleurs antérieures estompées, sans douleur sévère actuelle ni encéphalopathie.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":221,"n":"3B","j":"Douleur rachidienne après chute avec anomalie radiologique nouvelle, sans cinétique élevée ni mauvaise tolérance décrites.","r":"p.7, Traumatisme bassin/hanche/fémur/rachis : tri moyen 3B"}
+{"g":222,"n":"2","j":"Épistaxis abondante toujours active depuis une demi-heure, avec écoulement pharyngé.","r":"p.4, Épistaxis : saignement abondant actif, tri 2"}
+{"g":223,"n":"5","j":"Obstruction nasale chronique et anosmie sans fièvre ni signes locaux inflammatoires importants décrits ; le diagnostic tumoral n'est pas transformé en défaillance.","r":"p.4, Obstruction nasale/rhinite/sinusite : tri moyen 5"}
+{"g":224,"n":"2","j":"Crachats hémoptoïdes explicitement répétés.","r":"p.6, Hémoptysie : répétée, tri 2"}
+{"g":225,"n":"2","j":"Crachats hémoptoïques explicitement répétés, indépendamment de l'hypothèse étiologique.","r":"p.6, Hémoptysie : répétée, tri 2"}
+{"g":226,"n":"2","j":"Hypocalcémie à 1,7 mmol/l associée à un épisode convulsif et une hypotonie persistante ; conscience actuelle normale.","r":"p.8, Anomalie de résultat biologique : symptomatique, tri 2"}
+{"g":227,"n":"1","j":"Nourrisson avec PAS à 60 mmHg et déshydratation ; la rubrique générale d'hypotension s'applique, le seuil pédiatrique spécifique de la page 5 étant limité aux 1–10 ans.","r":"p.1, Hypotension artérielle : PAS ≤70 mmHg, tri 1"}
+{"g":228,"n":null,"j":"Consultation deux mois après guérison ; aucun symptôme actuel décrit. Ne pas reporter le niveau de l'épisode méningé initial.","r":""}
+{"g":229,"n":"3A","j":"Diarrhée aiguë chez un nourrisson de huit mois, avec examen clinique normal.","r":"p.2, Diarrhée : enfant ≤2 ans, tri 3A"}
+{"g":230,"n":null,"j":"La question porte sur la sœur jumelle explicitement en bonne santé, sans signe respiratoire ; la crise apnéique du premier enfant ne doit pas lui être attribuée.","r":""}
+{"g":231,"n":null,"j":"Nouveau-né totalement asymptomatique exploré en raison d'une fièvre maternelle ; ne pas attribuer la fièvre de la mère à l'enfant.","r":""}
+{"g":232,"n":null,"j":"Surveillance d'une rémission complète avec reprise du travail, sans plainte actuelle.","r":""}
+{"g":233,"n":"3B","j":"Insuffisance cardiaque décompensée avec congestion pulmonaire et œdèmes, mais sans PAS, fréquence respiratoire ou saturation permettant de préciser une majoration.","r":"p.1, Dyspnée/insuffisance cardiaque : tri moyen 3B"}
+{"g":234,"n":"4","j":"Éruption nodulaire sur plusieurs territoires, température actuelle 37,8 °C et examen général normal ; l'épisode diarrhéique fébrile est antérieur.","r":"p.4, Éruption : étendu, tri 4"}
+{"g":235,"n":"2","j":"Déficit moteur progressif objectivé aux quatre membres avec aréflexie et alitement permanent, sans avis référent de déclassement.","r":"p.3, Déficit moteur : tri moyen 2"}
+{"g":236,"n":"3B","j":"Lombalgies associées à une fièvre actuelle à 38–38,5 °C, sans déficit neurologique décrit.","r":"p.6, Douleur rachidienne : fièvre, tri 3B"}
+{"g":237,"n":"3B","j":"Subictère conjonctival actuel et splénomégalie, sans crise hémolytique aiguë ni défaillance décrite.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":238,"n":null,"j":"Exploration d'une VS de découverte systématique, avec hypotension orthostatique non chiffrée ; aucun malaise actuel ou autre paramètre discriminant fourni.","r":""}
+{"g":239,"n":null,"j":"Interprétation d'un hémogramme avec examen clinique normal ; les symptômes proposés au QCM ne sont pas ceux du patient.","r":""}
+{"g":240,"n":"4","j":"Hypoacousie et acouphènes avec otalgie intermittente depuis plusieurs mois, sans surdité brutale.","r":"p.4, Trouble de l'audition/acouphènes : tri moyen 4"}
+{"g":241,"n":"3B","j":"Baisse visuelle bilatérale progressive chez un diabétique, sans début brutal ni douleur intense décrite.","r":"p.4, Trouble visuel : tri moyen 3B"}
+{"g":242,"n":"3B","j":"Baisse visuelle unilatérale indolore avec amputation du champ, sans brutalité explicitée.","r":"p.4, Trouble visuel : tri moyen 3B"}
+{"g":243,"n":"3A","j":"Enfant de trois ans retrouvé avec des comprimés au milieu de la pharmacie familiale ; suspicion d'ingestion sans mauvaise tolérance décrite.","r":"p.3, Intoxication médicamenteuse : enfant, tri 3A"}
+{"g":244,"n":"3B","j":"Céphalées persistantes avec vertiges et nausées dans un contexte d'exposition professionnelle suspectée, sans trouble de conscience ni défaillance décrit.","r":"p.3, Céphalée : tri moyen 3B"}
+{"g":245,"n":"2","j":"Traumatisme de l'épaule avec engourdissement, main qui enfle et devient cyanosée pendant le transfert, faisant craindre une atteinte vasculaire aiguë.","r":"p.7, Traumatisme d'épaule/distal de membre : ischémie, tri 2"}
+{"g":246,"n":null,"j":"Choix d'un traitement hypotenseur dans un suivi chronique ; crises de goutte et hématurie uniquement anciennes, sans épisode actuel.","r":""}
+{"g":247,"n":null,"j":"Question de surveillance postopératoire après colectomie, sans symptôme actuel ni complication établie.","r":""}
+{"g":248,"n":"3B","j":"Subictère et signes objectifs de maladie hépatique avec asthénie/anorexie, sans encéphalopathie ni défaillance décrite.","r":"p.2, Ictère : tri moyen 3B"}
+{"g":249,"n":"3B","j":"Œil rouge et douloureux depuis 48 heures avec iridocyclite, sans début brutal ou douleur intense précisée.","r":"p.4, Trouble visuel/œil douloureux : tri moyen 3B"}
+{"g":250,"n":null,"j":"Traitement hormonal hypothétique de métastases après diagnostic histologique, sans symptôme de triage actuel.","r":""}
+{"g":251,"n":null,"j":"Bilan de petite taille et retard pubertaire, sans symptôme aigu.","r":""}
+{"g":252,"n":null,"j":"Interprétation d'une enquête épidémiologique de population ; aucun patient individuel à trier.","r":""}
+{"g":253,"n":"2","j":"PAS à 85 mmHg et FC 130/min, avec confusion et anomalies ioniques ; patiente consciente lors de l'examen.","r":"p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"}
+{"g":254,"n":null,"j":"Question de surveillance trois mois après traitement, sans description de l'état à cette date ; ne pas réutiliser automatiquement l'amaigrissement initial.","r":""}
+{"g":255,"n":"3B","j":"Dyspnée d'effort dans un contexte de sténose mitrale, sans détresse, orthopnée ni paramètres respiratoires de majoration fournis.","r":"p.1, Dyspnée/insuffisance cardiaque : tri moyen 3B"}
+{"g":256,"n":"5","j":"Douleurs chroniques des membres inférieurs, marche possible et absence de fièvre ou d'impotence décrite ; signes neurologiques à rechercher non considérés comme observés.","r":"p.6, Douleur de membre/sciatique : tri moyen 5"}
+{"g":257,"n":null,"j":"Réévaluation d'un diabète chroniquement déséquilibré, explicitement sans signe fonctionnel et examen normal ; cétose non renseignée pour appliquer la branche précise de la grille.","r":""}
+{"g":258,"n":null,"j":"Conseil génétique sur la descendance d'une famille d'hémophiles, sans événement clinique actuel.","r":""}
+{"g":259,"n":"4","j":"Exanthème généralisé avec adénopathies et arthralgies, sans fièvre ni mauvaise tolérance décrites ; la grossesse seule n'établit pas une urgence obstétricale.","r":"p.4, Éruption : étendu, tri 4"}
+{"g":260,"n":"5","j":"Six lésions cutanées limitées aux membres inférieurs, sans fièvre ni mauvaise tolérance générale rapportée.","r":"p.4, Éruption : localisé, tri 5"}
+{"g":261,"n":"2","j":"Thrombopénie majeure à 5 000/mm3 avec épistaxis et gingivorragies actuelles.","r":"p.8, Anomalie de résultat biologique : symptomatique, tri 2"}
+{"g":262,"n":"2","j":"Grossesse à 31 SA avec contractions utérines de plus en plus douloureuses et lombalgies, sans accouchement imminent décrit.","r":"p.3, Problèmes de grossesse du troisième trimestre : douleur, tri 2"}
+{"g":263,"n":"2","j":"PAS à 90 mmHg et fréquence cardiaque à 130/min avec œdème pulmonaire ; pas de critère explicite de tri 1 décrit.","r":"p.1, Hypotension artérielle : PAS ≤90 mmHg, tri 2"}
+{"g":264,"n":"3B","j":"Vertiges persistants avec vomissements, syndrome vestibulaire périphérique sans signe neurologique central décrit.","r":"p.3, Vertiges/trouble de l'équilibre : tri moyen 3B"}
+{"g":265,"n":"2","j":"Traumatisme abdominal après accident automobile avec douleur et défense ; la cinétique n'est pas caractérisée comme faible pour un déclassement.","r":"p.7, Traumatisme abdomen/thorax/cervical : tri moyen 2"}
+{"g":266,"n":"3B","j":"Éruption inflammatoire douloureuse associée à fièvre à 38 °C et arthralgies.","r":"p.4, Éruption : fièvre, tri 3B"}
+{"g":267,"n":"3B","j":"Hématurie macroscopique actuelle avec symptômes urinaires, sans fièvre ni saignement abondant actif décrit.","r":"p.2, Hématurie : tri moyen 3B"}
+{"g":268,"n":"2","j":"Température à 40,2 °C et fréquence cardiaque à 140/min à l'arrivée.","r":"p.1, Fièvre ≥40 °C ; tachycardie ≥130/min : tri 2"}
+{"g":269,"n":"2","j":"Fièvre à 40 °C avec frissons et douleur lombaire dans une infection documentée.","r":"p.1, Fièvre : température ≥40 °C, tri 2"}
+{"g":270,"n":null,"j":"Hypercholestérolémie de découverte fortuite chez une patiente sans symptôme, discussion préventive du traitement.","r":""}
+{"g":271,"n":"3B","j":"Asthénie avec pâleur et anémie à 9 g/dl objectivées, sans défaillance décrite.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":272,"n":"4","j":"Douleurs et raideur articulaires avec léger épanchement, sans fièvre ni signes locaux importants décrits.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":273,"n":"3B","j":"Douleur thoracique inspiratoire attribuée explicitement à une péricardite avec dyspnée, sans détresse respiratoire ni instabilité décrites.","r":"p.6, Douleur thoracique respiratoire : tri moyen 3B"}
+{"g":274,"n":"4","j":"Éruption purpurique répartie aux membres et à l'abdomen, sans fièvre ni mauvaise tolérance décrites ; ne pas inférer une étiologie infectieuse grave.","r":"p.4, Éruption : étendu, tri 4"}
+{"g":275,"n":"3B","j":"PAS à 180 mmHg sans céphalée, palpitation ou signe de mauvaise tolérance décrit ; asthénie chronique avec hypokaliémie explorée.","r":"p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels associés, tri 3B"}
+{"g":276,"n":null,"j":"Question à trois mois de traitement sur les signes possibles d'un surdosage, sans préciser ceux réellement présents ni les constantes actuelles.","r":""}
+{"g":277,"n":"4","j":"Hypoacousie bilatérale et acouphènes sans installation brutale décrite.","r":"p.4, Trouble de l'audition/acouphènes : tri moyen 4"}
+{"g":278,"n":"2","j":"Tachyarythmie documentée avec fréquence ventriculaire voisine de 150/min.","r":"p.1, Tachycardie/tachyarythmie : FC ≥130/min, tri 2"}
+{"g":279,"n":null,"j":"Frottis de dépistage régulier et facteurs viraux du cancer du col, sans symptôme actuel.","r":""}
+{"g":280,"n":"3B","j":"Amaigrissement objectivé de six kilogrammes avec tristesse, insomnie et baisse d'activité ; aucune idée suicidaire décrite.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":281,"n":null,"j":"Douleur pariétale à vingt jours d'une chirurgie, sans intensité ni examen contemporain permettant de distinguer suite de soins et complication thoracique.","r":""}
+{"g":282,"n":"5","j":"Masse du sein motivant la consultation, sans mastite, abcès, fièvre ou altération générale ; le cancer ne constitue pas à lui seul un critère de majoration FRENCH.","r":"p.3, Anomalie du sein : tri moyen 5"}
+{"g":283,"n":"4","j":"Polyarthrite évoluant depuis plusieurs mois, sans fièvre ni signes locaux qualifiés d'importants ; épanchements présents mais non décrits comme volumineux.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":284,"n":"2","j":"Neutropénie majeure (800 leucocytes/mm3 dont 3 % de PNN) associée à infection sévère et lésions buccales ulcéronécrotiques.","r":"p.8, Anomalie de résultat biologique : symptomatique, tri 2"}
+{"g":285,"n":"3B","j":"Dyspnée d'effort grade III et expectoration purulente avec râles, sans détresse ni paramètres respiratoires de majoration.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":286,"n":"5","j":"Douleur chronique du membre inférieur avec force et sensibilité conservées ; pas de fièvre ni impotence décrite.","r":"p.6, Douleur de membre/sciatique : tri moyen 5"}
+{"g":287,"n":null,"j":"Découverte rénale systématique et correction biologique dans un suivi, sans manifestation rénale actuelle décrite.","r":""}
+{"g":288,"n":"2","j":"Épisode convulsif focal avec signes neurologiques persistants (Babinski gauche et réflexes asymétriques).","r":"p.3, Convulsions : déficit neurologique associé, tri 2"}
+{"g":289,"n":"2","j":"Baisse visuelle et douleur oculaire d'apparition explicitement brutale.","r":"p.4, Trouble visuel/œil douloureux : début brutal, tri 2"}
+{"g":290,"n":"4","j":"Consultation pour compulsions reconnues comme excessives, sans agitation, délire ou idée suicidaire.","r":"p.5, Anxiété/consultation psychiatrique : tri moyen 4"}
+{"g":291,"n":"4","j":"Syndrome dépressif avec insomnie et repli, sans idée suicidaire ni délire explicitement établi ; échec thérapeutique futur posé conditionnellement.","r":"p.5, Anxiété/dépression/consultation psychiatrique : tri moyen 4"}
+{"g":292,"n":"2","j":"Agitation et agressivité actuelles au cours de l'hospitalisation ; la question prophylactique ne décrit pas un état intercritique présent.","r":"p.5, Troubles du comportement/psychiatrie : agitation/violence, tri 2"}
+{"g":293,"n":null,"j":"Traitement d'un syndrome canalaire sensitif pur évoluant depuis huit mois, sans douleur aiguë ni déficit objectivé ; pas de rubrique spécifique de ce suivi dans la grille.","r":""}
+{"g":294,"n":"3B","j":"Essoufflement d'effort actuel, sans détresse ni critère respiratoire de majoration décrit.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":295,"n":"3B","j":"PAS à 180 mmHg sans signe aigu de mauvaise tolérance ; les céphalées sont anciennes de trois ans.","r":"p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels aigus associés, tri 3B"}
+{"g":296,"n":"3B","j":"PAS à 180 mmHg sans manifestation hypertensive aiguë décrite ; céphalées anciennes et bilan endocrinien.","r":"p.1, Hypertension artérielle : PAS ≥180 sans signes fonctionnels aigus associés, tri 3B"}
+{"g":297,"n":"3B","j":"Ictère progressif avec désorientation intermittente sans fièvre ni Glasgow abaissé renseigné.","r":"p.2, Ictère : tri moyen 3B ; p.3, Confusion sans fièvre : tri moyen 3B"}
+{"g":298,"n":"5","j":"Toux sèche isolée depuis trois mois, examen non significatif et absence de signes respiratoires associés décrits.","r":"p.6, Toux/bronchite : tri moyen 5"}
+{"g":299,"n":null,"j":"Correction d'hypokaliémie dans un bilan rénal de découverte systématique, sans plainte actuelle.","r":""}
+{"g":300,"n":null,"j":"Bilan systématique de néphropathie et HTA chronique, sans symptôme actuel ; les épisodes douloureux sont anciens.","r":""}
+{"g":301,"n":"2","j":"Douleur oculaire aiguë intense et émétisante après mydriase, tableau explicitement attribué à un glaucome aigu.","r":"p.4, Trouble visuel/œil douloureux : début aigu, critère début brutal, tri 2"}
+{"g":302,"n":"4","j":"Lésions infectieuses cutanées localisées aux plis avec pustules, sans fièvre ni abcès volumineux ; la diarrhée antérieure est guérie.","r":"p.4, Abcès ou infection localisée de la peau : tri moyen 4"}
+{"g":303,"n":null,"j":"Bilan d'une névralgie faciale depuis six mois avec hypoesthésie cornéenne et hypoacousie anciennes ; aucune évolution aiguë ni rubrique spécifique suffisamment adaptée.","r":""}
+{"g":304,"n":"2","j":"Rectorragies motivant la consultation, sans indication permettant d'affirmer qu'il s'agit seulement de selles souillées de sang.","r":"p.2, Méléna/rectorragies : tri moyen 2"}
+{"g":305,"n":"3B","j":"Asthénie récente avec anémie et splénomégalie objectivées, sans défaillance décrite.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":306,"n":"3B","j":"Tassement vertébral après faux mouvement avec douleur rachidienne ; examen neurologique normal et absence de mauvaise tolérance.","r":"p.7, Traumatisme du rachis : tri moyen 3B"}
+{"g":307,"n":"3B","j":"Genou gonflé, chaud et douloureux avec limitation de flexion, constituant des signes locaux articulaires importants.","r":"p.6, Douleur articulaire : signes locaux importants, tri 3B"}
+{"g":308,"n":"4","j":"Douleurs articulaires anciennes et épanchement d'un genou sans fièvre ni signes locaux importants décrits.","r":"p.6, Douleur articulaire : tri moyen 4"}
+{"g":309,"n":"3B","j":"Chute d'escabeau avec impotence totale et déformation du membre inférieur évoquant une lésion de hanche ; patiente consciente, sans cinétique élevée décrite.","r":"p.7, Traumatisme bassin/hanche/fémur : tri moyen 3B"}
+{"g":310,"n":"2","j":"Membre inférieur froid et douloureux depuis six heures avec paralysie du pied et abolition du pouls poplité.","r":"p.1, Membre douloureux/froid/ischémie : durée ≤24 h ou déficit moteur, tri 2"}
+{"g":311,"n":"3B","j":"FC à 50/min et PAS à 100 mmHg, patiente consciente sans mauvaise tolérance hémodynamique explicitée ; vomissements et diarrhée associés.","r":"p.1, Bradycardie : FC 40–50/min sans mauvaise tolérance, tri 3B"}
+{"g":312,"n":null,"j":"L'épisode hypoglycémique a été traité avec récupération immédiate ; les questions rétrospectives ne décrivent ni glycémie ni état clinique après correction permettant un triage actuel.","r":""}
+{"g":313,"n":"2","j":"Baisse brutale de l'acuité visuelle avec céphalées et atteinte ischémique papillaire.","r":"p.4, Trouble visuel : début brutal, tri 2"}
+{"g":314,"n":"5","j":"Éruption prurigineuse limitée aux doigts et espaces interdigitaux, sans fièvre ni signe local important.","r":"p.4, Prurit/éruption : localisé, tri 5"}
+{"g":315,"n":"3B","j":"Amaigrissement récent avec exophtalmie, tremblement et tachycardie non chiffrée ; pas d'atteinte visuelle ou de crise sévère décrite.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":316,"n":null,"j":"Interprétation de sérologies dans un suivi de grossesse, sans symptôme aigu décrit.","r":""}
+{"g":317,"n":"2","j":"Fréquence cardiaque maternelle à 138/min avec fièvre et contractions à 28 semaines ; le critère de tachycardie suffit au classement.","r":"p.1, Tachycardie : FC ≥130/min, tri 2"}
+{"g":318,"n":"4","j":"Dermatose cutanée infectieuse extensive croûteuse et pustuleuse, enfant en bon état général sans fièvre décrite.","r":"p.4, Infection localisée de la peau : tri moyen 4"}
+{"g":319,"n":null,"j":"Bilan d'HTA et polyglobulie sans chiffre tensionnel actuel ni plainte aiguë, sujet en bon état général.","r":""}
+{"g":320,"n":null,"j":"Complications tardives d'un traitement chez une patiente initialement asymptomatique, sans événement actuel décrit.","r":""}
+{"g":321,"n":"5","j":"Lésions vulvaires vésiculeuses récidivantes sans fièvre ni plainte obstétricale aiguë décrite.","r":"p.3, Anomalie vulvovaginale : tri moyen 5"}
+{"g":322,"n":"2","j":"Excitation psychomotrice, violence envers un agent et vécu d'influence actuel.","r":"p.5, Troubles du comportement/psychiatrie : agitation/violence/délire, tri 2"}
+{"g":323,"n":"2","j":"Douleurs abdominales vives d'apparition brutale avec récidive après traitement et douleur pelvienne vive à l'examen.","r":"p.2, Douleur abdominale : douleur sévère, tri 2"}
+{"g":324,"n":"4","j":"Nervosité et angoisse avec crises de larmes, sans attaque de panique majeure, délire ou idée suicidaire décrits ; Basedow reste suspecté.","r":"p.5, Anxiété/consultation psychiatrique : tri moyen 4"}
+{"g":325,"n":"5","j":"Plaques érythématosquameuses limitées aux coudes et genoux, sans atteinte du tronc ni signe général.","r":"p.4, Éruption : localisé, tri 5"}
+{"g":326,"n":"3B","j":"Vertiges et instabilité à la marche actuels depuis trois semaines, examen sans signe neurologique ni trouble circulatoire.","r":"p.3, Vertiges/trouble de l'équilibre : tri moyen 3B"}
+{"g":327,"n":"3B","j":"Tachycardie à 120/min et amaigrissement avec diplopie progressive ; pas de fréquence ≥130 ni de crise thyrotoxique décrite.","r":"p.1, Tachycardie : FC >110/min, tri 3B"}
+{"g":328,"n":null,"j":"Bilan de Hodgkin découvert sur adénopathie, sans symptôme aigu ni complication actuelle.","r":""}
+{"g":329,"n":"3B","j":"Genou chaud avec épanchement tendu abondant et mobilisation très douloureuse, température à 38,2 °C ; état clinique explicitement persistant au troisième jour.","r":"p.6, Douleur articulaire : fièvre ou signes locaux importants, tri 3B"}
+{"g":330,"n":"4","j":"Surdité progressive sur trois ans avec acouphènes, sans surdité brutale.","r":"p.4, Trouble de l'audition/acouphènes : tri moyen 4"}
+{"g":331,"n":"3B","j":"Sciatique douloureuse imposant un alitement permanent ; pas de plainte obstétricale, déficit moteur ou syndrome de queue de cheval objectivé.","r":"p.6, Douleur de membre/sciatique : impotence du membre, tri 3B"}
+{"g":332,"n":"3B","j":"Épisode urinaire actuel avec hématurie macroscopique la veille, sans saignement abondant actif ni fièvre.","r":"p.2, Hématurie : tri moyen 3B"}
+{"g":333,"n":"2","j":"Vertige brutal associé à dysphonie, hypoesthésies et dysmétrie ; délai précis depuis le début non fourni pour retenir le seuil de 4 h 30.","r":"p.3, Vertiges : signes neurologiques associés, tri 2"}
+{"g":334,"n":"3B","j":"Diplopie progressivement installée, sans difficulté respiratoire ni déficit moteur généralisé décrit ; les effets d'un surdosage sont seulement proposés.","r":"p.4, Trouble visuel : tri moyen 3B"}
+{"g":335,"n":"2","j":"Orthopnée actuelle dans une décompensation cardiaque fébrile.","r":"p.1, Dyspnée/insuffisance cardiaque : orthopnée, tri 2"}
+{"g":336,"n":"2","j":"Tachyarythmie complète avec fréquence à 130/min à l'ECG.","r":"p.1, Tachycardie/tachyarythmie : FC ≥130/min, tri 2"}
+{"g":337,"n":null,"j":"Bilan préopératoire après un œdème pulmonaire récent ; état respiratoire actuel non renseigné, ne pas considérer l'épisode comme toujours actif.","r":""}
+{"g":338,"n":"2","j":"Voile noir monoculaire apparu brusquement un matin, avec décollement de rétine diagnostiqué.","r":"p.4, Trouble visuel : début brutal, tri 2"}
+{"g":339,"n":"3B","j":"Selles mélangées de sang et glaires, douleurs modérées et anémie, sans rectorragie décrite comme abondante.","r":"p.2, Méléna/rectorragies : selles souillées de sang, tri 3B"}
+{"g":340,"n":"3B","j":"Amaigrissement objectivé de seize kilogrammes avec restriction et vomissements, sans trouble hémodynamique mesuré ; l'hypokaliémie est seulement éventuelle.","r":"p.8, AEG/asthénie : signes objectifs d'altération, tri 3B"}
+{"g":341,"n":"2","j":"Thrombopénie majeure à 5 G/l avec purpura et ecchymoses actuels.","r":"p.8, Anomalie de résultat biologique : symptomatique, tri 2"}
+{"g":342,"n":"2","j":"Thrombopénie à 5 000/mm3 avec purpura cutané actuel, même sans hémorragie muqueuse.","r":"p.8, Anomalie de résultat biologique : symptomatique, tri 2"}
+{"g":343,"n":null,"j":"La question revient au bilan métabolique préopératoire, alors que le récit inclut ensuite un arrêt respiratoire sous anesthésie. Instant de triage ambigu et natrémie transcrite à 25 mmol/l ; ne pas transformer cette complication ultérieure en niveau du bilan initial.","r":""}
+{"g":344,"n":"2","j":"Au passage aux urgences, membres inférieurs cyaniques et froids avec pouls poplités et tibiaux absents ; l'amélioration ultérieure ne modifie pas ce constat initial.","r":"p.1, Membre douloureux/froid/ischémie : cyanose, tri 2"}
+{"g":345,"n":"2","j":"Excitation majeure et propos délirants d'influence et de transformation corporelle actuels.","r":"p.5, Troubles du comportement/psychiatrie : agitation/délire, tri 2"}
+{"g":346,"n":"3B","j":"Douleurs abdominales et subictère avec fièvre à 39 °C, sans douleur sévère actuelle ou hypotension chiffrée ; le pic douloureux initial a été calmé.","r":"p.2, Douleur abdominale ou ictère : tri moyen 3B"}
+{"g":347,"n":"3B","j":"Dyspnée avec amaigrissement de six kilogrammes et signes thyrotoxiques, sans tachycardie sévère ni détresse décrite.","r":"p.6, Dyspnée/insuffisance respiratoire : tri moyen 3B"}
+{"g":348,"n":"5","j":"Dermatophyties cutanées localisées sans fièvre, douleur ou mauvaise tolérance décrites ; les lésions concernent deux enfants et ne sont pas cumulées chez un seul.","r":"p.4, Éruption/parasitose : localisé, tri 5"}
+{"g":349,"n":null,"j":"Adaptation planifiée d'un traitement hormonal après thyroïdectomie, avec résultat clinique excellent et bonne tolérance.","r":""}
+{"g":350,"n":"2","j":"Température à 40 °C lors de l'admission pour coliques néphrétiques.","r":"p.1, Fièvre : température ≥40 °C, tri 2"}
+{"g":351,"n":"2","j":"Expectoration de sang à trois reprises dans les jours précédant l'hospitalisation : hémoptysies répétées explicitement décrites.","r":"p.6, Hémoptysie : répétée, tri 2"}
+{"g":352,"n":null,"j":"Bilan étiologique d'une névralgie faciale évoluant depuis plusieurs semaines, sans défaillance ni rubrique spécifique suffisamment adaptée.","r":""}
+{"g":353,"n":"2","j":"Grossesse à 32 SA avec contractions utérines douloureuses régulières et modification du col, sans accouchement imminent décrit.","r":"p.3, Problèmes de grossesse du troisième trimestre : douleur, tri 2"}
+{"g":354,"n":"5","j":"Lésions dermatophytiques limitées à la joue, au cou et à une plaque du cuir chevelu, sans signe général.","r":"p.4, Éruption/parasitose : localisé, tri 5"}
+{"g":355,"n":"2","j":"Grossesse du troisième trimestre avec hypertension mesurée jusqu'à 180/105 mmHg, encore instable à 34 semaines.","r":"p.3, Problèmes de grossesse du troisième trimestre : HTA, tri 2"}
+{"g":356,"n":"2","j":"Déficit moteur objectivé coté 3 aux membres inférieurs et 3+ aux membres supérieurs, avec progression récente ; complications de déglutition seulement hypothétiques.","r":"p.3, Déficit moteur : tri moyen 2"}
+{"g":357,"n":"3B","j":"Arthralgies avec articulations fluxionnaires et mobilisation très douloureuse, associées à fièvre à 39 °C.","r":"p.6, Douleur articulaire : fièvre ou signes locaux importants, tri 3B"}
+{"g":358,"n":"3B","j":"Infection respiratoire avec douleur thoracique basale et fièvre, sans détresse et avec bon état général décrit.","r":"p.6, Douleur thoracique/pneumopathie : tri moyen 3B"}
+{"g":359,"n":"3B","j":"Crise dyspnéique d'asthme chez un enfant de sept ans, explicitement non hypoxique et sans autre critère de majoration décrit.","r":"p.6, Asthme : tri moyen 3B"}
+{"g":360,"n":"2","j":"Température actuelle à 40 °C ; enfant conscient après une crise, sans critère de tri 1 décrit. Une récidive reste hypothétique.","r":"p.1, Fièvre : température ≥40 °C, tri 2"}
+{"g":361,"n":null,"j":"Mesures collectives face à une méningite suspectée, sans symptômes, constantes ni état de conscience de l'enfant permettant un classement individuel fiable.","r":""}
+{"g":362,"n":null,"j":"Bilan immunitaire de suivi pour infections répétées, sans épisode infectieux actuel décrit.","r":""}
+{"g":363,"n":null,"j":"Nouvelle hyperthermie après chimiothérapie, non chiffrée et sans numération contemporaine ni constantes ; contexte non classable de façon fiable par les seules informations fournies.","r":""}

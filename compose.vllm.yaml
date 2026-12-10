@@ -1,0 +1,47 @@
+# Déploiement commun GitLab/GitHub : compose.yaml + compose.vllm.yaml.
+services:
+  api:
+    environment:
+      API_BACKEND: vllm
+      API_VLLM_URL: http://vllm:8000/v1
+      API_VLLM_POLICY: ${VLLM_POLICY:-sft_dpo}
+      API_VLLM_MAX_MODEL_LEN: ${VLLM_MAX_MODEL_LEN:-8192}
+    depends_on:
+      vllm:
+        condition: service_healthy
+  vllm:
+    image: ${VLLM_IMAGE:-vllm/vllm-openai:v0.11.0}
+    gpus: all
+    shm_size: 2gb
+    restart: unless-stopped
+    environment:
+      HF_HUB_OFFLINE: "1"
+    volumes:
+      - type: volume
+        source: merged
+        target: /model
+        read_only: true
+    command:
+      - --model
+      - /model
+      - --served-model-name
+      - ${VLLM_POLICY:-sft_dpo}
+      - --dtype
+      - bfloat16
+      - --max-model-len
+      - ${VLLM_MAX_MODEL_LEN:-8192}
+      - --gpu-memory-utilization
+      - "0.85"
+      - --generation-config
+      - vllm
+      - --disable-log-requests
+    healthcheck:
+      test: [CMD, python3, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 90
+      start_period: 60s
+volumes:
+  merged:
+    external: true
+    name: ${MERGED_VOLUME:?Exporter le modèle fusionné avant démarrage}

@@ -1,0 +1,52 @@
+{
+  "validation": {
+    "base": {
+      "validation_base_loss": 2.436253070831299,
+      "eval_entropy": 1.7414834735747382,
+      "eval_mean_token_accuracy": 0.5973463818757203,
+      "eval_num_tokens": 6380002.0,
+      "validation_base_perplexity": 11.430132509039034
+    },
+    "adapte": {
+      "validation_apres_loss": 1.1139068603515625,
+      "eval_entropy": 0.9718301397750557,
+      "eval_mean_token_accuracy": 0.7379248477246639,
+      "eval_num_tokens": 6380002.0,
+      "validation_apres_perplexity": 3.04623639667896
+    },
+    "comparaison": {
+      "split": "validation",
+      "effectif": 411,
+      "loss_base": 2.436253070831299,
+      "loss_adapte": 1.1139068603515625,
+      "perplexite_base": 11.430132509039034,
+      "perplexite_adapte": 3.04623639667896,
+      "gain_loss_pct": 54.27786736574641
+    }
+  },
+  "test": {
+    "base": {
+      "test_base_loss": 2.5054216384887695,
+      "eval_entropy": 1.7837951766574842,
+      "eval_mean_token_accuracy": 0.5911211405956694,
+      "eval_num_tokens": 6380002.0,
+      "test_base_perplexity": 12.248722409977432
+    },
+    "adapte": {
+      "test_final_loss": 1.1347945928573608,
+      "eval_entropy": 0.991043760669078,
+      "eval_mean_token_accuracy": 0.7328062696390397,
+      "eval_num_tokens": 6380002.0,
+      "test_final_perplexity": 3.110534551266394
+    },
+    "comparaison": {
+      "split": "test",
+      "effectif": 466,
+      "loss_base": 2.5054216384887695,
+      "loss_adapte": 1.1347945928573608,
+      "perplexite_base": 12.248722409977432,
+      "perplexite_adapte": 3.110534551266394,
+      "gain_loss_pct": 54.70644240376838
+    }
+  }
+}

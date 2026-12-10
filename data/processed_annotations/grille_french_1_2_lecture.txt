@@ -1,0 +1,377 @@
+PAGE 1
+            FRENCH triage                                                FRench Emergency Nurses Classification in-Hospital triage
+         motif de recours              Tri M                  Tri 1                                 Tri 2                                    Tri 3A                               Tri 3B                              Tri 4                                Tri 5
+                                                                                                                 CARDIO-CIRCULATOIRE
+Arrêt cardiorespiratoire                   1
+
+Hypotension artérielle                     2       PAS ≤ 70 mmHg                   PAS ≤ 90 mmHg ou                                                                    PAS 90 - 100 mmHg et
+                                                                                   PAS ≤ 100 mmHg et FC > 100/min                                                      FC ≤ 100/min
+
+Membre douloureux/                         2                                       durée ≤ 24 h ou cyanose/déficit                                                     durée ≥ 24 h
+froid ou pâle/ischémie*                                                            moteur
+Douleur thoracique/                                ECG anormal: typique de         ECG anormal: non typique de SCA,            ECG normal,  comorbidité                ECG normal, mais douleur de       ECG normal
+syndrome coronaire aigu (SCA)*            3B       SCA                             douleur typique persistante/intense         coronaire (antécédents, facteurs        type coronaire                    et douleur atypique
+                                                                                                                               de risque)
+                                                                                                                                                                       Pas d'anomalie notable des
+Malaise                                   3B                                                                                                                           paramètres vitaux et
+                                                                                                                                                                       glycémie
+Tachycardie/tachyarythmie                 3B       FC ≥ 180 /min                   FC ≥ 130/min                                                                        FC > 110/min                      épisode résolutif
+Bradycardie/bradyarythmie                 3B       FC ≤ 40/min                     FC 40-50/min                                                                        FC 40-50/min
+                                                                                   avec mauvaise tolérance                                                             sans mauvaise tolérance
+
+Dyspnée/insuffisance                      3B       détresse respiratoire ou FR     dyspnée à la parole/tirage/orthopnée
+cardiaque*                                         ≥ 40/min ou SpO2 < 86%          ou FR 30-40 /min ou SpO2 86-90%
+Dysfonction stimulateur/                  3B                                       Choc(s) électrique(s) ressenti(s)                                                   avis référent (MAO, MCO)
+défibrillateur cardiaque
+Œdème des membres                                                                                                                                                      FR <30 /min
+inférieurs/                               3B                                                                                                                           SpO2 >90%                         OMI chronique
+insuffisance cardiaque*
+Palpitations                               4       FC ≥ 180/min                    FC ≥ 130/min                                                                        malaise
+                                                                                                                                                                       ou FC > 110/min
+Hypertension artérielle                    4                                       PAS IOA ≥ 220 mmHg                                                                  PAS IOA ≥ 180 mmHg sans SF        PAS <180 mmHg
+                                                                                   ou ≥ 180 mmHg et SF associés                                                        associés
+Membre douloureux/                                                                                                                                                     signes locaux francs              signes locaux modérés
+chaud ou rouge/phlébite*                   4                                                                                                                           ou siège proximal sur             ou siège distal sur échographie
+                                                                                                                                                                       échographie
+                                                                                                                         INFECTIOLOGIE
+AES et/ou liquide biologique               4                                       sujet contact VIH avéré                                                                                                                                   exposition ≥ 48 h
+                                                                                   et exposition ≤ 48 heures
+                                                                                   T° ≥ 40° C ou ≤ 35,2° C                                                             mauvaise tolérance,
+Fièvre                                     5                                       ou confusion/céphalée/purpura                                                       hypotension ou
+                                                                                                                                                                       shock index ≥1
+Exposition à une maladie                   5                                                                                                                           avec risque vital de contage                                          sans risque vital de contage
+contagieuse                                                                                                                                                            (méningite, Ebola...)                                                 (rougeole, varicelle…)
+
+
+
+
+
+                    SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        1/10
+PAGE 2
+            FRENCH triage                                                FRench Emergency Nurses Classification in-Hospital triage
+         motif de recours              Tri M                  Tri 1                                Tri 2                                   Tri 3A                               Tri 3B                               Tri 4                               Tri 5
+                                                                                                                           ABDOMINAL
+Vomissement de sang/                       2                                      hématémèse abondante                                                                vomissement(s) strié(s)
+hématémèse                                                                                                                                                            de sang
+Maelena/rectorragies                       2                                      rectorragie abondante                                                               selles souillées de sang
+Douleur abdominale                        3B                                      douleur sévère                                                                                                                                           douleur régresssive /
+                                                                                  et/ou mauvaise tolérance                                                                                                                                 indolore
+Ictère                                    3B
+Problème technique                        3B                                                                                                                          avis référent (MAO, MCO)
+(stomie, cicatrices post op…)
+Hernie, masse                              4                                      douleur sévère
+ou distension abdominale                                                          et/ou symptômes d'occlusion
+
+Corps étranger dans œsophage/              4                                      aphagie ou hypersialorrhée                                                          tranchant, pointu
+estomac/intestins                                                                 et/ou autres SF associés
+
+Corps étranger dans le rectum              4                                      douleur sévère et/ou rectorragie
+
+Constipation                               5                                      symptômes d'occlusion (douleur,                                                     douleur abdominale
+                                                                                  vomissements, arrêt transit)
+
+Vomissements                               5                                      symptômes d'occlusion (douleur,             enfant ≤ 2 ans                          douleur abdominale
+                                                                                  vomissements, arrêt transit)                                                        ou vomissements abondants
+Diarrhée                                   5                                                                                  enfant ≤ 2 ans                           abondantes et/ou mauvaise
+                                                                                                                                                                      tolérance
+Douleur anale                              5                                                                                                                          suspiçion abces/fissure
+
+Hoquet                                     5                                                                                                                          hoquet incessant (≥ 12 h)
+                                                                                                                     GENITO-URINAIRE
+Douleur de la fosse lombaire/du           3B                                      douleur intense                                                                                                                                          douleur régressive/
+flanc                                                                                                                                                                                                                                      indolore
+Rétention d'urine/anurie                  3B                                      douleur intense/agitation
+Douleur de bourse/                        3B                                      douleur intense                                                                     avis référent (MAO, MCO)
+orchite*/torsion testicule*                                                       ou suspicion de torsion
+Dysfonction de sonde urinaire/            3B                                      douleur intense, fièvre                                                             avis référent (MAO, MCO)
+sonde JJ/ stomie                                                                  ou mauvaise tolérance
+Hématurie                                 3B                                      saignement abondant actif
+Dysurie/brûlure mictionnelle /             5                                                                                                                          fièvre                            enfant
+infection ?
+Ecoulement ou lésion cutanéo-              5                                                                                                                          fièvre
+muqueuse génitale
+
+                    SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        2/10
+PAGE 3
+            FRENCH triage                                                FRench Emergency Nurses Classification in-Hospital triage
+         motif de recours              Tri M                  Tri 1                                Tri 2                                   Tri 3A                               Tri 3B                              Tri 4                               Tri 5
+                                                                                                                GYNECO-OBSTETRIQUE
+Accouchement imminent ou                   1
+réalisé
+Problème de grossesse                     3A                                      métrorragies, douleur
+1er et 2ème trimestre
+Problèmes de grossesse                    3A                                      métrorragies/douleur/HTA/
+3eme trimestre                                                                    perte de liquide amniotique
+Méno-metrorragie                          3B                                      grossesse connue/suspectée
+                                                                                  ou saignement abondant
+Problème de post partum                    4                                                                                  allaitement et fièvre
+(allaitement...)
+Anomalie du sein                           5                                                                                                                         mastite ou abcès
+Anomalie vulvo-vaginale /                  5
+corps étranger
+                                                                                                                        INTOXICATION
+                                                                                  mauvaise tolérance/intention                                                                                                                             pas de mauvaise tolérance et
+Intoxication médicamenteuse               3B                                      suicidaire/toxiques cardiotropes ou         enfant                                 avis référent (MAO, MCO)                                              vu tard (ex ≥ 24 h)
+                                                                                  lésionnels
+Intoxication non                          3B                                      mauvaise tolérance/toxiques /               enfant                                 avis référent (MAO, MCO)                                              pas de mauvaise tolérance et
+médicamenteuse                                                                    lésionnels                                                                                                                                               vu tard (ex ≥ 24 h)
+Demande de sevrage /                       4                                      agitation/violence /                        enfant                                                                                                       demande d'ordonnance pour
+toxicomanie                                                                       état de manque                                                                                                                                           substitution
+Comportement ébrieux / ivresse             4      GCS ≤ 8                         agitation/violence/GCS 9-13                 enfant                                 demande des forces de
+                                                                                                                                                                     l'ordre
+                                                                                                                          NEUROLOGIE
+Altération de la                           2      GCS ≤ 8                         GCS 9-13, avis référent (MAO, MCO)
+conscience/coma
+Déficit moteur, sensitif,                  2      délai ≤ 4h 30                                                                                                      délai ≥ 24 h
+sensoriel ou du langage/AVC                                                                                                                                          et avis MAO, MCO
+
+Convulsions                               3B                                      crises multiples ou en cours                                                       récupération complète post
+                                                                                  confusion, TC, déficit ou fièvre                                                   critique
+Confusion/désorientation                  3B                                      fièvre
+temporo spatiale
+Céphalée                                  3B                                      inhabituelle (premier épisode,                                                     habituelle/migraine
+                                                                                  brutale, intense… ou fièvre)
+Vertiges/trouble de l'équilibre           3B                                      signes neurologiques associés,                                                                                                                           troubles anciens et stables
+                                                                                  céphalée brutale
+
+
+
+
+                    SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        3/10
+PAGE 4
+            FRENCH triage                                               FRench Emergency Nurses Classification in-Hospital triage
+        motif de recours               Tri M                 Tri 1                                Tri 2                                   Tri 3A                              Tri 3B                              Tri 4                               Tri 5
+                                                                                                                   OPHTHALMOLOGIE
+Corps étranger / brûlure                  3B                                        douleur intense, brûlure chimique                                                 avis référent (MAO, MCO)
+oculaire
+Trouble visuel /œil douloureux /          3B                                                    début brutal                                                          avis référent (MAO, MCO)
+cécité
+Démangeaison / œil rouge                  5
+                                                                                                               ORL / STOMATOLOGIE
+Epistaxis                                 3B                                     saignement abondant actif                                                         saignement abondant                                                  saignement peu abondant
+                                                                                                                                                                   résolutif                                                            résolutif
+Trouble de                                4                                      surdité brutale
+l'audition/accouphènes
+Tuméfaction ORL ou cervicale              4                                                                                                                        fièvre ou signes locaux
+                                                                                                                                                                   importants
+Corps étranger ORL                        4                                      dyspnée inspiratoire
+
+Pathologie de l'oreille / otite           5
+Douleur de gorge / angine /               5                                                                                                                        mauvaise intolérance
+stomatite                                                                                                                                                          ou aphagie
+Obstruction nasale / rhinite /            5                                                                                                                        sinusite fébrile
+sinusite
+                                                                                                                                                                   signes locaux importants,
+Problème de dent ou de gencive            5                                                                                                                        douleur résistante aux
+                                                                                                                                                                   antalgiques
+                                                                                                                                PEAU
+Ecchymose / hématome                      3B
+spontané(e)
+Abcès ou infection localisée de           4                                                                                                                        fièvre
+la peau                                                                                                                                                            ou abcès volumineux
+Erythème étendu et autres                 5                                      anaphylaxie                                                                       fièvre                            étendu                             localisé
+éruptions / oèdeme spontané                                                                                                                                        ou mauvaise tolérance
+
+Morsure, piqûre, prurit,                  5                                      morsure de serpent/scorpion …                                                     fièvre ou signes locaux           étendu                             localisé
+parasitose                                                                                                                                                         importants
+Corps étranger sous la peau               5                                                                                                                        corps étrangers multiples,
+                                                                                                                                                                   complexes
+
+
+
+
+
+
+                   SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        4/10
+PAGE 5
+            FRENCH triage                                                 FRench Emergency Nurses Classification in-Hospital triage
+         motif de recours               Tri M                 Tri 1                                  Tri 2                                   Tri 3A                               Tri 3B                               Tri 4                                Tri 5
+                                                                                              PEDIATRIE ≤ 2 ans  (pathologie spécifique)
+Dyspnée avec sifflement                    2                                                                                   sifflement sans dyspnée
+respiratoire
+Fièvre ≤ 3 mois                            2
+Convulsion hyperthermique                  3B                                      récidive ou durée ≥ 10 min,                       récupération complète
+                                                                                   ou hypotonie
+Diarrhée / vomissements du                 3B                                      perte de poids ≥ 10%                               ≤ 6 mois
+nourrisson (≤ 24 mois)                                                             ou hypotonie
+Troubles alimentaires du                   4                                       perte de poids ≥ 10%                               perte de poids ≤ 10%
+nourrisson (≤ 6 mois)                                                              ou hypotonie
+Bradycardie                                4                                       avant 1 an : FC ≤ 80/min
+                                                                                   après 1 an : FC ≤ 60:min
+Ictère néonatal                            4                                       perte de poids ≤ 10%
+                                                                                   ou selles décolorées
+Tachycardie                                4                                       avant 1 an : FC ≥ 180/min
+                                                                                   après 1 an : FC ≥ 160/min
+Hypotension                                4                                       1-10 ans :
+                                                                                   PAS ≤ 70 mmHg (+ âge en année x 2)
+
+Pleurs incoercibles                        4                                                                                   pleurs dans le box de l'IOA
+                                                                                                                            PSYCHIATRIE
+
+Idée / comportement suicidaire             2
+
+Troubles du comportement /                 3B                                      agitation, violence, délire,                enfant
+psychiatrie                                                                        hallucinations
+
+Anxiété / dépression /                     4                                       anxiété majeure /attaque de panique         enfant                                  demande d'hospitalisation
+consultation psychiatrique
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        5/10
+PAGE 6
+            FRENCH triage                                              FRench Emergency Nurses Classification in-Hospital triage
+
+        motif de recours              Tri M                  Tri 1                                Tri 2                                  Tri 3A                              Tri 3B                              Tri 4                              Tri 5
+                                                                                                                       RESPIRATOIRE
+
+Dyspnée /                                3B      détresse respiratoire ou        dyspnée à la parole/tirage/orthopnée
+insuffisance respiratoire                        FR ≥ 40/min ou SpO2 < 86%       ou FR 30-40 /min ou SpO2 86-90%
+
+Asthme ou aggravation BPCO               3B      détresse respiratoire           DEP ≤ 200 ou dyspnée à la                                                                                          DEP ≥300 l/min et asthme
+                                                                                 parole/tirage/orthopnée
+
+Hémoptysie                               3B      détresse respiratoire           hémoptysie répétée ou abondante
+
+Douleur thoracique / embolie /           3B      détresse respiratoire           dyspnée à la parole/tirage/orthopnée
+pneumopathie / pneumothorax
+
+
+
+Corps étranger voies aériennes           3B      détresse respiratoire           dyspnée à la parole, tirage, orthopnée     enfant                                 pas de dyspnée
+
+
+Toux / bronchite                          5                                                                                                                        fièvre, ou signes respiratoires
+                                                                                                                                                                   associés
+                                                                                                                    RHUMATOLOGIE
+
+Douleur                                   4                                                                                                                        fièvre ou signes locaux
+articulaire/arthrose/arthrite                                                                                                                                      importants
+Douleur rachidienne                       5                                      déficit sensitif ou moteur associé                                                fièvre
+(cervicale, dorsale ou lombaire)                                                                                                                                   ou paresthésies
+Douleur de membre/sciatique               5                                                                                                                        fièvre
+                                                                                                                                                                   ou impotence du membre
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        6/10
+PAGE 7
+            FRENCH triage                                                 FRench Emergency Nurses Classification in-Hospital triage
+         motif de recours               Tri M                  Tri 1                                 Tri 2                                    Tri 3A                                Tri 3B                               Tri 4                                Tri 5
+                                                                                                                        TRAUMATOLOGIE
+
+Traumatisme avec amputation                 1
+
+Traumatisme                                 2      pénétrant                        haute vélocité                                                                       faible velocité et mauvaise        faible velocité sans mauvaise
+abdomen/thorax/cervical                                                                                                                                                  tolérance                          tolérance ou gêne limitée
+
+Agression sexuelle et sévices               2
+
+Brûlure                                    3B                                       brulure étendue                             ≤ 24 mois et                             avis référent (MAO, MCO)                                               brulure peu étendue...,
+                                                                                    ou main/visage                              brûlure peu étendue                                                                                             consultation tardive
+
+Traumatisme de                             3B                                       haute vélocité                                                                       faible velocité                    faible velocité sans mauvaise
+bassin/hanche/fémur/rachis                                                                                                                                               et mauvaise tolérance              tolérance ou gêne limitée
+
+Traumatisme oculaire                       3B                                       haute vélocité                                                                       faible velocité                    faible velocité sans mauvaise
+                                                                                                                                                                         et mauvaise tolérance              tolérance ou gêne limitée
+
+Traumatisme maxillo-                       3B                                       haute vélocité                                                                       faible velocité                    faible velocité sans mauvaise
+facial/oreille                                                                                                                                                           et mauvaise tolérance              tolérance ou gêne limitée
+Plaie                                       4                                       plaie délabrante, saignement actif                                                   plaie(s) large, complexe, main     plaie(s) superficielle(s) hormis    excoriation(s)
+                                                                                                                                                                                                            main
+Traumatisme d'épaule                        4                                       haute vélocité, grande                                                               impotence totale,                  impotence modérée ou petite         ni impotence, ni défromation
+ou distal de membre                                                                 déformation/ischémie                                                                 déformation                        déformation
+
+
+
+
+
+Electrisation                               4                                       perte de connaissance, brûlure,                                                      haute tension,                     courant domestique
+                                                                                    foudre                                                                               temps de contact long
+
+
+
+
+
+
+                                                                                    GCS 9-13, déficit neurologique,                                                      perte de connaissance avant
+Traumatisme crânien                         5      coma (GCS ≤ 8)                   convulsion, otorragie, AOD/AVK,                                                      ou après                           plaie/hématome
+                                                                                    vomissements répétés
+
+
+
+
+
+
+
+
+
+                    SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        7/10
+PAGE 8
+            FRENCH triage                                                FRench Emergency Nurses Classification in-Hospital triage
+         motif de recours              Tri M                  Tri 1                                 Tri 2                                   Tri 3A                               Tri 3B                              Tri 4                               Tri 5
+                                                                                                                                DIVERS
+
+Pathologie rare et grave en                2                                                                                                                          avis référent (MAO, MCO)
+poussée (ex. drépanocytose...)
+
+Hypothermie                                2      T° ≤ 32° C                       32° C ≤ T° ≤ 35,2° C
+Hyperglycémie                             3B                                       cétose élevée, trouble de conscience                                               glycémie ≥ 20 mmol/l              glycémie ≤ 20 mmol/l et cétose
+                                                                                                                                                                      ou cétose positive                négative
+Hypoglycémie                              3B      coma (GCS ≤ 8)                   mauvaise tolérance/GCS 9 -13
+
+Anomalie de résultat biologique           3B                                       symptomatique                                                                      avis référent (MAO, MCO)
+
+AEG / Asthénie                            3B                                                                                                                          signes objectifs d'altération                                         ni comorbidiés ni signes
+                                                                                                                                                                      de l'état général                                                     objectifs
+
+Coup de chaleur / insolation              3B      coma (GCS ≤ 8)                   T° ≥ 40° C/GCS 9-13
+Gelure / Lésions liées au froid           3B                                       signes de nécrose,
+                                                                                   déficit sensitif ou moteur
+Allergie                                   4                                       dyspnée/risque
+                                                                                   d'obstruction/mauvaise tolérance
+Problème suite de soins                    5
+(pansements...)
+Renouvellement ordonnance                  5
+
+Examen à des fins                                                                                                                                                     demande des forces
+administratives / certificat /             5                                                                                                                          de l'ordre
+réquisition
+Demande d'hébergement pour                 5
+raison sociale
+
+
+
+
+
+
+                    SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        8/10
+PAGE 9
+SFMU - FRENCH Triage - V1.1 Juin 2018                                                                                                                                                                        9/10

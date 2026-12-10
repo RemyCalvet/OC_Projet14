@@ -1,0 +1,20 @@
+# Contexte limité aux fichiers utiles : aucun corpus, poids, secret ou historique Git.
+**
+!Dockerfile
+!.dockerignore
+!pyproject.toml
+!uv.lock
+!README.md
+!.gitlab-ci.yml
+!.github/
+!.github/workflows/
+!.github/workflows/local.yml
+!src/
+!src/**
+!tests/
+!tests/**
+!docker_deployment/
+!docker_deployment/**
+**/__pycache__/
+**/*.py[cod]
+**/.env*

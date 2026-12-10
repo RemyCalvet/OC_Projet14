@@ -1,0 +1,89 @@
+[
+  {
+    "identite": {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/train.json",
+      "source_id": "16260",
+      "occurrence": 1,
+      "empreinte_contenu": "a97a36e65d5344527a3d0ed440a8e79284eca3933e9ec376de28c72c1e10b46b"
+    },
+    "niveau_enregistre": "3B",
+    "niveau_propose_relecture": "2",
+    "justification_relecture": "Douleur thoracique avec ECG anormal non typique de SCA et frottement pericardique ; scenario de deuxieme semaine conditionnel.",
+    "reference_grille": "FRENCH, grille fournie, p.1, Douleur thoracique : ECG anormal non typique de SCA",
+    "applique": false
+  },
+  {
+    "identite": {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/test.json",
+      "source_id": "16798",
+      "occurrence": 1,
+      "empreinte_contenu": "be1bcf76c4cda413a332be1cc240dffae7283ac0297f5e5d493320c75ff86f7b"
+    },
+    "niveau_enregistre": "4",
+    "niveau_propose_relecture": "3B",
+    "justification_relecture": "La thrombose poplitee est proximale, et non distale. Localisation confirmee par phlebographie ; faire verifier le rapprochement avec le critere formule pour echographie dans la grille.",
+    "reference_grille": "FRENCH, grille fournie, p.1, Phlebite : siege proximal sur echographie (source : phlebographie)",
+    "applique": false
+  },
+  {
+    "identite": {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/train.json",
+      "source_id": "16797",
+      "occurrence": 1,
+      "empreinte_contenu": "a84bb75d73dbcfc8915f7fc60f21f84ed8e3262de88612be0785075e2b70d28f"
+    },
+    "niveau_enregistre": "4",
+    "niveau_propose_relecture": "3B",
+    "justification_relecture": "La thrombose poplitee est proximale, et non distale. Localisation confirmee par phlebographie ; faire verifier le rapprochement avec le critere formule pour echographie dans la grille.",
+    "reference_grille": "FRENCH, grille fournie, p.1, Phlebite : siege proximal sur echographie (source : phlebographie)",
+    "applique": false
+  },
+  {
+    "identite": {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/test.json",
+      "source_id": "11703",
+      "occurrence": 1,
+      "empreinte_contenu": "70aa0aaec18fb0db1e46f48a579c80db4a84e671a5333e2e00c1de2345fb697c"
+    },
+    "niveau_enregistre": "3B",
+    "niveau_propose_relecture": "3B",
+    "justification_relecture": "Nouveau-ne avec refus des tetees, cyanose peripherique et recoloration3-4secondes : signes cliniques preoccupants. Verifier l adequation du classement par AEG ; les donnees ne permettent pas de transcrire un modificateur pediatrique precis sans inference.",
+    "reference_grille": "FRENCH, grille fournie, p.5 et p.8, Troubles alimentaires du nourrisson et AEG",
+    "confirmation_clinique_necessaire": true,
+    "applique": false
+  },
+  {
+    "identite": {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/test.json",
+      "source_id": "11537",
+      "occurrence": 1,
+      "empreinte_contenu": "5f31e475d5994b401c6a4cd3546c00bc696d4da6faf8b49e2e520d5f582955f3"
+    },
+    "niveau_enregistre": "3B",
+    "niveau_propose_relecture": "3B",
+    "justification_relecture": "Gene respiratoire qualifiee intense chez une enfant de deux ans, sans constante ni tirage explicite. Le niveau de base ne certifie pas une gravite faible ; clarification clinique et verification humaine necessaires.",
+    "reference_grille": "FRENCH, grille fournie, p.6, Dyspnee : tri moyen3B et modificateurs de gravite",
+    "confirmation_clinique_necessaire": true,
+    "applique": false
+  },
+  {
+    "identite": {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/train.json",
+      "source_id": "11594",
+      "occurrence": 1,
+      "empreinte_contenu": "b792f12ef341336b544a448e4f3a05f30424fa162b8e4f2398f716aae198d9f7"
+    },
+    "niveau_enregistre": "1",
+    "niveau_propose_relecture": "1",
+    "justification_relecture": "Verifier l application du seuil respiratoire general FR>=40 a un nourrisson de six semaines. FR65 et quintes cyanosantes sont decrites ; la grille fournie ne specifie pas ici de seuil respiratoire adapte a l age.",
+    "reference_grille": "FRENCH, grille fournie, p.6, Dyspnee ; controle pediatrique des seuils necessaire",
+    "confirmation_clinique_necessaire": true,
+    "applique": false
+  }
+]

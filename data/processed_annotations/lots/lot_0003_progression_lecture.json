@@ -1,0 +1,11 @@
+{
+  "lot": "lot_0003.json",
+  "taille": 5000,
+  "groupes_connus_questions_relues": 249,
+  "groupes_nouveaux_lus_jusqua": 1190,
+  "questions_sans_cas_lues_jusqua": 3066,
+  "reprise_fichier": "lot_0003_reprise_lecture.json",
+  "reprise_groupes_lus": 798,
+  "prochain_offset_reprise": 798,
+  "precision": "Aucune annotation generee pour les cas non encore lus ; null signifie analyse, jamais non lu."
+}

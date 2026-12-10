@@ -1,0 +1,77 @@
+# Runner Docker local avec /var/run/docker.sock monté : aucun service dind.
+# Dans /etc/gitlab-runner/config.toml, section [runners.docker] :
+# volumes = ["/cache", "/var/run/docker.sock:/var/run/docker.sock"]
+# Activer « Run untagged jobs » dans GitLab pour ce runner.
+workflow:
+  rules:
+    # GitLab déclenche le pipeline lors d'un push sur la branche par défaut.
+    - if: '$CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+    - when: never
+  auto_cancel:
+    on_new_commit: interruptible
+
+stages:
+  - test
+  - build
+  - deploy
+
+default:
+  # Remplace l'image alpine:latest par défaut du runner pour disposer du CLI Docker.
+  image: docker:29-cli
+  interruptible: true
+  before_script:
+    - >-
+      test -S /var/run/docker.sock ||
+      { echo 'Socket Docker absent du job : ajouter /var/run/docker.sock:/var/run/docker.sock aux volumes de [runners.docker] dans config.toml.' >&2; exit 1; }
+    - docker info --format '{{.OSType}}/{{.Architecture}}'
+    - export API_IMAGE="${CI_PROJECT_PATH_SLUG}-api:${CI_COMMIT_SHA}"
+    - export TEST_IMAGE="${CI_PROJECT_PATH_SLUG}-tests:${CI_COMMIT_SHA}"
+
+variables:
+  DOCKER_HOST: unix:///var/run/docker.sock
+  DOCKER_BUILDKIT: "1"
+  COMPOSE_PROJECT_NAME: oc-projet14
+  API_HOST_PORT: "8000"
+  AUDIT_VOLUME: oc-projet14-audit
+  VLLM_POLICY: sft_dpo
+  TOKENIZER_VOLUME: oc-projet14-tokenizer
+  RUNS_VOLUME: oc-projet14-runs
+  HF_CACHE_VOLUME: oc-projet14-huggingface
+
+# Vérifier le code dans une image de test avant de construire le service à livrer.
+unit_tests:
+  stage: test
+  allow_failure: false
+  script:
+    - docker volume inspect "$TOKENIZER_VOLUME" > /dev/null
+    - docker build --pull --target test --build-arg VCS_REF="$CI_COMMIT_SHA" --tag "$TEST_IMAGE" .
+    - >-
+      docker run --rm
+      --mount "type=volume,source=${TOKENIZER_VOLUME},target=/app/data/tokenizer,readonly"
+      "$TEST_IMAGE"
+
+# Construire l'image de l'API uniquement si les tests ont réussi.
+build_api:
+  stage: build
+  needs:
+    - unit_tests
+  script:
+    - docker build --target production --build-arg VCS_REF="$CI_COMMIT_SHA" --tag "$API_IMAGE" .
+
+# Fusionner la livraison du commit testé, déployer vLLM et vérifier une vraie inférence.
+# Le script rétablit l'ancien service si les contrôles après remplacement échouent.
+deploy_local:
+  stage: deploy
+  needs:
+    - unit_tests
+    - build_api
+  when: on_success
+  interruptible: false
+  timeout: 90 minutes
+  resource_group: local-vllm
+  environment:
+    name: local
+    url: http://localhost:8000
+  script:
+    - export DELIVERY_PATH="$CI_PROJECT_DIR/livrables/v1.0.0"
+    - sh docker_deployment/deploy_vllm.sh

@@ -1,0 +1,897 @@
+{
+  "PV4": [
+    "4",
+    "p.1, Membre douloureux/chaud/rouge/phlebite : tri moyen 4, sans critere de majoration documente",
+    ""
+  ],
+  "DP3": [
+    "3B",
+    "p.5, Diarrhee/vomissements du nourrisson ≤24 mois : tri moyen 3B, sans perte ≥10 % ni hypotonie",
+    ""
+  ],
+  "TC2": [
+    "2",
+    "p.7, Traumatisme cranien : deficit neurologique ou otorragie",
+    ""
+  ],
+  "CT2": [
+    "2",
+    "p.1, Douleur thoracique/syndrome coronaire aigu : douleur typique persistante ou intense",
+    ""
+  ],
+  "SE2": [
+    "2",
+    "p.3, Demande de sevrage/toxicomanie : etat de manque",
+    ""
+  ],
+  "TM2": [
+    "2",
+    "p.7, Traumatisme d'epaule/distal de membre : haute velocite, grande deformation ou ischemie",
+    ""
+  ],
+  "TF3": [
+    "3B",
+    "p.7, Traumatisme maxillofacial/oreille : tri moyen 3B",
+    ""
+  ],
+  "CH1": [
+    "1",
+    "p.1, Douleur thoracique : ECG typique de SCA",
+    ""
+  ],
+  "NE1": [
+    "1",
+    "p.3, Deficit moteur/sensitif/langage/AVC : delai ≤4h30",
+    ""
+  ],
+  "CH2": [
+    "2",
+    "p.1, Douleur thoracique : ECG anormal non typique de SCA",
+    ""
+  ],
+  "TC4": [
+    "4",
+    "p.7, Traumatisme cranien : plaie/hematome",
+    ""
+  ],
+  "EP3": [
+    "3B",
+    "p.4, Epistaxis : tri moyen 3B",
+    ""
+  ],
+  "NI4": [
+    "4",
+    "p.5, Ictere neonatal : tri moyen 4",
+    ""
+  ],
+  "PL3": [
+    "3B",
+    "p.7, Plaie : main ou plaie large/complexe",
+    ""
+  ],
+  "SEV2": [
+    "2",
+    "p.7, Agression sexuelle et sevices : tri moyen 2",
+    ""
+  ],
+  "N": [
+    null,
+    "",
+    "Question de connaissances, prevention ou suivi sans situation actuelle de triage : "
+  ],
+  "U": [
+    null,
+    "",
+    "Informations insuffisantes pour un classement FRENCH fiable : "
+  ],
+  "R": [
+    null,
+    "",
+    "Etat actuel non decrit apres resolution, traitement ou changement de temporalite : "
+  ],
+  "H1": [
+    "1",
+    "p.1, Hypotension : PAS ≤70 mmHg",
+    ""
+  ],
+  "H2": [
+    "2",
+    "p.1, Hypotension : PAS ≤90 ou ≤100 avec FC >100/min",
+    ""
+  ],
+  "H3": [
+    "3B",
+    "p.1, Hypotension : PAS 90–100 et FC ≤100/min",
+    ""
+  ],
+  "HT2": [
+    "2",
+    "p.1, HTA : PAS ≥220 ou ≥180 avec signes fonctionnels",
+    ""
+  ],
+  "HT3": [
+    "3B",
+    "p.1, HTA : PAS ≥180 sans signes fonctionnels",
+    ""
+  ],
+  "HT4": [
+    "4",
+    "p.1, HTA : PAS <180 mmHg",
+    ""
+  ],
+  "T1": [
+    "1",
+    "p.1, Tachycardie : FC ≥180/min",
+    ""
+  ],
+  "T2": [
+    "2",
+    "p.1, Tachycardie : FC ≥130/min",
+    ""
+  ],
+  "T3": [
+    "3B",
+    "p.1, Tachycardie : FC >110/min",
+    ""
+  ],
+  "B1": [
+    "1",
+    "p.1, Bradycardie : FC ≤40/min",
+    ""
+  ],
+  "B2": [
+    "2",
+    "p.1, Bradycardie : FC 40–50/min avec mauvaise tolerance",
+    ""
+  ],
+  "B3": [
+    "3B",
+    "p.1, Bradycardie : FC 40–50/min sans mauvaise tolerance",
+    ""
+  ],
+  "I2": [
+    "2",
+    "p.1, Membre douloureux/froid/ischemie : ≤24 h, cyanose ou deficit moteur",
+    ""
+  ],
+  "D1": [
+    "1",
+    "p.6, Dyspnee : detresse respiratoire, FR ≥40/min ou saturation <86 %",
+    ""
+  ],
+  "D2": [
+    "2",
+    "p.6, Dyspnee : orthopnee/tirage, FR 30–40 ou saturation 86–90 %",
+    ""
+  ],
+  "D3": [
+    "3B",
+    "p.6, Dyspnee/insuffisance respiratoire : tri moyen 3B",
+    ""
+  ],
+  "AS3": [
+    "3B",
+    "p.6, Asthme/aggravation BPCO : tri moyen 3B",
+    ""
+  ],
+  "HP2": [
+    "2",
+    "p.6, Hemoptysie : repetee ou abondante",
+    ""
+  ],
+  "HP3": [
+    "3B",
+    "p.6, Hemoptysie : tri moyen 3B",
+    ""
+  ],
+  "CO3": [
+    "3B",
+    "p.6, Toux : fievre ou signes respiratoires associes",
+    ""
+  ],
+  "CO5": [
+    "5",
+    "p.6, Toux/bronchite : tri moyen 5",
+    ""
+  ],
+  "F2": [
+    "2",
+    "p.1, Fievre : ≥40 °C, ≤35,2 °C, confusion, cephalee ou purpura",
+    ""
+  ],
+  "F3": [
+    "3B",
+    "p.1, Fievre : mauvaise tolerance ou shock index ≥1",
+    ""
+  ],
+  "F5": [
+    "5",
+    "p.1, Fievre : tri moyen 5",
+    ""
+  ],
+  "A2": [
+    "2",
+    "p.2, Douleur abdominale : severe ou mauvaise tolerance",
+    ""
+  ],
+  "A3": [
+    "3B",
+    "p.2, Douleur abdominale : tri moyen 3B",
+    ""
+  ],
+  "A5": [
+    "5",
+    "p.2, Douleur abdominale : regressive/indolore",
+    ""
+  ],
+  "IC3": [
+    "3B",
+    "p.2, Ictere : tri moyen 3B",
+    ""
+  ],
+  "M4": [
+    "4",
+    "p.2, Hernie/masse/distension abdominale : tri moyen 4",
+    ""
+  ],
+  "OC2": [
+    "2",
+    "p.2, Vomissements/constipation/masse : symptomes d'occlusion",
+    ""
+  ],
+  "SA2": [
+    "2",
+    "p.2, Hematemese ou melena/rectorragies : tri moyen 2",
+    ""
+  ],
+  "SA3": [
+    "3B",
+    "p.2, Vomissements stries de sang ou selles souillees de sang",
+    ""
+  ],
+  "DI3": [
+    "3B",
+    "p.2, Diarrhee : abondante ou mauvaise tolerance",
+    ""
+  ],
+  "DIa": [
+    "3A",
+    "p.2, Diarrhee/vomissements : enfant ≤2 ans",
+    ""
+  ],
+  "DI5": [
+    "5",
+    "p.2, Diarrhee : tri moyen 5",
+    ""
+  ],
+  "V3": [
+    "3B",
+    "p.2, Vomissements : abondants ou douleur abdominale",
+    ""
+  ],
+  "V5": [
+    "5",
+    "p.2, Vomissements : tri moyen 5",
+    ""
+  ],
+  "L2": [
+    "2",
+    "p.2, Douleur lombaire/du flanc : intense",
+    ""
+  ],
+  "L3": [
+    "3B",
+    "p.2, Douleur lombaire/du flanc : tri moyen 3B",
+    ""
+  ],
+  "UR3": [
+    "3B",
+    "p.2, Retention d'urine/anurie : tri moyen 3B",
+    ""
+  ],
+  "HE3": [
+    "3B",
+    "p.2, Hematurie : tri moyen 3B",
+    ""
+  ],
+  "GU5": [
+    "5",
+    "p.2, Dysurie ou lesion/ecoulement genital : tri moyen 5",
+    ""
+  ],
+  "GU3": [
+    "3B",
+    "p.2, Dysurie ou lesion/ecoulement genital : fievre",
+    ""
+  ],
+  "SC2": [
+    "2",
+    "p.2, Douleur de bourse : intense ou suspicion de torsion",
+    ""
+  ],
+  "SC3": [
+    "3B",
+    "p.2, Douleur de bourse : tri moyen 3B",
+    ""
+  ],
+  "PR2": [
+    "2",
+    "p.3, Grossesse : douleurs/metrorragies, ou HTA/perte de liquide au troisieme trimestre",
+    ""
+  ],
+  "PRa": [
+    "3A",
+    "p.3, Probleme de grossesse : tri moyen 3A",
+    ""
+  ],
+  "GY3": [
+    "3B",
+    "p.3, Meno-metrorragie : tri moyen 3B",
+    ""
+  ],
+  "GY5": [
+    "5",
+    "p.3, Anomalie vulvovaginale ou du sein : tri moyen 5",
+    ""
+  ],
+  "P2": [
+    "2",
+    "p.5, Psychiatrie : agitation, violence, delire/hallucinations ou idee suicidaire",
+    ""
+  ],
+  "P3": [
+    "3B",
+    "p.5, Trouble du comportement/psychiatrie : tri moyen 3B",
+    ""
+  ],
+  "P4": [
+    "4",
+    "p.5, Anxiete/depression/consultation psychiatrique : tri moyen 4",
+    ""
+  ],
+  "NE2": [
+    "2",
+    "p.3, Deficit moteur/sensitif/langage : tri moyen 2, declassement ancien soumis a avis referent",
+    ""
+  ],
+  "CV2": [
+    "2",
+    "p.3, Convulsions : multiples/en cours, fievre, confusion, TC ou deficit",
+    ""
+  ],
+  "CV3": [
+    "3B",
+    "p.3, Convulsions : recuperation complete postcritique",
+    ""
+  ],
+  "CF3": [
+    "3B",
+    "p.3, Confusion/desorientation : tri moyen 3B",
+    ""
+  ],
+  "C2": [
+    "2",
+    "p.3, Cephalee : inhabituelle/brutale/intense ou fievre",
+    ""
+  ],
+  "C3": [
+    "3B",
+    "p.3, Cephalee : tri moyen 3B",
+    ""
+  ],
+  "VE2": [
+    "2",
+    "p.3, Vertiges : signes neurologiques associes ou cephalee brutale",
+    ""
+  ],
+  "VE3": [
+    "3B",
+    "p.3, Vertiges : tri moyen 3B",
+    ""
+  ],
+  "EY2": [
+    "2",
+    "p.4, Trouble visuel : debut brutal ; brulure oculaire chimique ou douleur intense",
+    ""
+  ],
+  "EY3": [
+    "3B",
+    "p.4, Trouble visuel/oeil douloureux : tri moyen 3B",
+    ""
+  ],
+  "AU4": [
+    "4",
+    "p.4, Trouble de l'audition/acouphenes : tri moyen 4",
+    ""
+  ],
+  "OR4": [
+    "4",
+    "p.4, Tumefaction ORL/cervicale : tri moyen 4",
+    ""
+  ],
+  "OR5": [
+    "5",
+    "p.4, Oreille, gorge/angine/stomatite ou obstruction nasale : tri moyen 5",
+    ""
+  ],
+  "OR3": [
+    "3B",
+    "p.4, Angine : mauvaise tolerance/aphagie ; tumefaction ORL : fievre ou signes locaux importants",
+    ""
+  ],
+  "SK4": [
+    "4",
+    "p.4, Infection cutanee localisee : tri moyen 4 ; eruption/prurit etendu : tri 4",
+    ""
+  ],
+  "SK3": [
+    "3B",
+    "p.4, Infection cutanee : fievre ou abces volumineux ; eruption/prurit : fievre ou mauvaise tolerance",
+    ""
+  ],
+  "SK5": [
+    "5",
+    "p.4, Eruption/prurit/parasitose : localise, tri 5",
+    ""
+  ],
+  "J4": [
+    "4",
+    "p.6, Douleur articulaire : tri moyen 4",
+    ""
+  ],
+  "J3": [
+    "3B",
+    "p.6, Douleur articulaire : fievre ou signes locaux importants",
+    ""
+  ],
+  "RA5": [
+    "5",
+    "p.6, Douleur rachidienne : tri moyen 5",
+    ""
+  ],
+  "RA3": [
+    "3B",
+    "p.6, Douleur rachidienne : fievre ou paresthesies",
+    ""
+  ],
+  "ME5": [
+    "5",
+    "p.6, Douleur de membre/sciatique : tri moyen 5",
+    ""
+  ],
+  "ME3": [
+    "3B",
+    "p.6, Douleur de membre/sciatique : fievre ou impotence",
+    ""
+  ],
+  "TR2": [
+    "2",
+    "p.7, Traumatisme abdomen/thorax/cervical : tri moyen 2 ou haute velocite",
+    ""
+  ],
+  "TR3": [
+    "3B",
+    "p.7, Traumatisme bassin/hanche/femur/rachis : tri moyen 3B",
+    ""
+  ],
+  "TC3": [
+    "3B",
+    "p.7, Traumatisme cranien : perte de connaissance avant ou apres",
+    ""
+  ],
+  "PL2": [
+    "2",
+    "p.7, Plaie : saignement actif ou plaie delabrante",
+    ""
+  ],
+  "AE3": [
+    "3B",
+    "p.8, AEG/asthenie : signes objectifs d'alteration",
+    ""
+  ],
+  "BI2": [
+    "2",
+    "p.8, Anomalie de resultat biologique : symptomatique",
+    ""
+  ],
+  "BI3": [
+    "3B",
+    "p.8, Anomalie de resultat biologique : tri moyen 3B",
+    ""
+  ],
+  "G4": [
+    "4",
+    "p.8, Hyperglycemie : ≤20 mmol/l et cetose negative",
+    ""
+  ],
+  "G2": [
+    "2",
+    "p.8, Hyperglycemie : cetose elevee ou trouble de conscience",
+    ""
+  ],
+  "IN2": [
+    "2",
+    "p.3, Intoxication : mauvaise tolerance, intention suicidaire ou cardiotrope/lesionnel",
+    ""
+  ],
+  "INa": [
+    "3A",
+    "p.3, Intoxication : enfant",
+    ""
+  ],
+  "CHa": [
+    "3A",
+    "p.1, Douleur thoracique : ECG normal et facteurs de risque/comorbidite coronaire",
+    ""
+  ],
+  "CH3": [
+    "3B",
+    "p.6, Douleur thoracique respiratoire : tri moyen 3B",
+    ""
+  ],
+  "OM3": [
+    "3B",
+    "p.1, Oedemes des membres inferieurs/insuffisance cardiaque : tri moyen 3B",
+    ""
+  ],
+  "PAL4": [
+    "4",
+    "p.1, Palpitations : tri moyen 4",
+    ""
+  ],
+  "EP2": [
+    "2",
+    "p.4, Epistaxis : saignement abondant actif",
+    ""
+  ],
+  "PE2": [
+    "2",
+    "p.5, Fievre du nourrisson ≤3 mois : tri moyen 2",
+    ""
+  ],
+  "RR2": [
+    "2",
+    "p.8, Pathologie rare et grave en poussee : tri moyen 2",
+    ""
+  ],
+  "BR2": [
+    "2",
+    "p.7, Brulure : etendue ou main/visage",
+    ""
+  ],
+  "AN3": [
+    "3B",
+    "p.2, Douleur anale : suspicion abces/fissure",
+    ""
+  ],
+  "ALL2": [
+    "2",
+    "p.8, Allergie : dyspnee/risque d'obstruction/mauvaise tolerance",
+    ""
+  ],
+  "ALL4": [
+    "4",
+    "p.8, Allergie : tri moyen 4",
+    ""
+  ],
+  "AC1": [
+    "1",
+    "p.3, Accouchement imminent ou realise : tri moyen 1",
+    ""
+  ],
+  "MA3": [
+    "3B",
+    "p.1, Malaise : tri moyen 3B",
+    ""
+  ],
+  "HY2": [
+    "2",
+    "p.8, Hypoglycemie : mauvaise tolerance/GCS 9–13",
+    ""
+  ],
+  "HY3": [
+    "3B",
+    "p.8, Hypoglycemie : tri moyen 3B",
+    ""
+  ],
+  "GH1": [
+    "1",
+    "p.3, Alteration de conscience/coma : GCS ≤8",
+    ""
+  ],
+  "GH2": [
+    "2",
+    "p.3, Alteration de conscience/coma : tri moyen 2",
+    ""
+  ],
+  "PC3": [
+    "3B",
+    "p.1, Phlebite/membre douloureux chaud rouge : signes locaux francs",
+    ""
+  ],
+  "SO5": [
+    "5",
+    "p.8, Probleme suite de soins : tri moyen 5",
+    ""
+  ],
+  "SE4": [
+    "4",
+    "p.3, Demande de sevrage/toxicomanie : tri moyen 4",
+    ""
+  ],
+  "TM3": [
+    "3B",
+    "p.7, Traumatisme distal de membre : impotence totale ou deformation",
+    ""
+  ],
+  "TM4": [
+    "4",
+    "p.7, Traumatisme distal de membre : impotence moderee ou petite deformation",
+    ""
+  ],
+  "BU3": [
+    "3B",
+    "p.7, Brulure : tri moyen 3B",
+    ""
+  ],
+  "CF2": [
+    "2",
+    "p.3, Confusion : fievre associee",
+    ""
+  ],
+  "FE3": [
+    "3B",
+    "p.4, Corps etranger sous la peau : multiples ou complexes",
+    ""
+  ],
+  "FE5": [
+    "5",
+    "p.4, Corps etranger sous la peau : tri moyen 5",
+    ""
+  ],
+  "TE4": [
+    "4",
+    "p.4, Corps etranger ORL : tri moyen 4",
+    ""
+  ],
+  "TE2": [
+    "2",
+    "p.4, Corps etranger ORL : dyspnee inspiratoire",
+    ""
+  ],
+  "IN3": [
+    "3B",
+    "p.3, Intoxication : tri moyen 3B",
+    ""
+  ],
+  "TD3": [
+    "3B",
+    "p.4, Probleme dentaire : signes locaux importants ou douleur resistante aux antalgiques",
+    ""
+  ],
+  "TD5": [
+    "5",
+    "p.4, Probleme de dent/gencive : tri moyen 5",
+    ""
+  ],
+  "SU3": [
+    "3B",
+    "p.2, Dysfonction de sonde urinaire/stomie : tri moyen 3B",
+    ""
+  ],
+  "SU2": [
+    "2",
+    "p.2, Dysfonction de sonde urinaire : douleur intense, fievre ou mauvaise tolerance",
+    ""
+  ],
+  "AE5": [
+    "5",
+    "p.8, AEG/asthenie : ni comorbidites ni signes objectifs",
+    ""
+  ],
+  "CE4": [
+    "4",
+    "p.2, Corps etranger digestif : tri moyen 4",
+    ""
+  ],
+  "CE2": [
+    "2",
+    "p.2, Corps etranger digestif : aphagie, hypersialorrhee ou autres signes fonctionnels",
+    ""
+  ],
+  "PN3": [
+    "3B",
+    "p.3, Anomalie du sein : mastite ou abces",
+    ""
+  ],
+  "PPa": [
+    "3A",
+    "p.3, Probleme de post-partum : allaitement et fievre",
+    ""
+  ],
+  "RC3": [
+    "3B",
+    "p.1, Dyspnee/insuffisance cardiaque : tri moyen 3B",
+    ""
+  ],
+  "EL2": [
+    "2",
+    "p.7, Electrisation : perte de connaissance ou brulure",
+    ""
+  ],
+  "EX3": [
+    "3B",
+    "p.1, Exposition a une maladie contagieuse : risque vital de contage",
+    ""
+  ],
+  "PC4": [
+    "4",
+    "p.1, Phlebite/membre douloureux chaud rouge : signes locaux moderes",
+    ""
+  ],
+  "TR1": [
+    "1",
+    "p.7, Traumatisme abdomen/thorax/cervical penetrant ou amputation",
+    ""
+  ],
+  "EYE5": [
+    "5",
+    "p.4, Demangeaison/oeil rouge : tri moyen 5",
+    ""
+  ],
+  "VO5": [
+    "5",
+    "p.3, Vertiges : troubles anciens et stables",
+    ""
+  ],
+  "CVa": [
+    "3A",
+    "p.5, Convulsion hyperthermique pediatrique : recuperation complete",
+    ""
+  ],
+  "OB2": [
+    "2",
+    "p.3, Meno-metrorragie : grossesse connue/suspectee ou saignement abondant",
+    ""
+  ],
+  "AS4": [
+    "4",
+    "p.6, Asthme : DEP ≥300 l/min",
+    ""
+  ],
+  "CEa": [
+    "3A",
+    "p.6, Corps etranger des voies aeriennes : enfant",
+    ""
+  ],
+  "CEr3": [
+    "3B",
+    "p.6, Corps etranger des voies aeriennes : tri moyen 3B",
+    ""
+  ],
+  "SR3": [
+    "3B",
+    "p.8, Pathologie rare/grave en poussee : avis referent",
+    ""
+  ],
+  "ORa": [
+    "3A",
+    "p.5, Anxiete/troubles psychiatriques : enfant",
+    ""
+  ],
+  "PH4": [
+    "4",
+    "p.8, Hyperglycemie : ≤20 mmol/l et cetose negative",
+    ""
+  ],
+  "PH3": [
+    "3B",
+    "p.8, Hyperglycemie : ≥20 mmol/l ou cetose positive",
+    ""
+  ],
+  "FR2": [
+    "2",
+    "p.5, Deshydratation du nourrisson ≤6 mois : perte ≥10 % ou hypotonie",
+    ""
+  ],
+  "FR3": [
+    "3B",
+    "p.5, Deshydratation du nourrisson ≤6 mois : perte ≤10 %",
+    ""
+  ],
+  "FM2": [
+    "2",
+    "p.5, Tachycardie pediatrique : avant 1 an ≥180/min, apres 1 an ≥160/min",
+    ""
+  ],
+  "FB2": [
+    "2",
+    "p.5, Bradycardie pediatrique : avant 1 an ≤80/min, apres 1 an ≤60/min",
+    ""
+  ],
+  "LI3": [
+    "3B",
+    "p.1, Membre ischemique : duree ≥24 h sans autre critere de majoration",
+    ""
+  ],
+  "SUIC2": [
+    "2",
+    "p.5, Idee/comportement suicidaire : tri moyen 2",
+    ""
+  ],
+  "DO3": [
+    "3B",
+    "p.2, Douleur anale : suspicion d'abces ou fissure",
+    ""
+  ],
+  "HO3": [
+    "3B",
+    "p.2, Hoquet : incessant ≥12 h",
+    ""
+  ],
+  "HE2": [
+    "2",
+    "p.2, Hematurie : saignement abondant actif",
+    ""
+  ],
+  "HTH2": [
+    "2",
+    "p.8, Hypothermie : temperature 32–35,2 °C",
+    ""
+  ],
+  "HTH1": [
+    "1",
+    "p.8, Hypothermie : temperature ≤32 °C",
+    ""
+  ],
+  "HTH3": [
+    "3B",
+    "p.8, Coup de chaleur/insolation : tri moyen 3B",
+    ""
+  ],
+  "AES4": [
+    "4",
+    "p.1, Accident d'exposition au sang : tri moyen 4",
+    ""
+  ],
+  "AES2": [
+    "2",
+    "p.1, AES : sujet contact VIH avere et exposition ≤48 h",
+    ""
+  ],
+  "RS5": [
+    "5",
+    "p.8, Renouvellement d'ordonnance : tri moyen 5",
+    ""
+  ],
+  "OS5": [
+    "5",
+    "p.8, Demande d'hebergement pour raison sociale : tri moyen 5",
+    ""
+  ],
+  "PY4": [
+    "4",
+    "p.3, Comportement ebrieux/ivresse : tri moyen 4",
+    ""
+  ],
+  "PN2": [
+    "2",
+    "p.5, Dyspnee avec sifflement respiratoire chez enfant ≤2 ans : tri moyen 2",
+    ""
+  ],
+  "AE": [
+    null,
+    "",
+    "Aucun motif de triage suffisamment renseigne : "
+  ],
+  "PAN2": [
+    "2",
+    "p.5, Anxiete/depression : anxiete majeure ou attaque de panique",
+    ""
+  ],
+  "RA2": [
+    "2",
+    "p.6, Douleur rachidienne : deficit sensitif ou moteur associe",
+    ""
+  ]
+}

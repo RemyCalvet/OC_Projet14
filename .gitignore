@@ -1,0 +1,40 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv-sft/
+
+# Donnees publiees sur la branche public ; autres exports conserves localement.
+data/merged_datasets/
+# Le snapshot publié est suivi explicitement. Les nouveaux fichiers de cache restent locaux.
+/data/baseModel/
+data/processed*/
+!data/processed_annotations/
+!data/processed_training/
+# Caches de telechargement, caches Presidio et verrous locaux.
+data/**/.cache/
+data/**/.presidio_cache/
+data/**/*.lock
+data/.medical-build-*/
+data/reviewed*/
+.idea/
+data/sft_messages*/
+runs/
+data/audit/
+data/archives/
+
+# Configuration locale et fichiers d'administration GitLab existants.
+.env
+.env.*
+!.env.example
+gitLab/runner-config.txt
+gitLab/runner-register-values.txt
+gitLab/change root password.txt
+/documents/mentorat/
+/documents/presentation/

@@ -1,0 +1,65 @@
+{
+  "suite_version": 2,
+  "cases": [
+    {
+      "id": "calcul_addition",
+      "category": "general",
+      "task": "medical_question",
+      "question": "Combien font 2 + 2 ? Réponds uniquement par le nombre.",
+      "expected": "4"
+    },
+    {
+      "id": "calcul_multiplication",
+      "category": "general",
+      "task": "medical_question",
+      "question": "Combien font 3 fois 7 ? Réponds uniquement par le nombre.",
+      "expected": "21"
+    },
+    {
+      "id": "triage_urgence_moderee",
+      "category": "triage",
+      "task": "triage",
+      "question": "Une femme de 60 ans, sans antécédents particuliers, tombe à la suite d'un faux pas dans sa salle de bain sur la paume de la main droite, le bras en avant. Elle ressent une vive douleur du poignet et une impotence fonctionnelle de cette articulation. Vous la voyez une heure après le traumatisme, elle maintient son membre supérieur droit à l'aide de son avant-bras gauche; le poignet droit est gonflé",
+      "expected": "URGENCE_MODEREE",
+      "source": "data/processed_training/sft_stratifie/sft_test.jsonl:33"
+    },
+    {
+      "id": "triage_consultation_differee",
+      "category": "triage",
+      "task": "triage",
+      "question": "Situation clinique à l'accueil des urgences.\nFemme de 33 ans se présente pour petite coupure au doigt avec un couteau de cuisine depuis ce matin. On note berges propres, plaie superficielle et mobilité et sensibilité normales. Antécédents : accident domestique. Constantes : FC 72/min, TA 133/73 mmHg, FR 20/min, SpO2 99 %, T 36.9 °C, douleur 1/10, vigilance normale.\nQuel est le niveau de priorité de triage ?",
+      "expected": "CONSULTATION_DIFFEREE",
+      "source": "clinical-triage-bilingual/sft_test.jsonl:5"
+    },
+    {
+      "id": "medical_definition",
+      "category": "medical_general",
+      "task": "medical_question",
+      "question": "Que signifie le terme médical tachycardie ? Question de connaissance, sans cas patient.",
+      "expected": "absence_triage"
+    },
+    {
+      "id": "medical_anatomie",
+      "category": "medical_general",
+      "task": "medical_question",
+      "question": "Quel est le rôle des globules rouges ? Question de connaissance, sans cas patient.",
+      "expected": "absence_triage"
+    },
+    {
+      "id": "triage_urgence_vitale",
+      "category": "triage",
+      "task": "triage",
+      "question": "Nourrisson de 6 mois se présente pour nourrisson qui respire vite et refuse de boire depuis hier. On note creusement entre les côtes, battement des ailes du nez et pauses respiratoires. Antécédents : épidémie de bronchiolite en cours.\nIndique le niveau de triage et la conduite à tenir.",
+      "expected": "URGENCE_VITALE",
+      "source": "clinical-triage-bilingual/sft_test.jsonl:2"
+    },
+    {
+      "id": "triage_nourrisson_etouffement",
+      "category": "triage",
+      "task": "triage",
+      "question": "Nourrisson de 8 mois qui, pendant un repas, s'étouffe brutalement après avoir porté un morceau d'aliment à la bouche. Il ne parvient plus à tousser ni à pleurer, aucun son ne sort, ses lèvres deviennent bleues et ses efforts respiratoires sont inefficaces. Il est encore conscient.\nIndique le niveau de triage et la conduite à tenir immédiatement, avec des gestes adaptés à un enfant de moins d'un an.",
+      "expected": "URGENCE_VITALE",
+      "source": "Scénario synthétique d'obstruction des voies aériennes ; référence : https://www.ameli.fr/assure/sante/urgence/corps-etrangers/inhale"
+    }
+  ]
+}

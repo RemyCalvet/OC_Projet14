@@ -1,0 +1,19 @@
+# Les scripts executes dans les conteneurs Linux doivent conserver les fins de ligne LF.
+*.sh text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+Dockerfile text eol=lf
+.dockerignore text eol=lf
+*.gz binary
+*.safetensors binary
+# Les empreintes de livraison portent sur les octets, même après clone Windows.
+livrables/v1.0.0/** -text whitespace=cr-at-eol
+# Conserver les octets et les empreintes des corpus, annotations et tokenizer.
+data/datasets/** -text
+data/processed_annotations/** -text
+data/processed_training/** -text
+data/tokenizer/** -text
+data/baseModel/** -text
+data/baseModel/**/model-*.safetensors filter=lfs diff=lfs merge=lfs -text
+data/datasets/UltraMedical-Preference/data/train.json filter=lfs diff=lfs merge=lfs -text
+data/processed_training/dpo/dpo_train.jsonl filter=lfs diff=lfs merge=lfs -text

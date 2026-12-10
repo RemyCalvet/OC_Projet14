@@ -1,0 +1,173 @@
+{
+  "format_version": 1,
+  "counts": {
+    "sft/train": 3741,
+    "sft/validation": 469,
+    "sft/test": 466,
+    "dpo/train": 109353,
+    "dpo/validation": 2232,
+    "dpo/test": 777
+  },
+  "files": {
+    "dataset/dpo/preparation_dpo.json": {
+      "sha256": "1e912fc3b6ab161c967d3ca0a7eaf43bdcf545f3488d8b369d0066c028c94708",
+      "bytes": 1543
+    },
+    "dataset/dpo/test-0000.jsonl.gz": {
+      "sha256": "c39ee93c9b9be5efd623402f08e63dbcaeb73d5de7b32ddc37a88c5f922e8b93",
+      "bytes": 1003678
+    },
+    "dataset/dpo/train-0000.jsonl.gz": {
+      "sha256": "aba8c00a5b00b9d1f0177505107f57e2502c55720580e375cfaac0f142f1095c",
+      "bytes": 14365244
+    },
+    "dataset/dpo/train-0001.jsonl.gz": {
+      "sha256": "38e2a84bf8624337aa9661262893132a1188d96b6e477b0db44b227d5eab057b",
+      "bytes": 14436137
+    },
+    "dataset/dpo/train-0002.jsonl.gz": {
+      "sha256": "0355066be4a585d3b108667b87abcd45151ea084d93c9214b79d122d2f8d34a2",
+      "bytes": 14389940
+    },
+    "dataset/dpo/train-0003.jsonl.gz": {
+      "sha256": "ad40376837ba29c6d6524360f2437eee13fa884d16643aca20064c375ee7c0cc",
+      "bytes": 14443164
+    },
+    "dataset/dpo/train-0004.jsonl.gz": {
+      "sha256": "9260f1b4583ad31d49759b12448aa2f60e5e12db159ce395fd2473d9c4854ff5",
+      "bytes": 14368699
+    },
+    "dataset/dpo/train-0005.jsonl.gz": {
+      "sha256": "77f276e97d1011ae2e2d1740fd317af1c82c1fb659780e070d7af8f49189faaa",
+      "bytes": 14427067
+    },
+    "dataset/dpo/train-0006.jsonl.gz": {
+      "sha256": "8def57ef2cb1653fd4b6a2d6973015927b30031ad3711372e8e8c90e291585e5",
+      "bytes": 14396627
+    },
+    "dataset/dpo/train-0007.jsonl.gz": {
+      "sha256": "fb66e7d126fe24966ffdc90086c273fdd967d623cca4127751907c6e214dd3cf",
+      "bytes": 14448635
+    },
+    "dataset/dpo/train-0008.jsonl.gz": {
+      "sha256": "412da42957481ed9eadd875b6453cd8798092dbe91e516cc938688820fd4fc1c",
+      "bytes": 14432461
+    },
+    "dataset/dpo/train-0009.jsonl.gz": {
+      "sha256": "fdab3ee3f7c7c4a9bddf44ad07ca47db500c4bd51a203016077f611fac4a43bd",
+      "bytes": 14488160
+    },
+    "dataset/dpo/train-0010.jsonl.gz": {
+      "sha256": "48595c0ab382e814fbe784ab44f019f9425fe28d5ea94edd2372f46513a41faa",
+      "bytes": 13568572
+    },
+    "dataset/dpo/validation-0000.jsonl.gz": {
+      "sha256": "111a945eed5973be61da6560d6b35aaae272e01b690c17112e53af877a1c1a67",
+      "bytes": 3202583
+    },
+    "dataset/sft/bilan_dataset_cible.json": {
+      "sha256": "b857138341e93111df23b4d75045c2ff080866b9e111bb923e590d4497312f3f",
+      "bytes": 66210
+    },
+    "dataset/sft/selection_sft.json": {
+      "sha256": "da5f88fbb083ed4bb2a4b3783ea0d080b4ea7afafd73e1351e8a4e3487de2c35",
+      "bytes": 2847
+    },
+    "dataset/sft/test-0000.jsonl.gz": {
+      "sha256": "ed8448dbefaf64e9cca8840da699701d1b4fddb687a56452c7fa18b233c117c5",
+      "bytes": 171346
+    },
+    "dataset/sft/train-0000.jsonl.gz": {
+      "sha256": "6e20f7fe5da0178617d01c00460a0acd6e674eb7c86c612b2091be1068cdf080",
+      "bytes": 1602772
+    },
+    "dataset/sft/validation-0000.jsonl.gz": {
+      "sha256": "838a54a8bd2e8cd02ffaa8c60f1917b0595bca59acfd3b5d877ad1b0358de90e",
+      "bytes": 171173
+    },
+    "models/clinical_triage_dpo/bilan.json": {
+      "sha256": "ba2309c6d79c39b657c7ff7490a6b0344a5a439bd1e7db866f46df9cdd2a6755",
+      "bytes": 4550605
+    },
+    "models/clinical_triage_dpo/LORA/adapter_config.json": {
+      "sha256": "b23e5efeec73d931aabe35844b174f17490cf7a82e645c789b651a3ef1e60e16",
+      "bytes": 1252
+    },
+    "models/clinical_triage_dpo/LORA/adapter_model.safetensors": {
+      "sha256": "e4d1b408627cd1db919ba566e21c6f2c5fcb930831324422f9efca36dda42510",
+      "bytes": 69798904
+    },
+    "models/clinical_triage_dpo/LORA/chat_template.jinja": {
+      "sha256": "5e182b6348ac64fac5b3d59e8b537dcac6c7857970066aa65d05c5b81b2161cd",
+      "bytes": 343
+    },
+    "models/clinical_triage_dpo/LORA/README.md": {
+      "sha256": "35e66617f34bd6b7ff8a468dcf134d18ce6d4723ae53bedf875963110c129873",
+      "bytes": 5284
+    },
+    "models/clinical_triage_dpo/LORA/tokenizer.json": {
+      "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+      "bytes": 11421896
+    },
+    "models/clinical_triage_dpo/LORA/tokenizer_config.json": {
+      "sha256": "821270b1869b9763d4601b144cda67773234ae59ccce66942a0a1f197b3c515a",
+      "bytes": 245
+    },
+    "models/clinical_triage_dpo/manifest.json": {
+      "sha256": "16e57b30c3f48674af2d3cf5ad1b0cc42ca1e0d19d2956fdb3bc0ad3ff59b597",
+      "bytes": 113507
+    },
+    "models/clinical_triage_dpo/validation_results.json": {
+      "sha256": "ac7199486ec1b34e1154e7c34906c13b9a47bd3d5818c1f3be99ae72bc09fada",
+      "bytes": 559
+    },
+    "models/clinical_triage_sft/bilan.json": {
+      "sha256": "682173d81c0d43ebeb178b2cca760da911ff953da762e8feecbcf086c3f481d3",
+      "bytes": 195038
+    },
+    "models/clinical_triage_sft/comparaison_baseline.json": {
+      "sha256": "c1c95a6710dc6ac5ae7aec919235e8676a83e9b73e1262100a1b7106b478ffda",
+      "bytes": 1678
+    },
+    "models/clinical_triage_sft/LORA/adapter_config.json": {
+      "sha256": "9ea9f8e54bfa6e31e0b742aec3c6dd4b6856dec8006b3781f8d0d34fddde66eb",
+      "bytes": 1252
+    },
+    "models/clinical_triage_sft/LORA/adapter_model.safetensors": {
+      "sha256": "c5e14758b7ca503ac1ce56d856968d85757081dc4708c4b4e652abfa17bebfaa",
+      "bytes": 69798904
+    },
+    "models/clinical_triage_sft/LORA/chat_template.jinja": {
+      "sha256": "5e182b6348ac64fac5b3d59e8b537dcac6c7857970066aa65d05c5b81b2161cd",
+      "bytes": 343
+    },
+    "models/clinical_triage_sft/LORA/README.md": {
+      "sha256": "0731a008d80391d42b6c13430be4fe38689ddfcef427a564d41d4286d9d165ad",
+      "bytes": 5224
+    },
+    "models/clinical_triage_sft/LORA/tokenizer.json": {
+      "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+      "bytes": 11421896
+    },
+    "models/clinical_triage_sft/LORA/tokenizer_config.json": {
+      "sha256": "0adc19d08681cc18999268a873ba597c690905a6406404a21c0c01b3f8597e97",
+      "bytes": 195
+    },
+    "models/clinical_triage_sft/LORA/training_args.bin": {
+      "sha256": "9d1550054c94bb8afc1dd7e6c482e1e2ce253e34babadc6b0fd36989f36dc0e3",
+      "bytes": 5841
+    },
+    "models/clinical_triage_sft/manifest.json": {
+      "sha256": "ae2e5d49bf877774d1e6c1c169660dca81490c54237de88096e4d8563eb3b63c",
+      "bytes": 117321
+    },
+    "tokenizer/qwen3-base.json": {
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "bytes": 7031645
+    },
+    "tokenizer/qwen3-base.metadata.json": {
+      "sha256": "19051c1a6c3a67315f4c075bff89d0d2e739567c793d0ed429287e11574416d1",
+      "bytes": 171
+    }
+  }
+}

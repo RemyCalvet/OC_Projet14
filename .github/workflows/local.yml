@@ -1,0 +1,43 @@
+name: Tests, image et déploiement local vLLM
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: local-vllm
+  cancel-in-progress: false
+jobs:
+  delivery:
+    # Runner Linux/WSL natif, Docker + GPU NVIDIA + volumes préparés.
+    runs-on: [self-hosted, linux, x64, projet14]
+    timeout-minutes: 90
+    env:
+      API_IMAGE: oc-projet14-api:${{ github.sha }}
+      TEST_IMAGE: oc-projet14-tests:${{ github.sha }}
+      TOKENIZER_VOLUME: oc-projet14-tokenizer
+      RUNS_VOLUME: oc-projet14-runs
+      HF_CACHE_VOLUME: oc-projet14-huggingface
+      COMPOSE_PROJECT_NAME: oc-projet14-vllm
+      API_HOST_PORT: "8001"
+      DELIVERY_PATH: ${{ github.workspace }}/livrables/v1.0.0
+      API_AUDIT_TOKEN: ${{ secrets.API_AUDIT_TOKEN }}
+      API_AUDIT_CONTENT_KEY: ${{ secrets.API_AUDIT_CONTENT_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contrôler les prérequis locaux
+        run: |
+          docker info
+          docker volume inspect "$TOKENIZER_VOLUME" "$RUNS_VOLUME" "$HF_CACHE_VOLUME"
+      - name: Construire et exécuter les tests
+        run: |
+          docker build --target test --build-arg VCS_REF="$GITHUB_SHA" -t "$TEST_IMAGE" .
+          docker run --rm --mount "type=volume,source=$TOKENIZER_VOLUME,target=/app/data/tokenizer,readonly" "$TEST_IMAGE"
+      - name: Construire l'image de production
+        run: docker build --target production --build-arg VCS_REF="$GITHUB_SHA" -t "$API_IMAGE" .
+      - name: Vérifier les fichiers livrés
+        run: |
+          docker run --rm --entrypoint python --mount "type=bind,source=$GITHUB_WORKSPACE/livrables,target=/delivery,readonly" "$API_IMAGE" -m docker_deployment.package_delivery verify --output /delivery/v1.0.0
+      - name: Fusionner, déployer et tester une inférence
+        run: sh docker_deployment/deploy_vllm.sh

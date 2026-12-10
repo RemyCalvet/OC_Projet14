@@ -1,0 +1,154 @@
+{
+  "audit_valide": false,
+  "fichiers": [
+    {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/test.json",
+      "total": 3384,
+      "exemples": []
+    },
+    {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/train.json",
+      "total": 5767,
+      "exemples": []
+    },
+    {
+      "dataset": "MediQAl",
+      "arborescence": "mcqm/validation.json",
+      "total": 1466,
+      "exemples": []
+    },
+    {
+      "dataset": "MediQAl",
+      "arborescence": "mcqu/test.json",
+      "total": 4343,
+      "exemples": []
+    },
+    {
+      "dataset": "MediQAl",
+      "arborescence": "mcqu/train.json",
+      "total": 10113,
+      "exemples": []
+    },
+    {
+      "dataset": "MediQAl",
+      "arborescence": "mcqu/validation.json",
+      "total": 2561,
+      "exemples": []
+    },
+    {
+      "dataset": "MediQAl",
+      "arborescence": "oeq/test.json",
+      "total": 4969,
+      "exemples": []
+    },
+    {
+      "dataset": "FrenchMedMCQA",
+      "arborescence": "data/test-00000-of-00001.parquet",
+      "total": 622,
+      "exemples": []
+    },
+    {
+      "dataset": "FrenchMedMCQA",
+      "arborescence": "data/train-00000-of-00001.parquet",
+      "total": 2171,
+      "doublons_identiques": 1,
+      "exemples": [
+        {
+          "source_id": "04c58320a365b34e9e7fc96b9b969731265be6e71453ccc0413b87767b67d460",
+          "enregistrement": 1221,
+          "contenu_identique": true
+        }
+      ]
+    },
+    {
+      "dataset": "FrenchMedMCQA",
+      "arborescence": "data/validation-00000-of-00001.parquet",
+      "total": 312,
+      "exemples": []
+    },
+    {
+      "dataset": "MedQuAD",
+      "arborescence": "data/train-00000-of-00001-e36383d177026d53.parquet",
+      "total": 47441,
+      "collisions_contenus_differents": 17355,
+      "exemples": [
+        {
+          "source_id": "0000559-1",
+          "enregistrement": 5449,
+          "contenu_identique": false
+        },
+        {
+          "source_id": "0000203-1",
+          "enregistrement": 5459,
+          "contenu_identique": false
+        },
+        {
+          "source_id": "0000968-1",
+          "enregistrement": 5482,
+          "contenu_identique": false
+        }
+      ]
+    },
+    {
+      "dataset": "UltraMedical-Preference",
+      "arborescence": "data/dev.json",
+      "total": 2232,
+      "collisions_contenus_differents": 17,
+      "exemples": [
+        {
+          "source_id": "WikiInstruct,18773",
+          "enregistrement": 930,
+          "contenu_identique": false
+        },
+        {
+          "source_id": "ChatDoctor,25362",
+          "enregistrement": 958,
+          "contenu_identique": false
+        },
+        {
+          "source_id": "MedMCQA,149726",
+          "enregistrement": 1069,
+          "contenu_identique": false
+        }
+      ]
+    },
+    {
+      "dataset": "UltraMedical-Preference",
+      "arborescence": "data/test.json",
+      "total": 777,
+      "doublons_identiques": 1,
+      "exemples": [
+        {
+          "source_id": "MedMCQA,75293",
+          "enregistrement": 478,
+          "contenu_identique": true
+        }
+      ]
+    },
+    {
+      "dataset": "UltraMedical-Preference",
+      "arborescence": "data/train.json",
+      "total": 109353,
+      "collisions_contenus_differents": 32307,
+      "exemples": [
+        {
+          "source_id": "Medical-Instruct-120k,21393",
+          "enregistrement": 212,
+          "contenu_identique": false
+        },
+        {
+          "source_id": "ChatDoctor,30268",
+          "enregistrement": 858,
+          "contenu_identique": false
+        },
+        {
+          "source_id": "MedMCQA,6756",
+          "enregistrement": 980,
+          "contenu_identique": false
+        }
+      ]
+    }
+  ]
+}

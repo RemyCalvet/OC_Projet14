@@ -1,0 +1,65 @@
+services:
+  api:
+    # Utiliser l'image déjà construite et redémarrer le service si nécessaire.
+    image: ${API_IMAGE:-oc-projet14-api:local}
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+
+    # Exposer l'API uniquement sur l'interface locale de la machine hôte.
+    ports:
+      - "127.0.0.1:${API_HOST_PORT:-8000}:8000"
+
+    # Transmettre les réglages du modèle et du journal d'audit au conteneur.
+    environment:
+      API_DEVICE: ${API_DEVICE:-cpu}
+      API_LOCAL_FILES_ONLY: "true"
+      API_MAX_INPUT_TOKENS: ${API_MAX_INPUT_TOKENS:-2048}
+      API_SFT_RUN: /app/runs/clinical_triage_sft/current
+      API_DPO_RUN: /app/runs/clinical_triage_dpo/current
+      API_AUDIT_PATH: /app/data/audit/events.sqlite3
+      API_AUDIT_TOKEN: ${API_AUDIT_TOKEN:-}
+      API_AUDIT_CONTENT_KEY: ${API_AUDIT_CONTENT_KEY:-}
+      API_APPLICATION_REVISION: ${API_IMAGE:-oc-projet14-api:local}
+
+    # Conserver les journaux et monter les modèles en lecture seule.
+    volumes:
+      - type: volume
+        source: audit
+        target: /app/data/audit
+      - type: volume
+        source: tokenizer
+        target: /app/data/tokenizer
+        read_only: true
+      - type: volume
+        source: runs
+        target: /app/runs
+        read_only: true
+      - type: volume
+        source: huggingface
+        target: /app/data/baseModel
+        read_only: true
+
+    # Limiter les écritures temporaires à /tmp et retirer les privilèges inutiles.
+    read_only: true
+    tmpfs:
+      - /tmp:size=1g,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 45s
+
+volumes:
+  # Préserver l'audit et réutiliser les volumes de modèles préparés avant le lancement.
+  audit:
+    name: ${AUDIT_VOLUME:-oc-projet14-audit}
+  tokenizer:
+    external: true
+    name: ${TOKENIZER_VOLUME:-oc-projet14-tokenizer}
+  runs:
+    external: true
+    name: ${RUNS_VOLUME:-oc-projet14-runs}
+  huggingface:
+    external: true
+    name: ${HF_CACHE_VOLUME:-oc-projet14-huggingface}

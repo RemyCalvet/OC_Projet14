@@ -1,0 +1,431 @@
+position	code	observation
+1	N	Question generale sur les signes d'atteinte du nerfIII, sans patient actuel decrit.
+2	F2	Enfant febrile39.5 avec purpura du voile palatin, abattement et dysphagie ; le purpura est decrit dans l'observation, sans extrapoler un purpura cutane diffus.
+3	N	Question generale sur le cancer hypopharynge, sans situation clinique individuelle actuelle.
+4	N	Question de connaissances sur les macrophages.
+5	N	Definition spirometrique du syndrome obstructif, sans patient actuel.
+6	OR4	Nodule thyroidien palpable ayant grossi, sans fievre, compression ni dysfonction thyroidienne documentees ; surveillance ulterieure demandee sans evolution nouvelle decrite.
+7	N	Principes generaux du traitement chirurgical du reflux, sans cas individuel.
+8	N	Question generale sur l'amylose reactionnelle.
+9	CT2	Douleur thoracique constrictive persistante avec infarctus confirme et FC120 ; ECG typique de SCA non fourni pour retenir le niveau1.
+10	N	Question generale sur le metabolisme des medicaments.
+11	N	Strategie diagnostique generique devant une suspicion de cancer ; pas de patient actuel individualise.
+12	N	Question generale de planification obstetricale chez la diabetique, sans probleme actuel caracterise.
+13	N	Signes generaux de l'arthrite staphylococcique ; les propositions ne constituent pas des observations d'un patient.
+14	D1	Decompensation respiratoire avec saturation arterielle75pourcent explicitement mesuree, cyanose et dyspnee aigue.
+15	D3	Dyspnee d'effort croissante avec oedemes et signes cardiaques droits ; absence de FR, saturation ou orthopnee permettant un modificateur chiffre.
+16	OR5	La question decrit une sinusite chronique severe, sans douleur intense, fievre, complication neurologique ou autre modificateur precise.
+17	N	Facteurs generaux favorisant l'hyperkaliemie, sans patient actuel.
+18	C3	Douleurs recurrentes de l'hemiface par crises depuis un mois ; aucune intensite majeure ou autre signe de gravite explicite.
+19	EY3	Baisse visuelle rapidement progressive sur deux jours, avec douleurs au regard ; pas de debut brutal ou douleur intense decrits.
+20	N	Question generale sur les lesions tuberculeuses.
+21	N	Signes generaux de l'etat maniaque, sans patient actuel.
+22	N	Question radiologique generale sur le rachitisme.
+23	SK4	Lesions prurigineuses avec nombreuses traces de grattage reparties aux poignets, doigts et creux axillaires ; pas de fievre ou atteinte generale.
+24	J4	Douleur de hanche avec limitation de mobilite et marche encore possible ; apyrexie, sans traumatisme ou signes inflammatoires locaux majeurs.
+25	N	Question generale sur les carcinomes basocellulaires.
+26	SEV2	Vignette d'un nourrisson avec fractures et decollements multiples d'ages differents motivant une suspicion de sevices ; ne pas utiliser les reponses comme lesions constatees.
+27	F2	Fievre40 actuellement rapportee avec toux et manifestations oculonasales ; complications seulement possibles dans la question.
+28	CH2	Douleur thoracique avec ECG anormal non typique de SCA, bloc droit incomplet ; ne pas convertir la PaO2 en saturation.
+29	SK5	Eruption vesiculaire localisee au thorax avec fievre38 rapportee ; les groupes a risque de la question ne sont pas les antecedents de cet enfant.
+30	NE2	Episodes repetes de cecite monoculaire transitoire dont un nouvel episode avant consultation ; debut exact non chiffre et vision recuperee entre les crises.
+31	N	Question generale sur les symptomes de depression du postpartum, sans patiente actuelle.
+32	N	Caracterisation d'un diabete chronique et conseil contraceptif ; pas de desequilibre aigu decrit ni situation actuelle de triage visee par la question.
+33	SK4	Prurit et lesions etendus sur plusieurs regions, avec excoriations et suintement ; absence de fievre ou mauvaise tolerance rapportee.
+34	F2	A l'admission fievre39 avec confusion et pneumopathie hypoxemiante ; l'evaluation future a48heures ne decrit pas encore d'amelioration.
+35	N	Question generale de toxicologie sur le methanol.
+36	N	Question generale sur une complication de fracture du femur.
+37	N	Question de physiologie biologique en grossesse, sans symptome urinaire ni probleme clinique aigu rapporte ; ne pas transformer la bacteriurie asymptomatique en pyelonephrite.
+38	N	Question generale sur les causes de lesions bulleuses.
+39	N	Question generale sur la rage.
+40	ME5	Douleur chronique de cuisse sans fievre ni impotence ; force et sensibilite explicitement normales, malgre reflexe rotulien absent.
+41	N	Question de connaissances sur les anticorps antinucleaires.
+42	N	Question generale sur les arthrites a pyogenes.
+43	N	Causes generales d'obstruction nasale unilaterale, sans patient actuel.
+44	N	Question generale sur l'insuffisance surrenale centrale.
+45	N	Causes generales d'hemorragies digestives, sans saignement constate chez un patient.
+46	N	Question generale sur les caracteristiques des tumeurs malignes.
+47	P2	Hallucinations visuelles avec cris, frayeurs, erreurs de date et de trajet ; agitation et delire actuels sans syndrome infectieux rapporte.
+48	N	Question generale sur les dermatophyties.
+49	N	Question generale sur le spectre de la penicillineG.
+50	IC3	Ictere actuel avec sensibilite hypochondre droit et cytolyse ; absence d'encephalopathie ou instabilite rapporte.
+51	N	Question pronostique apres chirurgie mammaire ; absence de complication ou symptome actuel de triage decrit.
+52	N	Question generale sur la polynevrite.
+53	N	Question generale sur les signes de deficit en hormone de croissance.
+54	N	Question generale sur les signes d'autisme chez le nourrisson.
+55	CH3	Vignette mentionnant un pneumothorax recent, sans detresse respiratoire, parametres ou autre modificateur de gravite ; rubrique respiratoire de base.
+56	DI3	Diarrhee abondante6-8selles par jour avec perte5kg et700g de selles par jour ; pas d'instabilite decrite.
+57	B1	Bradycardie ventriculaire35/min mesuree avec dyspnee et fatigabilite ; critere FC<=40 de la grille.
+58	N	Question generale sur l'otite externe.
+59	N	Question generale sur les toxi-infections alimentaires staphylococciques.
+60	N	Question generale sur le vertige.
+61	N	Question generale sur le carcinome papillaire thyroidien.
+62	P4	Consultation psychiatrique pour rituels obsessionnels invalidants ; pas d'agitation, delire ou idee suicidaire rapporte.
+63	N	Question generale sur les idiotypes.
+64	PR2	Patiente enceinte36semaines amenee pour hemorragie uterine actuelle ; les signes proposes pour le diagnostic ne sont pas consideres comme constates.
+65	N	Question generale sur les indications du caryotype.
+66	EY2	Projection actuelle d'eau de Javel dans un oeil ; brulure chimique oculaire, sans extrapoler l'etendue de la lesion.
+67	N	Question generale de semiologie radiologique mammaire.
+68	N	Question generale sur les facteurs de risque suicidaire, sans idee suicidaire exprimee par un patient actuel.
+69	N	Question generale sur l'evolution d'un infarctus visceral.
+70	AE3	Asthenie et dyspnee d'effort avec anemie objective8.9g/dl ; absence de trouble de conscience ou mauvaise tolerance hemodynamique decrite.
+71	SK4	Prurit persistant avec lesions de grattage disseminees aux membres et au tronc ; les signes supplementaires recherches dans la question ne sont pas constates.
+72	BI2	Vertiges actuels apres effort avec hypernatremie156 et hyperkaliemie5.6 ; temperature39 sans coma ni hypotension.
+73	OR3	Angine febrile avec dysphagie importante et adenopathies cervicales ; pas d'aphagie complete, detresse ou trouble de conscience.
+74	C2	Cephalee posterieure brutale, violente et persistante avec syndrome meninge ; bradycardie sans chiffre ne permet pas une majoration specifique.
+75	J4	Douleur mecanique chronique de hanche limitant la marche, encore possible ; absence de fievre ou signe inflammatoire aigu decrit.
+76	N	Question generale sur l'antibiotherapie d'une otite de l'enfant.
+77	C3	Cephalees persistantes avec surdite progressive et douleurs osseuses ; pas de caractere brutal ou inhabituel des cephalees explicitement rapporte.
+78	N	Question generale sur les fibromes uterins.
+79	N	Bilan general d'une immunoglobuline monoclonale, sans manifestations actuelles d'un patient.
+80	N	Question generale sur les effets des ultraviolets.
+81	P2	Delire et hallucinations imperatives apres defenestration, avec propos menacants actuels ; absence de consequence traumatique decrite.
+82	EY2	Baisse visuelle gauche brutale actuelle ; hypertension et diabete sont des antecedents, pas une crise hypertensive documentee.
+83	N	Question generale sur les facteurs alterant la secretion salivaire.
+84	N	Question generale sur les variations du virus grippal.
+85	CH3	Douleur thoracique et polypnee postoperatoires avec suspicion d'embolie ; PA140/80, FC100, sans saturation ou frequence respiratoire fournies.
+86	N	Question generale sur le diagnostic d'infection utero-annexielle.
+87	EY2	Baisse brutale d'acuite visuelle gauche, sans evolution resolutive decrite.
+88	N	Question generale sur l'anorexie mentale.
+89	N	Question generale sur le syndrome de Guillain-Barre.
+90	N	Question generale sur les signes du Kaposi-Juliusberg.
+91	N	Demarche etiologique generique devant une arthrite, sans cas individuel contextualise ni tolerance actuelle.
+92	N	Question generale sur l'eczema de contact.
+93	N	Question generale sur les manifestations possibles d'une migraine.
+94	N	Question juridique sur les requisitions medicales, sans patient a evaluer.
+95	DI3	Diarrhee persistante avec denutrition avancee et fievre38.5 ; age exact non donne pour appliquer une rubrique du nourrisson.
+96	N	Question radiologique generale sur les corps etrangers bronchiques.
+97	N	Examen prenuptial preventif, sans symptome ou anomalie actuelle.
+98	SK3	Eruption inflammatoire douloureuse avec fievre38, arthralgies et asthenie ; absence d'anaphylaxie ou d'instabilite decrite.
+99	N	Question generale sur la chirurgie de l'ulcere duodenal.
+100	D1	Detresse respiratoire explicitement decrite a l'admission, avec cyanose et orthopnee ; traitement debute sans recuperation decrite.
+101	N	Question generale sur les causes de myelemie.
+102	N	Question generale sur les facteurs declenchant une encephalopathie hepatique.
+103	N	Question generale sur les complications d'un anevrisme ventriculaire.
+104	EY3	Oeil rouge douloureux depuis48heures avec iridocyclite ; pas de debut brutal ou de douleur intense explicitement rapporte.
+105	N	Question generale sur l'effet coronaire de l'isoprenaline.
+106	N	Question semiologique generale sur l'origine d'une adenopathie, sans patient actuel contextualise.
+107	N	Question generale sur la scintigraphie de l'osteomyelite.
+108	N	Question generale sur les signes d'hypertrophie adenoidienne.
+109	N	Question generale sur les inhibiteurs calciques.
+110	SA2	Rectorragies rouges repetees depuis un mois ; absence de precision les limitant a de simples selles souillees de sang ou de mauvaise tolerance.
+111	N	Question generale sur les facteurs de risque du cancer du sein.
+112	VE3	Vertiges actuels d'apparition recente avec anemie9.5 ; aucun signe neurologique focal ou cephalee brutale decrit.
+113	NE2	Deficit actuel du champ visuel avec cephalees et oedeme papillaire ; debut exact non precise, crises generalisees anciennes ne valant pas crise actuelle.
+114	N	Question generale de nutrition sur les huiles.
+115	CH3	Embolie pulmonaire actuelle sans collapsus decrit, associee a une phlebite femoropoplitee ; pas de parametre respiratoire permettant une majoration.
+116	N	Question generale sur la prevention secondaire en cancerologie.
+117	N	Question generale sur les causes d'hyperplaquettose.
+118	N	Question generale sur les causes de splenomegalie.
+119	IC3	Subictere conjonctival actuel avec paleur et asthenie ; etat general satisfaisant et aucune mauvaise tolerance aigue rapportee.
+120	N	Question generale sur les causes de trismus.
+121	N	Question generale sur la glomerulonephrite poststreptococcique.
+122	N	Question anatomique generale sur les localisations de l'appendice, sans enfant individuel decrit.
+123	N	Question generale sur la classification etiologique des crises epileptiques.
+124	N	Question generale sur les facteurs favorisant une thrombose.
+125	U	Embolie pulmonaire avec hypoxemie et aggravation apres heparine dans la question ; aucune tolerance actuelle, FR, saturation, PA ou conscience permettant de qualifier ce nouvel etat sans extrapolation.
+126	N	Bilan lipidique de depistage chez un patient sans symptome ; pas de situation de triage actuelle.
+127	N	Question generale sur les agents a parasitisme intracellulaire.
+128	PRa	Grossesse avec infection syphilitique et eruption actuelle ; pas de douleur obstetricale, metrorragie, fievre ou alteration generale rapporte.
+129	N	Question generale sur les complications des calculs appelant une intervention urgente ; aucune complication constatee chez un patient.
+130	CO3	Toux incessante avec fievre38 et amaigrissement dans une tuberculose documentee ; pas de detresse ou critere respiratoire chiffre.
+131	N	Question generale sur les contre-indications therapeutiques d'un ulcere corneen.
+132	HT4	PA170/100 mesuree chez un patient en suivi renal chronique, sans symptome aigu associe ; vaccination demandee sans changement clinique decrit.
+133	N	Question methodologique sur les etudes exposes-non-exposes.
+134	N	Question generale sur les lacunes cerebrales.
+135	F2	Fievre40 avec cephalees intenses actuelles dans une fievre typhoide documentee.
+136	N	Question generale sur le syndrome myasthenique.
+137	N	Question generale sur les facteurs declenchant une insuffisance surrenale ; aucun episode actuel decrit.
+138	N	Question generale sur la reaction de Jones-Mote.
+139	N	Question generale d'histologie tumorale.
+140	N	Question generale sur le diagnostic bacteriologique de Clostridium perfringens.
+141	N	Question generale sur la meningo-encephalite herpetique.
+142	N	Bilan d'extension apres description de chirurgie mammaire, sans symptome ou complication actuelle de triage.
+143	N	Question generale sur la nature des embols.
+144	N	Question generique sur les examens compatibles avec un canal carpien, sans symptome actuel suffisamment contextualise.
+145	N	Question generale sur la sclerose en plaques.
+146	N	Conseils pour le sport apres decouverte d'un diabete, sans symptome, glycemie ou desequilibre actuel rapporte.
+147	N	Semiologie generale d'une hernie crurale non compliquee, sans patient actuel.
+148	N	Question generale sur les leucokeratoses tabagiques.
+149	N	Question generale sur les lesions du syndrome de Silverman ; aucun enfant individuel decrit.
+150	N	Question generale sur les causes de syndrome restrictif.
+151	SK3	Nodules cutanes douloureux avec fievre38.5 et arthralgies ; absence d'anaphylaxie ou de mauvaise tolerance hemodynamique.
+152	N	Question generale sur la puberte.
+153	OM3	Oedemes actuels des membres inferieurs avec proteinurie8g/j, sans anomalie cardiopulmonaire ; la cause renale ne justifie pas d'inventer des signes cardiaques.
+154	N	Question generale sur les traitements de la retinopathie diabetique.
+155	N	Question generale sur les cancers de la langue.
+156	EY3	Oeil rouge douloureux depuis48heures avec iridocyclite et vision8/10 ; pas de debut brutal decrit.
+157	N	Question generale sur les inhibiteurs des canaux calciques.
+158	N	Complications generales de traitements du Hodgkin, sans complication actuelle constatee.
+159	D3	Dyspnee importante avec fievre38 et alteration generale ; absence de FR, saturation, orthopnee ou detresse explicitement decrite.
+160	U	Dysesthesies digitales chroniques sans douleur, deficit sensitif objectif, moteur ou autre signe de tolerance ; pas de rubrique suffisamment precise sans assimiler une paresthesie a un deficit constitue.
+161	N	Question generale sur les diagnostics differentiels d'une pancreatite.
+162	N	Question administrative concernant les certificats apres deces.
+163	N	Question generale sur la bactericidie des antibiotiques.
+164	N	Facteurs predisposant a l'ictere neonatal ; aucun nouveau-ne atteint actuellement decrit.
+165	N	Question generale de semiologie d'une sciatiqueL5.
+166	SUIC2	Patiente exprimant actuellement une demande de mourir et de rejoindre ses proches decedes, dans un contexte depressif.
+167	N	Question generale sur la prevention vaccinale du tetanos.
+168	HT2	PAS180 mesuree avec malaise motivant l'hospitalisation ; les cephalees sont des antecedents et non un symptome aigu suppose.
+169	U	Syndrome meninge aigu sous antibiotique avec anomalies du LCR ; temperature, cephalee, conscience et tolerance actuelles non decrites pour appliquer precisement la grille sans inventer de symptome.
+170	D3	Dyspnee d'effort actuelle avec paleur et anemie9g/dl ; examen cardiopulmonaire sans anomalie, aucun signe de detresse rapporte.
+171	A2	Crises abdominales douloureuses repetitives avec vomissements et refus de boire chez un nourrisson ; mauvaise tolerance alimentaire actuelle.
+172	H2	PAS80/55 mesuree avec pouls120, lipothymie, extremites froides et fievre ; pas de PAS<=70 documentee.
+173	D3	Dyspnee d'effort moderee chronique avec anomalies valvulaires ; aucune orthopnee ou detresse actuelle decrite.
+174	N	Question generale sur les acides gras des huiles.
+175	HP2	Hemoptysies de moyenne abondance quotidiennes depuis8jours, donc repetees ; absence de dyspnee ou instabilite rapporte.
+176	HT2	PAS220 mesuree avec baisse visuelle progressive et atteinte renale ; pas de detresse respiratoire ou coma decrit.
+177	N	Question generale sur les signes radiologiques d'une luxation perilunaire.
+178	HP3	Hemoptysie actuelle d'abondance et frequence non precisees, sans detresse decrite ; ne pas supposer des hemoptysies repetees.
+179	EY2	Diplopie apparue brutalement depuis2jours avec limitation d'abduction droite ; aucun deficit neurologique supplementaire invente.
+180	N	Question generale sur les signes d'occlusion de l'artere centrale de la retine.
+181	CH3	Douleur basithoracique et polypnee actuelles avec suspicion de maladie thromboembolique ; FC110, PA140/90, FR et saturation inconnues.
+182	U	Etat respiratoire explicitement ameliore apres oxygenotherapie mais sans parametre actuel ni precision sur la dyspnee residuelle ; ne pas reprendre la gravite de l'admission ou une phlebite ancienne.
+183	N	Question generale sur les signes de pancreatite chronique.
+184	N	Question generale sur le cancer thyroidien papillaire.
+185	D2	Difficulte respiratoire en position allongee explicitement rapportee ; l'hypothese psychiatrique de la vignette ne permet pas d'ecarter ce symptome ou de supposer une tolerance normale.
+186	N	Question generale sur le reflux gastro-oesophagien.
+187	N	Question juridique sur le certificat de placement volontaire.
+188	U	Augmentation indolore d'une bourse sans tolerance ou rubrique directement applicable suffisamment precises ; bilan postcastration conditionnel et non complication actuelle observee.
+189	P4	Anxiete et evitement invalidants actuels ; crise d'angoisse rapportee lors d'une sortie anterieure, sans attaque de panique en cours, delire ou idee suicidaire.
+190	N	Question generale sur les manifestations possibles de toxoplasmose congenitale.
+191	N	Question generale sur l'erythrasma.
+192	D3	Dyspnee d'effort chronique chez un patient avec infection bronchique febrile ; pas de detresse ou parametre respiratoire qualifiant rapporte, PAS180 sans signe fonctionnel hypertensif clairement attribuable.
+193	N	Question juridique sur les accidents du travail.
+194	AE3	Fatigue et nausees actuelles avec insuffisance renale objective ; PAS170 sans signe de crise hypertensive decrit.
+195	DP3	Diarrhee et vomissements chez un nourrisson8mois avec examen normal ; aucune perte ponderale>=10pourcent ou hypotonie decrite.
+196	N	Conseil dietetique apres depistage lipidique asymptomatique, sans situation de triage actuelle.
+197	N	Question therapeutique generale sur le phlegmon periamygdalien, sans patient ou tolerance actuelle decrits.
+198	N	Question generale sur les causes de fausse anemie.
+199	N	Question generale sur la cholecystectomie pour lithiase non compliquee.
+200	N	Question generale sur les betabloquants.
+201	N	Question generale sur la rubeole acquise.
+202	HT2	PAS200 mesuree avec cephalees et vomissements actuels, epistaxis et oligurie ; pas de coma ou PAS<=70 decrits.
+203	IC3	Ictere actuel avec ascite et alteration generale sur cirrhose ; arguments d'hepatocarcinome demandes ne valent pas complications observees.
+204	N	Question generale sur les effets d'une prescription de fer.
+205	N	Question generale sur le purpura rhumatoide.
+206	N	Question generale sur l'atropine.
+207	N	Facteurs generaux de decompensation respiratoire, sans episode individuel actuel decrit.
+208	N	Question semiologique generale sur une tumefaction inguinocrurale.
+209	N	Question generale sur les recepteurs beta2.
+210	N	Question generale sur l'iode et la physiopathologie thyroidienne.
+211	N	Question generale sur la curabilite des cancers par chimiotherapie.
+212	U	Conseil dietetique dans une lithiase avec coliques recidivantes ; aucun episode douloureux actuel, fievre, anurie ou tolerance precise.
+213	N	Question semiologique generale sur l'ischemie arterielle, sans patient actuel.
+214	N	Question generale sur les causes d'avortement precoce.
+215	N	Question generale sur la duree de traitement d'une pyelonephrite.
+216	TR4	Contusion lombaire apres chute de bicyclette avec sensibilite faible et etat general normal ; hematurie passee, urines et culot normaux a la consultation.
+217	N	Question generale sur les antiviraux antiherpetiques.
+218	N	Question generale sur les modes de transmission vectorielle.
+219	D3	Vignette d'enfant avec dyspnee laryngee aigue ; les signes de gravite sont recherches, non observes dans l'enonce, sans FR ou saturation permettant une majoration.
+220	N	Question generale sur la differenciation des macrophages.
+221	N	Bilan d'extension apres anomalie mammographique de depistage chez une patiente en bon etat general ; pas de symptome clinique ou complication aigue decrit.
+222	CO3	Toux incessante avec fievre38 et amaigrissement dans une tuberculose documentee ; absence de critere respiratoire de gravite rapporte.
+223	N	Etude epidemiologique historique cas-temoins ; absence de patient actuel a trier.
+224	N	Question generale sur les signes de nevrose obsessionnelle.
+225	N	Question generale sur les signes d'un pneumothorax spontane.
+226	N	Question generale sur les signes du syndrome de Lofgren.
+227	N	Question generale sur les mediateurs de l'hypersensibilite immediate.
+228	N	Question generale sur l'imputabilite professionnelle d'un eczema.
+229	N	Question generale sur la trisomie21.
+230	N	Question generale sur les derives nitres.
+231	N	Question generale sur la reponse biologique aux helminthes.
+232	N	Question generale sur la fixation du monoxyde de carbone.
+233	R	Question explicitement apres traitement ayant extirpe la tumeur ; aucune rectorragie ou autre anomalie actuelle precisee, ne pas reprendre le saignement initial.
+234	N	Question generale sur le stadeB du Hodgkin.
+235	N	Question generale sur les signes d'extension d'un cancer bronchique.
+236	A3	Douleurs epigastriques recurrentes depuis2semaines, sans alteration generale ni douleur severe explicitement decrite.
+237	N	Question generale sur les circonstances de recherche d'une lesion cervicale.
+238	N	Question generale sur l'osteomyelite staphylococcique.
+239	N	Question generale sur le diagnostic de lithiase sous-maxillaire.
+240	N	Question generale sur le profil hormonal de la menopause.
+241	IC3	Ictere franc actuel avec fievre moderee et prurit ; douleurs initiales regressives, complications futures non constatees.
+242	N	Question generale sur la duree d'action des insulines.
+243	CH2	Douleur thoracique brutale migrante avec ECG anormal non typique de SCA ; PAS180 et asymetrie des pouls, sans collapsus ou coma decrit.
+244	N	Question generale sur les signes du glaucome chronique.
+245	N	Question generale sur les causes de syncope d'effort.
+246	N	Question generale sur l'hypersensibilite bacterienne retardee.
+247	D1	Insuffisance respiratoire aigue avec saturation arterielle85pourcent mesuree, cyanose et agitation ; conscience explicitement normale.
+248	N	Question portant sur le traitement des partenaires sans symptome decrit chez eux ; ne pas leur attribuer l'uretrite actuelle du patient index.
+249	H2	PAS80/50 avec FC120, stupeur, deshydratation et acidocetose ; aucun GCS ou PAS<=70 decrit pour retenir le niveau1.
+250	N	Question generale sur les causes de sciatalgie.
+251	N	Projet de grossesse dans un diabete chronique sans episode aigu actuel ; pas de grossesse actuelle compliquee decrite.
+252	N	Question generale sur la torsion du cordon spermatique.
+253	H2	Diarrhee profuse et vomissements avec lipothymies et PAS80 mesuree ; deshydratation et anomalies ioniques objectivees, sans PAS<=70.
+254	N	Question generale sur les herpesvirus.
+255	HT4	Hypertension170/95 mesuree sans symptome aigu ni anomalie d'examen associes ; antecedents familiaux non attribues au patient.
+256	C2	Cephalee brutale violente persistante avec syndrome meninge ; les complications demandees sont possibles, non observees.
+257	N	Question generale sur le suivi biologique du lupus.
+258	M4	Ascite volumineuse actuelle avec ponction hemorragique ; sujet conscient, pas de douleur severe ou occlusion decrites, anciennes hemorragies digestives traitees sans recidive rapportee.
+259	N	Question generale sur les interactions avec la theophylline.
+260	N	Question generale sur les fibres alimentaires.
+261	N	Question generale sur l'oesophagite caustique.
+262	OR4	Adenopathie sus-claviculaire ferme2cm actuelle depuis3mois chez un homme20ans, sans autre anomalie d'examen ou fievre.
+263	N	Question generale sur les cancers lies aux radiations.
+264	N	Question generale d'histologie ganglionnaire.
+265	C2	Cephalees brutales avec paralysie oculomotrice et hemorragie sous-arachnoidienne ; conscience normale et debut du deficit non chiffre.
+266	IC3	Ictere conjonctival actuel avec asthenie et signes objectifs d'hepatopathie ; aucune hemorragie active ou encephalopathie decrite.
+267	N	Question generale sur le flutter auriculaire.
+268	N	Question generale sur les traitements possibles d'une intoxication a l'aspirine.
+269	N	Question generale sur la sclerose en plaques.
+270	N	Question generique sur la persistance d'un prurit apres traitement ; aucun patient actuel ou lesion residuelle contextualises.
+271	N	Question generale sur la physiopathologie de l'hyperglycemie.
+272	N	Question generale sur les agents de diarrhee sanglante chez l'enfant.
+273	IC3	Ictere actuel avec fievre38.5 ; douleurs intenses precedant l'ictere sans persistance actuelle decrite, examen actuellement normal hors ictere.
+274	OR3	Tumefaction pretragienne volumineuse bilaterale avec otalgie et syndrome infectieux ; signes locaux importants, sans detresse.
+275	D3	Dyspnee d'effort chronique avec obstruction ventilatoire majeure, sans dyspnee au repos ni cyanose ; PaO2 ne vaut pas SpO2 mesuree.
+276	N	Question generale sur la prevention de nephrotoxicite de la gentamicine.
+277	N	Question generale sur l'hypoglycemie alcoolique.
+278	N	Question generale sur les modes de revelation des lithiases salivaires.
+279	D3	Dyspnee d'effort avec expectoration purulente abondante et signes bronchiques ; aucune detresse, orthopnee ou constante respiratoire qualifiante.
+280	N	Question historique de connaissances, sans patient actuel decrit.
+281	N	Question generale sur les obligations vaccinales ; aucun enfant actuellement malade.
+282	N	Question generale sur la furonculose faciale.
+283	N	Question generale sur la claudication ischemique.
+284	D1	Detresse respiratoire explicitement constatee a une heure de vie apres amelioration initiale de l'Apgar.
+285	P2	Delire de persecution avec projet de faire justice lui-meme ; manifestations et menaces actuelles.
+286	N	Question generale sur l'opsonisation.
+287	N	Question generale sur les crises epileptiques partielles complexes.
+288	N	Question generale sur le cancer rectal.
+289	D2	Dyspnee en position allongee actuellement rapportee ; l'explication psychiatrique suggeree ne suffit pas a exclure ce symptome.
+290	N	Question generale sur le bilan etiologique d'hemorragie meningee.
+291	N	Question generale sur l'exophtalmie reductible.
+292	N	Question generale d'interpretation du dosage d'alphafoetoproteine amniotique.
+293	AE3	Asthenie, paleur, dyspnee d'effort et palpitations avec anemie7.5g/dl ; absence de malaise actuel, FC chiffree ou instabilite documentee.
+294	N	Question generale sur la necrose pancreatique.
+295	N	Question generale sur les localisations du syndrome extrapyramidal.
+296	N	Question generale sur les signes de reflux.
+297	N	Question generale sur la nephrotoxicite des thiazidiques.
+298	A2	Douleur abdominale explicitement violente avec fievre38 et defense hypochondre droit ; pas de trouble de conscience ou detresse rapporte.
+299	N	Question sur les complications possibles apres irradiation d'un cancer lingual opere ; aucune complication actuelle decrite.
+300	AS3	Decompensation de BPCO avec polypnee et cyanose, sujet conscient bien oriente ; pas de detresse explicitement qualifiee ni saturation ou FR fournies.
+301	SK4	Plaque alopeciante localisee chez Pierre avec dermatophytie confirmee ; pas de fievre ou complication actuelle, ne pas lui attribuer la lesion jugale de son frere.
+302	UR3	Retention urinaire aigue avec globe et douleur, sans douleur intense ou agitation explicitement decrites.
+303	N	Question generale sur les caracteristiques de l'urticaire.
+304	P3	Modifications progressives du comportement avec troubles mnesiques et retrait des activites ; aucune agitation, delire, fievre ou anomalie neurologique actuelle.
+305	N	Question generale sur le test de Paul-Bunnell-Davidsohn.
+306	P2	Delire persecutif actuel avec insultes et menaces envers les proches, refus de contact au service de psychiatrie.
+307	N	Question generale sur les complications de retinopathie diabetique.
+308	N	Question generale sur les manifestations possibles d'intoxication a la colchicine.
+309	N	Question generale sur les facteurs de risque de prematurite.
+310	OR4	Adenopathies cervicale et axillaire actuelles avec Hodgkin diagnostique ; absence de fievre ou signe local important decrit.
+311	N	Question generale sur la classification des antihypertenseurs.
+312	N	Question generale sur les antidepresseurs tricycliques.
+313	EY2	Baisse brutale unilaterale de vision avec occlusion veineuse retinienne ; aucune evolution resolutive decrite.
+314	N	Question generale sur les fractures ouvertes.
+315	EY2	Projection d'eau de Javel concentree dans un oeil, correspondant a une brulure chimique oculaire actuelle.
+316	N	Question generale sur les parasitoses hyper eosinophiliques.
+317	N	Question generale sur les manifestations des tumeurs de fosse posterieure.
+318	N	Question generale sur les lymphocytesT auxiliaires.
+319	N	Question generale sur les examens d'embolie pulmonaire apres accouchement ; pas de symptome ou episode individuel actuel decrit.
+320	N	Question generale sur les causes d'ictere a bilirubine conjuguee.
+321	N	Question generale sur les germes de meningite neonatale ; pas de nouveau-ne actuellement atteint decrit.
+322	SK4	Eczema et prurit etendus actuels avec grattage incessant ; sibilances auscultatoires mais aucune dyspnee actuelle ou detresse explicite, surinfections decrites comme antecedents.
+323	N	Conseil dietetique apres bilan lipidique sans autre symptome actuel de triage.
+324	N	Question generale sur les cicatrices cheloides.
+325	N	Bilan developpemental et scolaire programme chez un enfant8ans, sans probleme aigu de comportement ou autre manifestation de triage.
+326	DI3	Diarrhee persistante avec alteration generale et fievre38, accompagnee de douleurs abdominales ; pas de douleur severe ou instabilite decrites.
+327	D2	Dyspnee inspiratoire avec tirage sus-sternal et intercostal et cornage ; enfant conscient, FR15 mesuree, sans detresse explicitement qualifiee.
+328	N	Question de connaissances sur des aspects typiques ; aucun patient actuel decrit.
+329	N	Question generale sur les causes d'acidose metabolique.
+330	R	Vignette decrit disparition de la fievre et regression des signes apres traitement puis sortie ; ne pas annoter la fievre40 initiale comme actuelle.
+331	N	Question generale sur la fracture de l'odontoide.
+332	N	Question generale sur les manifestations de coarctation aortique.
+333	N	Question generale sur les causes d'embolie arterielle.
+334	N	Question sur une glycosurie en grossesse avec glycemie normale, sans symptome ou probleme obstetrical actuel decrit.
+335	N	Question generale sur les anticorps antinucleaires.
+336	N	Question generale sur la perimetrie.
+337	N	Demarche diagnostique generale devant une anemie hemolytique, sans patient ou tolerance actuelle decrits.
+338	D3	Dyspnee d'effort chronique progressive avec bronchorrhee ; absence de cyanose, detresse ou signe cardiaque droit actuel.
+339	N	Question generale sur l'histologie extemporanee.
+340	N	Question generale sur les complications de pancreatite chronique.
+341	P2	Hallucinations visuelles et delire persecutif actuels dans un contexte d'abus de substances ; ECG et examen neurologique normaux.
+342	N	Question generale sur les causes d'alphafoetoproteine amniotique elevee.
+343	N	Question generale sur les neuroleptiques.
+344	N	Question generale sur la morphine.
+345	N	Question generale sur les manifestations extra-articulaires des spondyloarthropathies.
+346	U	Evolution favorable apres8jours de vasodilatateur, sans precision des signes residuels ; ne pas reprendre automatiquement l'ischemie initiale avant traitement.
+347	N	Question generale sur le diagnostic du syndrome de jonction pyelo-ureterale.
+348	AS3	Dyspnee actuelle avec sibilances dans un asthme recurrent ; enfant non hypoxique et apyretique, sans signe de detresse ou DEP fourni.
+349	N	Question generale sur la surveillance biologique de l'heparine.
+350	N	Question generale sur l'imipramine.
+351	N	Question generale sur les tests d'immunite cellulaire.
+352	N	Question reglementaire sur les professions medicales.
+353	N	Question generale sur les causes d'impregnation oestrogenique apres menopause.
+354	N	Question generale sur le delirium tremens.
+355	N	Question generale sur les medicaments causant des depots corneens.
+356	AE3	Asthenie avec signes objectifs endocriniens et prise6kg en6mois ; FC64 sans bradycardie qualifiante et pas de coma decrit.
+357	N	Question generale sur l'hyperhydratation cellulaire.
+358	N	Question generale sur les betabloquants.
+359	N	Question generale de secret medical, sans patient actuel a trier.
+360	PR2	Grossesse9semaines avec metrorragies actuelles, meme de faible abondance ; absence de choc ou douleur severe rapporte.
+361	N	Question generale sur l'aciclovir.
+362	N	Question generale sur les causes prenatales de surdite infantile.
+363	N	Question generale sur les signes possibles d'insuffisance respiratoire ; aucun episode individuel actuel decrit.
+364	F2	Fievre40 avec confusion, desorientation et FC160 mesuree ; pas de FR qualifiante, PAS basse ou GCS<=8 rapporte.
+365	N	Question generale sur la reconnaissance professionnelle d'un cancer bronchique.
+366	AE3	Asthenie actuelle avec anorexie, perte5kg et modification de pigmentation ; signes confirmatoires recherches non consideres comme constates.
+367	N	Question generale sur les signes de stenose pylorique.
+368	N	Question generale sur les effets indesirables du methotrexate.
+369	N	Question generale sur les causes de diarrhee febrile.
+370	P2	Delire actuel de croisade avec mutisme et antecedents recents de dialogues avec interlocuteurs imaginaires.
+371	N	Question generale sur les etiologies virales.
+372	N	Question generale sur les symptomes possibles du cannabis.
+373	N	Question generale sur les causes de lesions buccales vesiculobulleuses.
+374	N	Question generale sur le pronostic du cancer du sein.
+375	N	Question generale sur la definition de bronchite chronique.
+376	P2	Excitation, exaltation et delire actuels avec discours desorganise et comportement dangereux sur la chaussee.
+377	U	Tumeur testiculaire augmentant progressivement de volume sans douleur ou fievre ; pas de motif FRENCH suffisamment specifique sans l'assimiler a une torsion ou une lesion cutaneogenitale.
+378	F2	Fievre39-40 avec purpura, saignements muqueux et thrombopenie10G/l ; absence de detresse ou coma decrit.
+379	U	Tumeur cutanee frontale indolore sans complication ; pas de critere de triage specifique suffisamment direct, ne pas l'assimiler a une infection ou un erytheme.
+380	N	Question generale sur la morphine.
+381	J4	Douleurs articulaires chroniques persistantes malgre traitement, sans fievre ni signe inflammatoire local important precise.
+382	OR4	Adenopathies cervicales et generalisees indolores2-3cm actuelles ; chimiotherapie seulement proposee et complications non encore survenues.
+383	N	Question generale sur les recepteursFc des immunoglobulines.
+384	SK4	Lesions crouteuses jaunatres du cuir chevelu d'extension recente avec adenopathies, sans fievre ou complication generale rapporte.
+385	N	Question generale sur les contre-indications du BCG.
+386	N	Question generale sur les causes de syndrome mononucleosique.
+387	N	Question generale sur les causes d'hypercholesterolemie.
+388	N	Protocole d'essai clinique, sans patient individuel a trier.
+389	N	Question generale sur le testRAST.
+390	N	Question generale sur les complications de prostatite aigue.
+391	N	Question generale sur les effets de calcitonine dans la maladie de Paget.
+392	N	Question generale sur les facteurs favorisant un decollement de retine.
+393	N	Question generale sur la lithiase sous-maxillaire.
+394	H2	PAS90/60 avec pouls120 et fievre39 apres chimiotherapie, neutropenie documentee ; aucun critere de niveau1 rapporte.
+395	N	Question administrative sur le transport d'un corps apres deces.
+396	N	Question generale sur les complications possibles des antidepresseurs.
+397	N	Demarche etiologique generale devant une anemie hemolytique, sans tolerance clinique individuelle actuelle.
+398	N	Question generale sur les causes d'anemie hemolytique avec Coombs positif.
+399	N	Question generale sur l'imagerie d'un corps etranger bronchique.
+400	CH2	Angor d'effort actuel a faible seuil avec ECG aujourd'hui anormal ischemique ; absence de description typique de SCA aigu ou de douleur persistante pour affirmer un niveau1.
+401	HP2	Hemoptysie recidivant pendant la consultation puis cessant ; recurrence recente documentee, sans dyspnee ou douleur thoracique.
+402	N	Question generale sur les complications d'un thrombus arteriel.
+403	N	Question generale sur les associationsHLA-B27.
+404	N	Question generale de diagnostic differentiel d'un trismus.
+405	N	Question generale sur l'urographie intraveineuse.
+406	N	Question generale sur l'imagerie de silicose non compliquee.
+407	U	Episodes quotidiens brefs evoquant des absences sans convulsion ni modification du tonus ; etat de conscience au moment du triage et recuperation non decrits assez precisement pour appliquer une rubrique de crise convulsive ou de coma.
+408	N	Question generale sur l'agitation anxieuse.
+409	N	Question generale sur la surveillance du cancer prostatique.
+410	N	Question generale sur la toxoplasmose congenitale.
+411	N	Question generale sur le syndrome d'influence et l'automatisme mental.
+412	N	Question generale sur les causes d'etat d'ebriete.
+413	N	Question generale sur les indications de caryotype chez un couple.
+414	U	Question situee au decours de l'immobilisation et dans ses suites, sans complication effectivement constatee ni tolerance actuelle ; ne pas reprendre automatiquement la cheville douloureuse initiale.
+415	N	Question generale sur les cellules de dermite de contact.
+416	OC2	Masse inguinale douloureuse irreductible avec vomissements, arret des gaz et niveaux liquides ; symptomes actuels d'occlusion.
+417	N	Question generale sur le diagnostic radiologique de kyste hydatique.
+418	F2	Fievre38 avec cephalees actuelles dans un tableau polyarticulaire ; les signes demandes pour un diagnostic differentiel ne sont pas des observations supplementaires.
+419	BI2	Syndrome hemorragique diffus actuel avec plaquettes40G/l, TP20pourcent et fibrinogene0.9g/l ; anomalies biologiques symptomatiques sans signe hemodynamique chiffre.
+420	N	Question generale sur les symptomes possibles d'insuffisance renale chronique.
+421	N	Pronostic apres colectomie sans complication actuelle decrite ; constipation initiale corrigee et absence de rectorragies rapportees.
+422	N	Question generale sur la maladie des laxatifs.
+423	N	Question generale sur l'herpesvirus2.
+424	N	Question generale sur les signes d'epiglottite.
+425	N	Question generale sur les causes de grand vertige rotatoire.
+426	U	Masse testiculaire actuelle sans douleur, fievre ou autre signe de tolerance ; pas de rubrique directement applicable sans assimiler la masse a une torsion ou une lesion muqueuse.
+427	N	Question generale sur les ulceres veineux.
+428	N	Question generale sur la boulimie.
+429	SK5	Lesions eczematiformes prurigineuses localisees aux mains et avant-bras, sans fievre ou mauvaise tolerance rapporte.
+430	N	Question generale sur la cholecystite aigue.
